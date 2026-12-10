@@ -1,0 +1,18 @@
+{
+  "name": "verdant-frontiers",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "android": "sh scripts/build-android.sh",
+    "simulate": "npm run build && node scripts/simulate-v3.mjs"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "6.2.5",
+    "happy-dom": "21.0.4",
+    "typescript": "5.9.3"
+  }
+}

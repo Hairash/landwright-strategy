@@ -1,0 +1,50 @@
+[
+  {
+    "size": 12,
+    "players": 2,
+    "seed": "green-horizon",
+    "turns": 68,
+    "round": 35,
+    "winner": 1,
+    "reason": "Economic victory",
+    "actions": 416,
+    "maxTurnMs": 122,
+    "elapsedMs": 769
+  },
+  {
+    "size": 12,
+    "players": 2,
+    "seed": "river",
+    "turns": 68,
+    "round": 35,
+    "winner": 0,
+    "reason": "Economic victory",
+    "actions": 307,
+    "maxTurnMs": 21,
+    "elapsedMs": 338
+  },
+  {
+    "size": 16,
+    "players": 3,
+    "seed": "oak",
+    "turns": 72,
+    "round": 25,
+    "winner": 0,
+    "reason": "Economic victory",
+    "actions": 417,
+    "maxTurnMs": 42,
+    "elapsedMs": 781
+  },
+  {
+    "size": 24,
+    "players": 4,
+    "seed": "mountain",
+    "turns": 136,
+    "round": 35,
+    "winner": 0,
+    "reason": "Economic victory",
+    "actions": 937,
+    "maxTurnMs": 177,
+    "elapsedMs": 5313
+  }
+]

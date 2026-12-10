@@ -1,0 +1,22 @@
+# Dependencies and generated builds
+node_modules/
+dist/
+native/build/
+artifacts/
+
+# Installable Android packages
+*.apk
+*.aab
+*.apks
+
+# Local credentials and signing keys
+*.keystore
+*.jks
+.env
+.env.*
+!.env.example
+
+# Local caches
+__pycache__/
+*.pyc
+.DS_Store

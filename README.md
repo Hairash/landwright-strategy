@@ -1,0 +1,40 @@
+# Verdant Frontiers — V3
+
+Offline Android strategy game with a seeded square map, deterministic combat, fog, human/bot configurations, hot seat, nine short tutorials, autosave, JSON import/export and an offline PWA.
+
+Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.0.0 (7)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
+
+## Source repository
+
+Code and content are maintained at https://github.com/Hairash/landwright-strategy on `master`. APKs, generated PWA archives, build output, dependencies and signing keys are deliberately excluded from Git. Build artifacts locally using the commands below; local APK delivery remains separate from source publishing.
+
+## Play
+
+The Android app stays in portrait. Pan/pinch and ±/Fit work as before. Each human player returns to the map center and zoom saved at the end of their previous turn. Bot actions visible to the human observer play one by one; Fast/Instant are optional. Instant bot skips that bot turn only. Hidden trap/bomb placement does not produce a location highlight. Each observable reaction and bomb explosion is shown separately; effects do not force camera pans.
+
+The HUD keeps Wood, Food, Ore and Gold visible. Expand Goods, Strategic or Advanced to inspect other resources. Hold any cell/control/resource/capability for help; keyboard F1 also works. Construction has category filters. Recruit a unit, then tap an adjacent cell to queue immediately and close the tray. Reopen its building to cancel/refund or change its pending spawn. Work and recruitment complete on future owner turns.
+
+V3 adds Desert/Swamp, six renewable rare deposits, six specialist industries, expensive imports, five specialist units, defensive/support buildings, deployable barricades/traps, and delayed bombs. Only Scouts with Explorers Guild capture landmarks; Fighters retain learned counterattacks. See [V3 rules](docs/rules-v3.md) for all recipes, abilities, timers and migration details. The supplied brief is preserved in [brief-v3.md](docs/brief-v3.md).
+
+## Build in Termux
+
+Private workspace: `/data/data/com.termux/files/home/verdant-frontiers`. Shared source and artifacts: `/storage/emulated/0/Development/Verdant-Frontiers`. Build in private storage; shared storage does not reliably support executable tools/symlinks.
+
+```sh
+npm ci
+npm test
+npm run build
+npm run android
+python scripts/verify-apk.py
+npm run simulate
+```
+
+The web build uses TypeScript without a bundler. Node/npm, Java, aapt, D8/R8, zipalign and apksigner are available locally. Native build defaults are in `scripts/build-android.sh`; override `VF_ANDROID_JAR`, `VF_R8_JAR` and `VF_KEYSTORE` when needed. It uses the existing Android 35 jar and R8 tool rather than downloading a desktop SDK/Gradle toolchain. `npm run dev` starts the local PWA server; `artifacts/verdant-frontiers-pwa.zip` contains the production distribution. Service-worker cache identity changes with distribution contents.
+
+The app-specific personal debug signing key remains outside shared storage at `~/.local/share/verdant-frontiers/debug.keystore`. Keep that private key to produce compatible future updates. No signing key is included in this project delivery. `scripts/deliver.py` copies this project's sources, assets, documentation, production build and artifacts to the existing shared folder while excluding dependencies, transient native build files and credentials.
+
+## Verification and limits
+
+See [V3 verification](docs/verification-v3.md) and [simulation results](docs/simulation-v3.json). Earlier release reports are historical. The test suite covers engine rules, fog, save migration/roundtrips, UI commands, long presses, all nine tutorials and offline caching. APK verification compares every bundled web asset against `dist`, and checks signature/alignment. Checksums are in `artifacts/SHA256SUMS`.
+
+No physical Android browser/device automation session was available. UI tests use Happy DOM and a mocked Canvas; they do not prove physical touch readability or animation smoothness. Bot tactics are bounded heuristics, not an optimal strategic search. The initial V3 economy is expensive, several simulations remain unfinished at their caps, and competitive balance needs human playtesting.
