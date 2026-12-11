@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "contract": "Foreground 64; icons 32; transparent except square terrain. N1 E2 S4 W8 masks.",
+  "version": 2,
+  "contract": "Clean v2: map 64px, icons 32px. Transparent foreground; borderless opaque terrain. N1 E2 S4 W8 masks.",
   "items": [
     {
       "key": "units/worker",
@@ -9,7 +9,7 @@
       "path": "assets/art/units/worker.svg",
       "size": 64,
       "faction": true,
-      "description": "Distinct worker token; shared bottom baseline, faction cloth only",
+      "description": "Clean silhouette: worker; consistent baseline and material planes",
       "variantOf": null
     },
     {
@@ -19,7 +19,7 @@
       "path": "assets/art/units/scout.svg",
       "size": 64,
       "faction": true,
-      "description": "Distinct scout token; shared bottom baseline, faction cloth only",
+      "description": "Clean silhouette: scout; consistent baseline and material planes",
       "variantOf": null
     },
     {
@@ -29,7 +29,7 @@
       "path": "assets/art/units/fighter.svg",
       "size": 64,
       "faction": true,
-      "description": "Distinct fighter token; shared bottom baseline, faction cloth only",
+      "description": "Clean silhouette: fighter; consistent baseline and material planes",
       "variantOf": null
     },
     {
@@ -39,37 +39,7 @@
       "path": "assets/art/units/guardian.svg",
       "size": 64,
       "faction": true,
-      "description": "Distinct guardian token; shared bottom baseline, faction cloth only",
-      "variantOf": null
-    },
-    {
-      "key": "units/trapper",
-      "category": "units",
-      "id": "trapper",
-      "path": "assets/art/units/trapper.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Distinct trapper token; shared bottom baseline, faction cloth only",
-      "variantOf": null
-    },
-    {
-      "key": "units/bombardier",
-      "category": "units",
-      "id": "bombardier",
-      "path": "assets/art/units/bombardier.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Distinct bombardier token; shared bottom baseline, faction cloth only",
-      "variantOf": null
-    },
-    {
-      "key": "units/apothecary",
-      "category": "units",
-      "id": "apothecary",
-      "path": "assets/art/units/apothecary.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Distinct apothecary token; shared bottom baseline, faction cloth only",
+      "description": "Clean silhouette: guardian; consistent baseline and material planes",
       "variantOf": null
     },
     {
@@ -79,7 +49,7 @@
       "path": "assets/art/units/siege.svg",
       "size": 64,
       "faction": true,
-      "description": "Distinct siege token; shared bottom baseline, faction cloth only",
+      "description": "Clean silhouette: siege; consistent baseline and material planes",
       "variantOf": null
     },
     {
@@ -89,7 +59,7 @@
       "path": "assets/art/units/transport.svg",
       "size": 64,
       "faction": true,
-      "description": "Distinct transport token; shared bottom baseline, faction cloth only",
+      "description": "Clean silhouette: transport; consistent baseline and material planes",
       "variantOf": null
     },
     {
@@ -99,7 +69,7 @@
       "path": "assets/art/units/transportShip.svg",
       "size": 64,
       "faction": true,
-      "description": "Distinct transportShip token; shared bottom baseline, faction cloth only",
+      "description": "Clean silhouette: transportShip; consistent baseline and material planes",
       "variantOf": null
     },
     {
@@ -109,7 +79,37 @@
       "path": "assets/art/units/warship.svg",
       "size": 64,
       "faction": true,
-      "description": "Distinct warship token; shared bottom baseline, faction cloth only",
+      "description": "Clean silhouette: warship; consistent baseline and material planes",
+      "variantOf": null
+    },
+    {
+      "key": "units/trapper",
+      "category": "units",
+      "id": "trapper",
+      "path": "assets/art/units/trapper.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean silhouette: trapper; consistent baseline and material planes",
+      "variantOf": null
+    },
+    {
+      "key": "units/bombardier",
+      "category": "units",
+      "id": "bombardier",
+      "path": "assets/art/units/bombardier.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean silhouette: bombardier; consistent baseline and material planes",
+      "variantOf": null
+    },
+    {
+      "key": "units/apothecary",
+      "category": "units",
+      "id": "apothecary",
+      "path": "assets/art/units/apothecary.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean silhouette: apothecary; consistent baseline and material planes",
       "variantOf": null
     },
     {
@@ -119,7 +119,7 @@
       "path": "assets/art/units/sentinel.svg",
       "size": 64,
       "faction": true,
-      "description": "Distinct sentinel token; shared bottom baseline, faction cloth only",
+      "description": "Clean silhouette: sentinel; consistent baseline and material planes",
       "variantOf": null
     },
     {
@@ -129,7 +129,7 @@
       "path": "assets/art/units/sentinel-east.svg",
       "size": 64,
       "faction": true,
-      "description": "Sentinel deployed east; upright chassis",
+      "description": "Upright deployed Sentinel; barrel east",
       "variantOf": "sentinel"
     },
     {
@@ -139,7 +139,7 @@
       "path": "assets/art/units/sentinel-south.svg",
       "size": 64,
       "faction": true,
-      "description": "Sentinel deployed south; upright chassis",
+      "description": "Upright deployed Sentinel; barrel south",
       "variantOf": "sentinel"
     },
     {
@@ -149,7 +149,7 @@
       "path": "assets/art/units/sentinel-west.svg",
       "size": 64,
       "faction": true,
-      "description": "Sentinel deployed west; upright chassis",
+      "description": "Upright deployed Sentinel; barrel west",
       "variantOf": "sentinel"
     },
     {
@@ -159,488 +159,8 @@
       "path": "assets/art/units/sentinel-north.svg",
       "size": 64,
       "faction": true,
-      "description": "Sentinel deployed north; upright chassis",
+      "description": "Upright deployed Sentinel; barrel north",
       "variantOf": "sentinel"
-    },
-    {
-      "key": "buildings/wall",
-      "category": "buildings",
-      "id": "wall",
-      "path": "assets/art/buildings/wall.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 0; N1 E2 S4 W8",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/wall-1",
-      "category": "buildings",
-      "id": "wall-1",
-      "path": "assets/art/buildings/wall-1.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 1; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-2",
-      "category": "buildings",
-      "id": "wall-2",
-      "path": "assets/art/buildings/wall-2.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 2; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-3",
-      "category": "buildings",
-      "id": "wall-3",
-      "path": "assets/art/buildings/wall-3.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 3; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-4",
-      "category": "buildings",
-      "id": "wall-4",
-      "path": "assets/art/buildings/wall-4.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 4; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-5",
-      "category": "buildings",
-      "id": "wall-5",
-      "path": "assets/art/buildings/wall-5.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 5; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-6",
-      "category": "buildings",
-      "id": "wall-6",
-      "path": "assets/art/buildings/wall-6.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 6; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-7",
-      "category": "buildings",
-      "id": "wall-7",
-      "path": "assets/art/buildings/wall-7.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 7; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-8",
-      "category": "buildings",
-      "id": "wall-8",
-      "path": "assets/art/buildings/wall-8.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 8; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-9",
-      "category": "buildings",
-      "id": "wall-9",
-      "path": "assets/art/buildings/wall-9.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 9; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-10",
-      "category": "buildings",
-      "id": "wall-10",
-      "path": "assets/art/buildings/wall-10.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 10; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-11",
-      "category": "buildings",
-      "id": "wall-11",
-      "path": "assets/art/buildings/wall-11.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 11; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-12",
-      "category": "buildings",
-      "id": "wall-12",
-      "path": "assets/art/buildings/wall-12.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 12; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-13",
-      "category": "buildings",
-      "id": "wall-13",
-      "path": "assets/art/buildings/wall-13.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 13; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-14",
-      "category": "buildings",
-      "id": "wall-14",
-      "path": "assets/art/buildings/wall-14.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 14; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/wall-15",
-      "category": "buildings",
-      "id": "wall-15",
-      "path": "assets/art/buildings/wall-15.svg",
-      "size": 64,
-      "faction": true,
-      "description": "wall connection mask 15; N1 E2 S4 W8",
-      "variantOf": "wall"
-    },
-    {
-      "key": "buildings/stonewall",
-      "category": "buildings",
-      "id": "stonewall",
-      "path": "assets/art/buildings/stonewall.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 0; N1 E2 S4 W8",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/stonewall-1",
-      "category": "buildings",
-      "id": "stonewall-1",
-      "path": "assets/art/buildings/stonewall-1.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 1; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-2",
-      "category": "buildings",
-      "id": "stonewall-2",
-      "path": "assets/art/buildings/stonewall-2.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 2; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-3",
-      "category": "buildings",
-      "id": "stonewall-3",
-      "path": "assets/art/buildings/stonewall-3.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 3; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-4",
-      "category": "buildings",
-      "id": "stonewall-4",
-      "path": "assets/art/buildings/stonewall-4.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 4; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-5",
-      "category": "buildings",
-      "id": "stonewall-5",
-      "path": "assets/art/buildings/stonewall-5.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 5; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-6",
-      "category": "buildings",
-      "id": "stonewall-6",
-      "path": "assets/art/buildings/stonewall-6.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 6; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-7",
-      "category": "buildings",
-      "id": "stonewall-7",
-      "path": "assets/art/buildings/stonewall-7.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 7; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-8",
-      "category": "buildings",
-      "id": "stonewall-8",
-      "path": "assets/art/buildings/stonewall-8.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 8; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-9",
-      "category": "buildings",
-      "id": "stonewall-9",
-      "path": "assets/art/buildings/stonewall-9.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 9; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-10",
-      "category": "buildings",
-      "id": "stonewall-10",
-      "path": "assets/art/buildings/stonewall-10.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 10; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-11",
-      "category": "buildings",
-      "id": "stonewall-11",
-      "path": "assets/art/buildings/stonewall-11.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 11; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-12",
-      "category": "buildings",
-      "id": "stonewall-12",
-      "path": "assets/art/buildings/stonewall-12.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 12; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-13",
-      "category": "buildings",
-      "id": "stonewall-13",
-      "path": "assets/art/buildings/stonewall-13.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 13; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-14",
-      "category": "buildings",
-      "id": "stonewall-14",
-      "path": "assets/art/buildings/stonewall-14.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 14; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/stonewall-15",
-      "category": "buildings",
-      "id": "stonewall-15",
-      "path": "assets/art/buildings/stonewall-15.svg",
-      "size": 64,
-      "faction": true,
-      "description": "stonewall connection mask 15; N1 E2 S4 W8",
-      "variantOf": "stonewall"
-    },
-    {
-      "key": "buildings/reinforcedWall",
-      "category": "buildings",
-      "id": "reinforcedWall",
-      "path": "assets/art/buildings/reinforcedWall.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 0; N1 E2 S4 W8",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/reinforcedWall-1",
-      "category": "buildings",
-      "id": "reinforcedWall-1",
-      "path": "assets/art/buildings/reinforcedWall-1.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 1; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-2",
-      "category": "buildings",
-      "id": "reinforcedWall-2",
-      "path": "assets/art/buildings/reinforcedWall-2.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 2; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-3",
-      "category": "buildings",
-      "id": "reinforcedWall-3",
-      "path": "assets/art/buildings/reinforcedWall-3.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 3; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-4",
-      "category": "buildings",
-      "id": "reinforcedWall-4",
-      "path": "assets/art/buildings/reinforcedWall-4.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 4; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-5",
-      "category": "buildings",
-      "id": "reinforcedWall-5",
-      "path": "assets/art/buildings/reinforcedWall-5.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 5; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-6",
-      "category": "buildings",
-      "id": "reinforcedWall-6",
-      "path": "assets/art/buildings/reinforcedWall-6.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 6; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-7",
-      "category": "buildings",
-      "id": "reinforcedWall-7",
-      "path": "assets/art/buildings/reinforcedWall-7.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 7; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-8",
-      "category": "buildings",
-      "id": "reinforcedWall-8",
-      "path": "assets/art/buildings/reinforcedWall-8.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 8; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-9",
-      "category": "buildings",
-      "id": "reinforcedWall-9",
-      "path": "assets/art/buildings/reinforcedWall-9.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 9; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-10",
-      "category": "buildings",
-      "id": "reinforcedWall-10",
-      "path": "assets/art/buildings/reinforcedWall-10.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 10; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-11",
-      "category": "buildings",
-      "id": "reinforcedWall-11",
-      "path": "assets/art/buildings/reinforcedWall-11.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 11; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-12",
-      "category": "buildings",
-      "id": "reinforcedWall-12",
-      "path": "assets/art/buildings/reinforcedWall-12.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 12; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-13",
-      "category": "buildings",
-      "id": "reinforcedWall-13",
-      "path": "assets/art/buildings/reinforcedWall-13.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 13; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-14",
-      "category": "buildings",
-      "id": "reinforcedWall-14",
-      "path": "assets/art/buildings/reinforcedWall-14.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 14; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
-    },
-    {
-      "key": "buildings/reinforcedWall-15",
-      "category": "buildings",
-      "id": "reinforcedWall-15",
-      "path": "assets/art/buildings/reinforcedWall-15.svg",
-      "size": 64,
-      "faction": true,
-      "description": "reinforcedWall connection mask 15; N1 E2 S4 W8",
-      "variantOf": "reinforcedWall"
     },
     {
       "key": "buildings/hq",
@@ -649,7 +169,7 @@
       "path": "assets/art/buildings/hq.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: hq",
+      "description": "Clean compact architecture: hq",
       "variantOf": null
     },
     {
@@ -659,7 +179,7 @@
       "path": "assets/art/buildings/lumber.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: lumber",
+      "description": "Clean compact architecture: lumber",
       "variantOf": null
     },
     {
@@ -669,7 +189,7 @@
       "path": "assets/art/buildings/farm.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: farm",
+      "description": "Clean compact architecture: farm",
       "variantOf": null
     },
     {
@@ -679,167 +199,7 @@
       "path": "assets/art/buildings/mine.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: mine",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/fishery",
-      "category": "buildings",
-      "id": "fishery",
-      "path": "assets/art/buildings/fishery.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: fishery",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/weaver",
-      "category": "buildings",
-      "id": "weaver",
-      "path": "assets/art/buildings/weaver.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: weaver",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/sawmill",
-      "category": "buildings",
-      "id": "sawmill",
-      "path": "assets/art/buildings/sawmill.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: sawmill",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/watermill",
-      "category": "buildings",
-      "id": "watermill",
-      "path": "assets/art/buildings/watermill.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: watermill",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/masonry",
-      "category": "buildings",
-      "id": "masonry",
-      "path": "assets/art/buildings/masonry.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: masonry",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/smelter",
-      "category": "buildings",
-      "id": "smelter",
-      "path": "assets/art/buildings/smelter.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: smelter",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/toolmaker",
-      "category": "buildings",
-      "id": "toolmaker",
-      "path": "assets/art/buildings/toolmaker.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: toolmaker",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/armory",
-      "category": "buildings",
-      "id": "armory",
-      "path": "assets/art/buildings/armory.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: armory",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/agriculture",
-      "category": "buildings",
-      "id": "agriculture",
-      "path": "assets/art/buildings/agriculture.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: agriculture",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/engineering",
-      "category": "buildings",
-      "id": "engineering",
-      "path": "assets/art/buildings/engineering.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: engineering",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/training",
-      "category": "buildings",
-      "id": "training",
-      "path": "assets/art/buildings/training.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: training",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/explorers",
-      "category": "buildings",
-      "id": "explorers",
-      "path": "assets/art/buildings/explorers.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: explorers",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/merchants",
-      "category": "buildings",
-      "id": "merchants",
-      "path": "assets/art/buildings/merchants.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: merchants",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/market",
-      "category": "buildings",
-      "id": "market",
-      "path": "assets/art/buildings/market.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: market",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/barracks",
-      "category": "buildings",
-      "id": "barracks",
-      "path": "assets/art/buildings/barracks.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: barracks",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/workshop",
-      "category": "buildings",
-      "id": "workshop",
-      "path": "assets/art/buildings/workshop.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: workshop",
+      "description": "Clean compact architecture: mine",
       "variantOf": null
     },
     {
@@ -849,7 +209,167 @@
       "path": "assets/art/buildings/watchtower.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: watchtower",
+      "description": "Clean compact architecture: watchtower",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/fishery",
+      "category": "buildings",
+      "id": "fishery",
+      "path": "assets/art/buildings/fishery.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: fishery",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/weaver",
+      "category": "buildings",
+      "id": "weaver",
+      "path": "assets/art/buildings/weaver.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: weaver",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/sawmill",
+      "category": "buildings",
+      "id": "sawmill",
+      "path": "assets/art/buildings/sawmill.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: sawmill",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/watermill",
+      "category": "buildings",
+      "id": "watermill",
+      "path": "assets/art/buildings/watermill.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: watermill",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/masonry",
+      "category": "buildings",
+      "id": "masonry",
+      "path": "assets/art/buildings/masonry.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: masonry",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/smelter",
+      "category": "buildings",
+      "id": "smelter",
+      "path": "assets/art/buildings/smelter.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: smelter",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/toolmaker",
+      "category": "buildings",
+      "id": "toolmaker",
+      "path": "assets/art/buildings/toolmaker.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: toolmaker",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/armory",
+      "category": "buildings",
+      "id": "armory",
+      "path": "assets/art/buildings/armory.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: armory",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/agriculture",
+      "category": "buildings",
+      "id": "agriculture",
+      "path": "assets/art/buildings/agriculture.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: agriculture",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/engineering",
+      "category": "buildings",
+      "id": "engineering",
+      "path": "assets/art/buildings/engineering.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: engineering",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/training",
+      "category": "buildings",
+      "id": "training",
+      "path": "assets/art/buildings/training.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: training",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/explorers",
+      "category": "buildings",
+      "id": "explorers",
+      "path": "assets/art/buildings/explorers.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: explorers",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/merchants",
+      "category": "buildings",
+      "id": "merchants",
+      "path": "assets/art/buildings/merchants.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: merchants",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/market",
+      "category": "buildings",
+      "id": "market",
+      "path": "assets/art/buildings/market.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: market",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/barracks",
+      "category": "buildings",
+      "id": "barracks",
+      "path": "assets/art/buildings/barracks.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: barracks",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/workshop",
+      "category": "buildings",
+      "id": "workshop",
+      "path": "assets/art/buildings/workshop.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: workshop",
       "variantOf": null
     },
     {
@@ -859,7 +379,7 @@
       "path": "assets/art/buildings/fort.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: fort",
+      "description": "Clean compact architecture: fort",
       "variantOf": null
     },
     {
@@ -869,7 +389,7 @@
       "path": "assets/art/buildings/shipyard.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: shipyard",
+      "description": "Clean compact architecture: shipyard",
       "variantOf": null
     },
     {
@@ -879,7 +399,7 @@
       "path": "assets/art/buildings/lighthouse.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: lighthouse",
+      "description": "Clean compact architecture: lighthouse",
       "variantOf": null
     },
     {
@@ -889,7 +409,7 @@
       "path": "assets/art/buildings/monument.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: monument",
+      "description": "Clean compact architecture: monument",
       "variantOf": null
     },
     {
@@ -899,7 +419,7 @@
       "path": "assets/art/buildings/crystalMine.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: crystalMine",
+      "description": "Clean compact architecture: crystalMine",
       "variantOf": null
     },
     {
@@ -909,7 +429,7 @@
       "path": "assets/art/buildings/tungstenMine.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: tungstenMine",
+      "description": "Clean compact architecture: tungstenMine",
       "variantOf": null
     },
     {
@@ -919,7 +439,7 @@
       "path": "assets/art/buildings/oilWell.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: oilWell",
+      "description": "Clean compact architecture: oilWell",
       "variantOf": null
     },
     {
@@ -929,7 +449,7 @@
       "path": "assets/art/buildings/spiceGarden.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: spiceGarden",
+      "description": "Clean compact architecture: spiceGarden",
       "variantOf": null
     },
     {
@@ -939,7 +459,7 @@
       "path": "assets/art/buildings/herbGarden.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: herbGarden",
+      "description": "Clean compact architecture: herbGarden",
       "variantOf": null
     },
     {
@@ -949,7 +469,7 @@
       "path": "assets/art/buildings/pearlCollector.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: pearlCollector",
+      "description": "Clean compact architecture: pearlCollector",
       "variantOf": null
     },
     {
@@ -959,7 +479,7 @@
       "path": "assets/art/buildings/precision.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: precision",
+      "description": "Clean compact architecture: precision",
       "variantOf": null
     },
     {
@@ -969,7 +489,7 @@
       "path": "assets/art/buildings/refinery.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: refinery",
+      "description": "Clean compact architecture: refinery",
       "variantOf": null
     },
     {
@@ -979,7 +499,7 @@
       "path": "assets/art/buildings/luxury.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: luxury",
+      "description": "Clean compact architecture: luxury",
       "variantOf": null
     },
     {
@@ -989,7 +509,7 @@
       "path": "assets/art/buildings/alloyForge.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: alloyForge",
+      "description": "Clean compact architecture: alloyForge",
       "variantOf": null
     },
     {
@@ -999,7 +519,7 @@
       "path": "assets/art/buildings/apothecaryGuild.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: apothecaryGuild",
+      "description": "Clean compact architecture: apothecaryGuild",
       "variantOf": null
     },
     {
@@ -1009,7 +529,7 @@
       "path": "assets/art/buildings/jeweler.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: jeweler",
+      "description": "Clean compact architecture: jeweler",
       "variantOf": null
     },
     {
@@ -1019,7 +539,7 @@
       "path": "assets/art/buildings/fortification.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: fortification",
+      "description": "Clean compact architecture: fortification",
       "variantOf": null
     },
     {
@@ -1029,7 +549,7 @@
       "path": "assets/art/buildings/exchange.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: exchange",
+      "description": "Clean compact architecture: exchange",
       "variantOf": null
     },
     {
@@ -1039,17 +559,7 @@
       "path": "assets/art/buildings/harbor.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: harbor",
-      "variantOf": null
-    },
-    {
-      "key": "buildings/hospital",
-      "category": "buildings",
-      "id": "hospital",
-      "path": "assets/art/buildings/hospital.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Bespoke architecture: hospital",
+      "description": "Clean compact architecture: harbor",
       "variantOf": null
     },
     {
@@ -1059,227 +569,507 @@
       "path": "assets/art/buildings/ballista.svg",
       "size": 64,
       "faction": true,
-      "description": "Bespoke architecture: ballista",
+      "description": "Clean compact architecture: ballista",
       "variantOf": null
     },
     {
-      "key": "resources/wood",
-      "category": "resources",
-      "id": "wood",
-      "path": "assets/art/resources/wood.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact wood material pictogram",
+      "key": "buildings/hospital",
+      "category": "buildings",
+      "id": "hospital",
+      "path": "assets/art/buildings/hospital.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean compact architecture: hospital",
       "variantOf": null
     },
     {
-      "key": "resources/food",
-      "category": "resources",
-      "id": "food",
-      "path": "assets/art/resources/food.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact food material pictogram",
+      "key": "buildings/wall",
+      "category": "buildings",
+      "id": "wall",
+      "path": "assets/art/buildings/wall.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 0",
       "variantOf": null
     },
     {
-      "key": "resources/ore",
-      "category": "resources",
-      "id": "ore",
-      "path": "assets/art/resources/ore.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact ore material pictogram",
+      "key": "buildings/wall-1",
+      "category": "buildings",
+      "id": "wall-1",
+      "path": "assets/art/buildings/wall-1.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 1",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-2",
+      "category": "buildings",
+      "id": "wall-2",
+      "path": "assets/art/buildings/wall-2.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 2",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-3",
+      "category": "buildings",
+      "id": "wall-3",
+      "path": "assets/art/buildings/wall-3.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 3",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-4",
+      "category": "buildings",
+      "id": "wall-4",
+      "path": "assets/art/buildings/wall-4.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 4",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-5",
+      "category": "buildings",
+      "id": "wall-5",
+      "path": "assets/art/buildings/wall-5.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 5",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-6",
+      "category": "buildings",
+      "id": "wall-6",
+      "path": "assets/art/buildings/wall-6.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 6",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-7",
+      "category": "buildings",
+      "id": "wall-7",
+      "path": "assets/art/buildings/wall-7.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 7",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-8",
+      "category": "buildings",
+      "id": "wall-8",
+      "path": "assets/art/buildings/wall-8.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 8",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-9",
+      "category": "buildings",
+      "id": "wall-9",
+      "path": "assets/art/buildings/wall-9.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 9",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-10",
+      "category": "buildings",
+      "id": "wall-10",
+      "path": "assets/art/buildings/wall-10.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 10",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-11",
+      "category": "buildings",
+      "id": "wall-11",
+      "path": "assets/art/buildings/wall-11.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 11",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-12",
+      "category": "buildings",
+      "id": "wall-12",
+      "path": "assets/art/buildings/wall-12.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 12",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-13",
+      "category": "buildings",
+      "id": "wall-13",
+      "path": "assets/art/buildings/wall-13.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 13",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-14",
+      "category": "buildings",
+      "id": "wall-14",
+      "path": "assets/art/buildings/wall-14.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 14",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/wall-15",
+      "category": "buildings",
+      "id": "wall-15",
+      "path": "assets/art/buildings/wall-15.svg",
+      "size": 64,
+      "faction": true,
+      "description": "wall: orthogonal mask 15",
+      "variantOf": "wall"
+    },
+    {
+      "key": "buildings/stonewall",
+      "category": "buildings",
+      "id": "stonewall",
+      "path": "assets/art/buildings/stonewall.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 0",
       "variantOf": null
     },
     {
-      "key": "resources/gold",
-      "category": "resources",
-      "id": "gold",
-      "path": "assets/art/resources/gold.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact gold material pictogram",
+      "key": "buildings/stonewall-1",
+      "category": "buildings",
+      "id": "stonewall-1",
+      "path": "assets/art/buildings/stonewall-1.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 1",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-2",
+      "category": "buildings",
+      "id": "stonewall-2",
+      "path": "assets/art/buildings/stonewall-2.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 2",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-3",
+      "category": "buildings",
+      "id": "stonewall-3",
+      "path": "assets/art/buildings/stonewall-3.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 3",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-4",
+      "category": "buildings",
+      "id": "stonewall-4",
+      "path": "assets/art/buildings/stonewall-4.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 4",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-5",
+      "category": "buildings",
+      "id": "stonewall-5",
+      "path": "assets/art/buildings/stonewall-5.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 5",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-6",
+      "category": "buildings",
+      "id": "stonewall-6",
+      "path": "assets/art/buildings/stonewall-6.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 6",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-7",
+      "category": "buildings",
+      "id": "stonewall-7",
+      "path": "assets/art/buildings/stonewall-7.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 7",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-8",
+      "category": "buildings",
+      "id": "stonewall-8",
+      "path": "assets/art/buildings/stonewall-8.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 8",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-9",
+      "category": "buildings",
+      "id": "stonewall-9",
+      "path": "assets/art/buildings/stonewall-9.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 9",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-10",
+      "category": "buildings",
+      "id": "stonewall-10",
+      "path": "assets/art/buildings/stonewall-10.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 10",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-11",
+      "category": "buildings",
+      "id": "stonewall-11",
+      "path": "assets/art/buildings/stonewall-11.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 11",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-12",
+      "category": "buildings",
+      "id": "stonewall-12",
+      "path": "assets/art/buildings/stonewall-12.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 12",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-13",
+      "category": "buildings",
+      "id": "stonewall-13",
+      "path": "assets/art/buildings/stonewall-13.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 13",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-14",
+      "category": "buildings",
+      "id": "stonewall-14",
+      "path": "assets/art/buildings/stonewall-14.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 14",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/stonewall-15",
+      "category": "buildings",
+      "id": "stonewall-15",
+      "path": "assets/art/buildings/stonewall-15.svg",
+      "size": 64,
+      "faction": true,
+      "description": "stonewall: orthogonal mask 15",
+      "variantOf": "stonewall"
+    },
+    {
+      "key": "buildings/reinforcedWall",
+      "category": "buildings",
+      "id": "reinforcedWall",
+      "path": "assets/art/buildings/reinforcedWall.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 0",
       "variantOf": null
     },
     {
-      "key": "resources/planks",
-      "category": "resources",
-      "id": "planks",
-      "path": "assets/art/resources/planks.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact planks material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-1",
+      "category": "buildings",
+      "id": "reinforcedWall-1",
+      "path": "assets/art/buildings/reinforcedWall-1.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 1",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/bricks",
-      "category": "resources",
-      "id": "bricks",
-      "path": "assets/art/resources/bricks.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact bricks material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-2",
+      "category": "buildings",
+      "id": "reinforcedWall-2",
+      "path": "assets/art/buildings/reinforcedWall-2.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 2",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/metal",
-      "category": "resources",
-      "id": "metal",
-      "path": "assets/art/resources/metal.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact metal material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-3",
+      "category": "buildings",
+      "id": "reinforcedWall-3",
+      "path": "assets/art/buildings/reinforcedWall-3.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 3",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/textile",
-      "category": "resources",
-      "id": "textile",
-      "path": "assets/art/resources/textile.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact textile material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-4",
+      "category": "buildings",
+      "id": "reinforcedWall-4",
+      "path": "assets/art/buildings/reinforcedWall-4.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 4",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/tools",
-      "category": "resources",
-      "id": "tools",
-      "path": "assets/art/resources/tools.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact tools material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-5",
+      "category": "buildings",
+      "id": "reinforcedWall-5",
+      "path": "assets/art/buildings/reinforcedWall-5.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 5",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/equipment",
-      "category": "resources",
-      "id": "equipment",
-      "path": "assets/art/resources/equipment.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact equipment material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-6",
+      "category": "buildings",
+      "id": "reinforcedWall-6",
+      "path": "assets/art/buildings/reinforcedWall-6.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 6",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/crystals",
-      "category": "resources",
-      "id": "crystals",
-      "path": "assets/art/resources/crystals.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact crystals material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-7",
+      "category": "buildings",
+      "id": "reinforcedWall-7",
+      "path": "assets/art/buildings/reinforcedWall-7.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 7",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/oil",
-      "category": "resources",
-      "id": "oil",
-      "path": "assets/art/resources/oil.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact oil material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-8",
+      "category": "buildings",
+      "id": "reinforcedWall-8",
+      "path": "assets/art/buildings/reinforcedWall-8.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 8",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/spices",
-      "category": "resources",
-      "id": "spices",
-      "path": "assets/art/resources/spices.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact spices material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-9",
+      "category": "buildings",
+      "id": "reinforcedWall-9",
+      "path": "assets/art/buildings/reinforcedWall-9.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 9",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/tungsten",
-      "category": "resources",
-      "id": "tungsten",
-      "path": "assets/art/resources/tungsten.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact tungsten material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-10",
+      "category": "buildings",
+      "id": "reinforcedWall-10",
+      "path": "assets/art/buildings/reinforcedWall-10.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 10",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/herbs",
-      "category": "resources",
-      "id": "herbs",
-      "path": "assets/art/resources/herbs.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact herbs material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-11",
+      "category": "buildings",
+      "id": "reinforcedWall-11",
+      "path": "assets/art/buildings/reinforcedWall-11.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 11",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/pearls",
-      "category": "resources",
-      "id": "pearls",
-      "path": "assets/art/resources/pearls.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact pearls material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-12",
+      "category": "buildings",
+      "id": "reinforcedWall-12",
+      "path": "assets/art/buildings/reinforcedWall-12.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 12",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/instruments",
-      "category": "resources",
-      "id": "instruments",
-      "path": "assets/art/resources/instruments.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact instruments material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-13",
+      "category": "buildings",
+      "id": "reinforcedWall-13",
+      "path": "assets/art/buildings/reinforcedWall-13.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 13",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/munitions",
-      "category": "resources",
-      "id": "munitions",
-      "path": "assets/art/resources/munitions.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact munitions material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-14",
+      "category": "buildings",
+      "id": "reinforcedWall-14",
+      "path": "assets/art/buildings/reinforcedWall-14.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 14",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/luxuries",
-      "category": "resources",
-      "id": "luxuries",
-      "path": "assets/art/resources/luxuries.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact luxuries material pictogram",
-      "variantOf": null
+      "key": "buildings/reinforcedWall-15",
+      "category": "buildings",
+      "id": "reinforcedWall-15",
+      "path": "assets/art/buildings/reinforcedWall-15.svg",
+      "size": 64,
+      "faction": true,
+      "description": "reinforcedWall: orthogonal mask 15",
+      "variantOf": "reinforcedWall"
     },
     {
-      "key": "resources/alloy",
-      "category": "resources",
-      "id": "alloy",
-      "path": "assets/art/resources/alloy.svg",
-      "size": 32,
+      "key": "terrain/farmland",
+      "category": "terrain",
+      "id": "farmland",
+      "path": "assets/art/terrain/farmland.svg",
+      "size": 64,
       "faction": false,
-      "description": "Compact alloy material pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "resources/medicine",
-      "category": "resources",
-      "id": "medicine",
-      "path": "assets/art/resources/medicine.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact medicine material pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "resources/jewelry",
-      "category": "resources",
-      "id": "jewelry",
-      "path": "assets/art/resources/jewelry.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Compact jewelry material pictogram",
+      "description": "Quiet farmland square ground",
       "variantOf": null
     },
     {
@@ -1289,7 +1079,7 @@
       "path": "assets/art/terrain/grass.svg",
       "size": 64,
       "faction": false,
-      "description": "grass opaque square tile",
+      "description": "Quiet grass square ground",
       "variantOf": null
     },
     {
@@ -1299,17 +1089,7 @@
       "path": "assets/art/terrain/forest.svg",
       "size": 64,
       "faction": false,
-      "description": "forest opaque square tile",
-      "variantOf": null
-    },
-    {
-      "key": "terrain/farmland",
-      "category": "terrain",
-      "id": "farmland",
-      "path": "assets/art/terrain/farmland.svg",
-      "size": 64,
-      "faction": false,
-      "description": "farmland opaque square tile",
+      "description": "Quiet forest square ground",
       "variantOf": null
     },
     {
@@ -1319,7 +1099,7 @@
       "path": "assets/art/terrain/mountain.svg",
       "size": 64,
       "faction": false,
-      "description": "mountain opaque square tile",
+      "description": "Quiet mountain square ground",
       "variantOf": null
     },
     {
@@ -1329,7 +1109,7 @@
       "path": "assets/art/terrain/water.svg",
       "size": 64,
       "faction": false,
-      "description": "water opaque square tile",
+      "description": "Quiet water square ground",
       "variantOf": null
     },
     {
@@ -1339,7 +1119,7 @@
       "path": "assets/art/terrain/desert.svg",
       "size": 64,
       "faction": false,
-      "description": "desert opaque square tile",
+      "description": "Quiet desert square ground",
       "variantOf": null
     },
     {
@@ -1349,7 +1129,7 @@
       "path": "assets/art/terrain/swamp.svg",
       "size": 64,
       "faction": false,
-      "description": "swamp opaque square tile",
+      "description": "Quiet swamp square ground",
       "variantOf": null
     },
     {
@@ -1359,7 +1139,7 @@
       "path": "assets/art/terrain/grass-1.svg",
       "size": 64,
       "faction": false,
-      "description": "Sparse grass variant",
+      "description": "Quiet grass-1 square ground",
       "variantOf": "grass"
     },
     {
@@ -1369,7 +1149,7 @@
       "path": "assets/art/terrain/grass-2.svg",
       "size": 64,
       "faction": false,
-      "description": "Flower grass variant",
+      "description": "Quiet grass-2 square ground",
       "variantOf": "grass"
     },
     {
@@ -1379,7 +1159,7 @@
       "path": "assets/art/deposits/crystals-mountain.svg",
       "size": 64,
       "faction": false,
-      "description": "crystals natural overlay on mountain",
+      "description": "crystals grounded natural overlay, mountain",
       "variantOf": "crystals"
     },
     {
@@ -1389,7 +1169,7 @@
       "path": "assets/art/deposits/oil-grass.svg",
       "size": 64,
       "faction": false,
-      "description": "oil natural overlay on grass",
+      "description": "oil grounded natural overlay, grass",
       "variantOf": "oil"
     },
     {
@@ -1399,7 +1179,7 @@
       "path": "assets/art/deposits/oil-desert.svg",
       "size": 64,
       "faction": false,
-      "description": "oil natural overlay on desert",
+      "description": "oil grounded natural overlay, desert",
       "variantOf": "oil"
     },
     {
@@ -1409,7 +1189,7 @@
       "path": "assets/art/deposits/spices-grass.svg",
       "size": 64,
       "faction": false,
-      "description": "spices natural overlay on grass",
+      "description": "spices grounded natural overlay, grass",
       "variantOf": "spices"
     },
     {
@@ -1419,7 +1199,7 @@
       "path": "assets/art/deposits/tungsten-mountain.svg",
       "size": 64,
       "faction": false,
-      "description": "tungsten natural overlay on mountain",
+      "description": "tungsten grounded natural overlay, mountain",
       "variantOf": "tungsten"
     },
     {
@@ -1429,7 +1209,7 @@
       "path": "assets/art/deposits/herbs-forest.svg",
       "size": 64,
       "faction": false,
-      "description": "herbs natural overlay on forest",
+      "description": "herbs grounded natural overlay, forest",
       "variantOf": "herbs"
     },
     {
@@ -1439,7 +1219,7 @@
       "path": "assets/art/deposits/herbs-swamp.svg",
       "size": 64,
       "faction": false,
-      "description": "herbs natural overlay on swamp",
+      "description": "herbs grounded natural overlay, swamp",
       "variantOf": "herbs"
     },
     {
@@ -1449,7 +1229,7 @@
       "path": "assets/art/deposits/pearls-water.svg",
       "size": 64,
       "faction": false,
-      "description": "pearls natural overlay on water",
+      "description": "pearls grounded natural overlay, water",
       "variantOf": "pearls"
     },
     {
@@ -1459,7 +1239,7 @@
       "path": "assets/art/landmarks/granary.svg",
       "size": 64,
       "faction": false,
-      "description": "Ancient granary landmark; ownership flag is separate",
+      "description": "Neutral ancient granary; owner marker separate",
       "variantOf": null
     },
     {
@@ -1469,7 +1249,7 @@
       "path": "assets/art/landmarks/quarry.svg",
       "size": 64,
       "faction": false,
-      "description": "Ancient quarry landmark; ownership flag is separate",
+      "description": "Neutral ancient quarry; owner marker separate",
       "variantOf": null
     },
     {
@@ -1479,7 +1259,7 @@
       "path": "assets/art/landmarks/trading.svg",
       "size": 64,
       "faction": false,
-      "description": "Ancient trading landmark; ownership flag is separate",
+      "description": "Neutral ancient trading; owner marker separate",
       "variantOf": null
     },
     {
@@ -1489,7 +1269,7 @@
       "path": "assets/art/landmarks/grove.svg",
       "size": 64,
       "faction": false,
-      "description": "Ancient grove landmark; ownership flag is separate",
+      "description": "Neutral ancient grove; owner marker separate",
       "variantOf": null
     },
     {
@@ -1499,7 +1279,7 @@
       "path": "assets/art/landmarks/tower.svg",
       "size": 64,
       "faction": false,
-      "description": "Ancient tower landmark; ownership flag is separate",
+      "description": "Neutral ancient tower; owner marker separate",
       "variantOf": null
     },
     {
@@ -1509,7 +1289,7 @@
       "path": "assets/art/landmarks/generic.svg",
       "size": 64,
       "faction": false,
-      "description": "Ancient generic landmark; ownership flag is separate",
+      "description": "Neutral ancient generic; owner marker separate",
       "variantOf": null
     },
     {
@@ -1679,7 +1459,7 @@
       "path": "assets/art/improvements/barricade.svg",
       "size": 64,
       "faction": false,
-      "description": "Low traversable timber barricade",
+      "description": "Clean barricade hazard / work state",
       "variantOf": null
     },
     {
@@ -1689,7 +1469,7 @@
       "path": "assets/art/improvements/barricade-pending.svg",
       "size": 64,
       "faction": false,
-      "description": "Unfinished barricade",
+      "description": "Clean barricade-pending hazard / work state",
       "variantOf": "barricade"
     },
     {
@@ -1699,7 +1479,7 @@
       "path": "assets/art/improvements/trap.svg",
       "size": 64,
       "faction": false,
-      "description": "Revealed armed mechanical net trap",
+      "description": "Clean trap hazard / work state",
       "variantOf": null
     },
     {
@@ -1709,7 +1489,7 @@
       "path": "assets/art/improvements/trap-pending.svg",
       "size": 64,
       "faction": false,
-      "description": "Pending mechanical trap",
+      "description": "Clean trap-pending hazard / work state",
       "variantOf": "trap"
     },
     {
@@ -1719,7 +1499,7 @@
       "path": "assets/art/improvements/bomb.svg",
       "size": 64,
       "faction": false,
-      "description": "Timed fictional charge; live timer is a separate UI badge",
+      "description": "Clean bomb hazard / work state",
       "variantOf": null
     },
     {
@@ -1729,717 +1509,227 @@
       "path": "assets/art/improvements/bomb-pending.svg",
       "size": 64,
       "faction": false,
-      "description": "Own pending timed charge",
+      "description": "Clean bomb-pending hazard / work state",
       "variantOf": "bomb"
     },
     {
-      "key": "actions/move",
-      "category": "actions",
-      "id": "move",
-      "path": "assets/art/actions/move.svg",
+      "key": "resources/wood",
+      "category": "resources",
+      "id": "wood",
+      "path": "assets/art/resources/wood.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional move pictogram",
+      "description": "16px-first clean wood resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/attack",
-      "category": "actions",
-      "id": "attack",
-      "path": "assets/art/actions/attack.svg",
+      "key": "resources/food",
+      "category": "resources",
+      "id": "food",
+      "path": "assets/art/resources/food.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional attack pictogram",
+      "description": "16px-first clean food resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/siegeAttack",
-      "category": "actions",
-      "id": "siegeAttack",
-      "path": "assets/art/actions/siegeAttack.svg",
-      "size": 32,
-      "faction": true,
-      "description": "Functional siegeAttack pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/bombard",
-      "category": "actions",
-      "id": "bombard",
-      "path": "assets/art/actions/bombard.svg",
-      "size": 32,
-      "faction": true,
-      "description": "Functional bombard pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/sentinelFire",
-      "category": "actions",
-      "id": "sentinelFire",
-      "path": "assets/art/actions/sentinelFire.svg",
-      "size": 32,
-      "faction": true,
-      "description": "Functional sentinelFire pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/deploy",
-      "category": "actions",
-      "id": "deploy",
-      "path": "assets/art/actions/deploy.svg",
+      "key": "resources/ore",
+      "category": "resources",
+      "id": "ore",
+      "path": "assets/art/resources/ore.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional deploy pictogram",
+      "description": "16px-first clean ore resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/undeploy",
-      "category": "actions",
-      "id": "undeploy",
-      "path": "assets/art/actions/undeploy.svg",
+      "key": "resources/gold",
+      "category": "resources",
+      "id": "gold",
+      "path": "assets/art/resources/gold.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional undeploy pictogram",
+      "description": "16px-first clean gold resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/north",
-      "category": "actions",
-      "id": "north",
-      "path": "assets/art/actions/north.svg",
+      "key": "resources/metal",
+      "category": "resources",
+      "id": "metal",
+      "path": "assets/art/resources/metal.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional north pictogram",
+      "description": "16px-first clean metal resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/east",
-      "category": "actions",
-      "id": "east",
-      "path": "assets/art/actions/east.svg",
+      "key": "resources/planks",
+      "category": "resources",
+      "id": "planks",
+      "path": "assets/art/resources/planks.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional east pictogram",
+      "description": "16px-first clean planks resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/south",
-      "category": "actions",
-      "id": "south",
-      "path": "assets/art/actions/south.svg",
+      "key": "resources/bricks",
+      "category": "resources",
+      "id": "bricks",
+      "path": "assets/art/resources/bricks.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional south pictogram",
+      "description": "16px-first clean bricks resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/west",
-      "category": "actions",
-      "id": "west",
-      "path": "assets/art/actions/west.svg",
+      "key": "resources/textile",
+      "category": "resources",
+      "id": "textile",
+      "path": "assets/art/resources/textile.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional west pictogram",
+      "description": "16px-first clean textile resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/protect",
-      "category": "actions",
-      "id": "protect",
-      "path": "assets/art/actions/protect.svg",
-      "size": 32,
-      "faction": true,
-      "description": "Functional protect pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/immobilize",
-      "category": "actions",
-      "id": "immobilize",
-      "path": "assets/art/actions/immobilize.svg",
+      "key": "resources/tools",
+      "category": "resources",
+      "id": "tools",
+      "path": "assets/art/resources/tools.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional immobilize pictogram",
+      "description": "16px-first clean tools resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/disable",
-      "category": "actions",
-      "id": "disable",
-      "path": "assets/art/actions/disable.svg",
+      "key": "resources/equipment",
+      "category": "resources",
+      "id": "equipment",
+      "path": "assets/art/resources/equipment.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional disable pictogram",
+      "description": "16px-first clean equipment resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/heal",
-      "category": "actions",
-      "id": "heal",
-      "path": "assets/art/actions/heal.svg",
+      "key": "resources/crystals",
+      "category": "resources",
+      "id": "crystals",
+      "path": "assets/art/resources/crystals.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional heal pictogram",
+      "description": "16px-first clean crystals resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/makeGrass",
-      "category": "actions",
-      "id": "makeGrass",
-      "path": "assets/art/actions/makeGrass.svg",
+      "key": "resources/oil",
+      "category": "resources",
+      "id": "oil",
+      "path": "assets/art/resources/oil.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional makeGrass pictogram",
+      "description": "16px-first clean oil resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/makeFarmland",
-      "category": "actions",
-      "id": "makeFarmland",
-      "path": "assets/art/actions/makeFarmland.svg",
+      "key": "resources/spices",
+      "category": "resources",
+      "id": "spices",
+      "path": "assets/art/resources/spices.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional makeFarmland pictogram",
+      "description": "16px-first clean spices resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/plantForest",
-      "category": "actions",
-      "id": "plantForest",
-      "path": "assets/art/actions/plantForest.svg",
+      "key": "resources/tungsten",
+      "category": "resources",
+      "id": "tungsten",
+      "path": "assets/art/resources/tungsten.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional plantForest pictogram",
+      "description": "16px-first clean tungsten resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/clearForest",
-      "category": "actions",
-      "id": "clearForest",
-      "path": "assets/art/actions/clearForest.svg",
+      "key": "resources/herbs",
+      "category": "resources",
+      "id": "herbs",
+      "path": "assets/art/resources/herbs.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional clearForest pictogram",
+      "description": "16px-first clean herbs resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/removeFarmland",
-      "category": "actions",
-      "id": "removeFarmland",
-      "path": "assets/art/actions/removeFarmland.svg",
+      "key": "resources/pearls",
+      "category": "resources",
+      "id": "pearls",
+      "path": "assets/art/resources/pearls.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional removeFarmland pictogram",
+      "description": "16px-first clean pearls resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/bridge",
-      "category": "actions",
-      "id": "bridge",
-      "path": "assets/art/actions/bridge.svg",
+      "key": "resources/instruments",
+      "category": "resources",
+      "id": "instruments",
+      "path": "assets/art/resources/instruments.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional bridge pictogram",
+      "description": "16px-first clean instruments resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/buildBarricade",
-      "category": "actions",
-      "id": "buildBarricade",
-      "path": "assets/art/actions/buildBarricade.svg",
+      "key": "resources/munitions",
+      "category": "resources",
+      "id": "munitions",
+      "path": "assets/art/resources/munitions.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional buildBarricade pictogram",
+      "description": "16px-first clean munitions resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/dismantleBarricade",
-      "category": "actions",
-      "id": "dismantleBarricade",
-      "path": "assets/art/actions/dismantleBarricade.svg",
+      "key": "resources/luxuries",
+      "category": "resources",
+      "id": "luxuries",
+      "path": "assets/art/resources/luxuries.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional dismantleBarricade pictogram",
+      "description": "16px-first clean luxuries resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/cancelWork",
-      "category": "actions",
-      "id": "cancelWork",
-      "path": "assets/art/actions/cancelWork.svg",
+      "key": "resources/alloy",
+      "category": "resources",
+      "id": "alloy",
+      "path": "assets/art/resources/alloy.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional cancelWork pictogram",
+      "description": "16px-first clean alloy resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/placeTrap",
-      "category": "actions",
-      "id": "placeTrap",
-      "path": "assets/art/actions/placeTrap.svg",
+      "key": "resources/medicine",
+      "category": "resources",
+      "id": "medicine",
+      "path": "assets/art/resources/medicine.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional placeTrap pictogram",
+      "description": "16px-first clean medicine resource silhouette",
       "variantOf": null
     },
     {
-      "key": "actions/placeBomb",
-      "category": "actions",
-      "id": "placeBomb",
-      "path": "assets/art/actions/placeBomb.svg",
+      "key": "resources/jewelry",
+      "category": "resources",
+      "id": "jewelry",
+      "path": "assets/art/resources/jewelry.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional placeBomb pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/disarmTrap",
-      "category": "actions",
-      "id": "disarmTrap",
-      "path": "assets/art/actions/disarmTrap.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional disarmTrap pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/disarmBomb",
-      "category": "actions",
-      "id": "disarmBomb",
-      "path": "assets/art/actions/disarmBomb.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional disarmBomb pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/warning",
-      "category": "actions",
-      "id": "warning",
-      "path": "assets/art/actions/warning.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional warning pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/timer",
-      "category": "actions",
-      "id": "timer",
-      "path": "assets/art/actions/timer.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional timer pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/board",
-      "category": "actions",
-      "id": "board",
-      "path": "assets/art/actions/board.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional board pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/unload",
-      "category": "actions",
-      "id": "unload",
-      "path": "assets/art/actions/unload.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional unload pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/passengers",
-      "category": "actions",
-      "id": "passengers",
-      "path": "assets/art/actions/passengers.svg",
-      "size": 32,
-      "faction": true,
-      "description": "Functional passengers pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/capacity",
-      "category": "actions",
-      "id": "capacity",
-      "path": "assets/art/actions/capacity.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional capacity pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/selectPassenger",
-      "category": "actions",
-      "id": "selectPassenger",
-      "path": "assets/art/actions/selectPassenger.svg",
-      "size": 32,
-      "faction": true,
-      "description": "Functional selectPassenger pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/construct",
-      "category": "actions",
-      "id": "construct",
-      "path": "assets/art/actions/construct.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional construct pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/recruit",
-      "category": "actions",
-      "id": "recruit",
-      "path": "assets/art/actions/recruit.svg",
-      "size": 32,
-      "faction": true,
-      "description": "Functional recruit pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/demolish",
-      "category": "actions",
-      "id": "demolish",
-      "path": "assets/art/actions/demolish.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional demolish pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/productionOn",
-      "category": "actions",
-      "id": "productionOn",
-      "path": "assets/art/actions/productionOn.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional productionOn pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/productionOff",
-      "category": "actions",
-      "id": "productionOff",
-      "path": "assets/art/actions/productionOff.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional productionOff pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/starved",
-      "category": "actions",
-      "id": "starved",
-      "path": "assets/art/actions/starved.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional starved pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/buy",
-      "category": "actions",
-      "id": "buy",
-      "path": "assets/art/actions/buy.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional buy pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/sell",
-      "category": "actions",
-      "id": "sell",
-      "path": "assets/art/actions/sell.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional sell pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/license",
-      "category": "actions",
-      "id": "license",
-      "path": "assets/art/actions/license.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional license pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/locked",
-      "category": "actions",
-      "id": "locked",
-      "path": "assets/art/actions/locked.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional locked pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/unlocked",
-      "category": "actions",
-      "id": "unlocked",
-      "path": "assets/art/actions/unlocked.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional unlocked pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/input",
-      "category": "actions",
-      "id": "input",
-      "path": "assets/art/actions/input.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional input pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/output",
-      "category": "actions",
-      "id": "output",
-      "path": "assets/art/actions/output.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional output pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/capture",
-      "category": "actions",
-      "id": "capture",
-      "path": "assets/art/actions/capture.svg",
-      "size": 32,
-      "faction": true,
-      "description": "Functional capture pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/visibility",
-      "category": "actions",
-      "id": "visibility",
-      "path": "assets/art/actions/visibility.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional visibility pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/detection",
-      "category": "actions",
-      "id": "detection",
-      "path": "assets/art/actions/detection.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional detection pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/mountain",
-      "category": "actions",
-      "id": "mountain",
-      "path": "assets/art/actions/mountain.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional mountain pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/end",
-      "category": "actions",
-      "id": "end",
-      "path": "assets/art/actions/end.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional end pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/next",
-      "category": "actions",
-      "id": "next",
-      "path": "assets/art/actions/next.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional next pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/undo",
-      "category": "actions",
-      "id": "undo",
-      "path": "assets/art/actions/undo.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional undo pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/fit",
-      "category": "actions",
-      "id": "fit",
-      "path": "assets/art/actions/fit.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional fit pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/menu",
-      "category": "actions",
-      "id": "menu",
-      "path": "assets/art/actions/menu.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional menu pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/close",
-      "category": "actions",
-      "id": "close",
-      "path": "assets/art/actions/close.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional close pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/cancel",
-      "category": "actions",
-      "id": "cancel",
-      "path": "assets/art/actions/cancel.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional cancel pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/confirm",
-      "category": "actions",
-      "id": "confirm",
-      "path": "assets/art/actions/confirm.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional confirm pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/expand",
-      "category": "actions",
-      "id": "expand",
-      "path": "assets/art/actions/expand.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional expand pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/collapse",
-      "category": "actions",
-      "id": "collapse",
-      "path": "assets/art/actions/collapse.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional collapse pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/settings",
-      "category": "actions",
-      "id": "settings",
-      "path": "assets/art/actions/settings.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional settings pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/save",
-      "category": "actions",
-      "id": "save",
-      "path": "assets/art/actions/save.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional save pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/load",
-      "category": "actions",
-      "id": "load",
-      "path": "assets/art/actions/load.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional load pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/info",
-      "category": "actions",
-      "id": "info",
-      "path": "assets/art/actions/info.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional info pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/wait",
-      "category": "actions",
-      "id": "wait",
-      "path": "assets/art/actions/wait.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional wait pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/skip",
-      "category": "actions",
-      "id": "skip",
-      "path": "assets/art/actions/skip.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional skip pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/speedNormal",
-      "category": "actions",
-      "id": "speedNormal",
-      "path": "assets/art/actions/speedNormal.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional speedNormal pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/speedFast",
-      "category": "actions",
-      "id": "speedFast",
-      "path": "assets/art/actions/speedFast.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional speedFast pictogram",
-      "variantOf": null
-    },
-    {
-      "key": "actions/speedInstant",
-      "category": "actions",
-      "id": "speedInstant",
-      "path": "assets/art/actions/speedInstant.svg",
-      "size": 32,
-      "faction": false,
-      "description": "Functional speedInstant pictogram",
+      "description": "16px-first clean jewelry resource silhouette",
       "variantOf": null
     },
     {
@@ -2449,7 +1739,717 @@
       "path": "assets/art/actions/hp.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional hp pictogram",
+      "description": "Clean optically weighted hp control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/plantForest",
+      "category": "actions",
+      "id": "plantForest",
+      "path": "assets/art/actions/plantForest.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted plantForest control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/move",
+      "category": "actions",
+      "id": "move",
+      "path": "assets/art/actions/move.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted move control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/attack",
+      "category": "actions",
+      "id": "attack",
+      "path": "assets/art/actions/attack.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted attack control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/construct",
+      "category": "actions",
+      "id": "construct",
+      "path": "assets/art/actions/construct.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted construct control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/heal",
+      "category": "actions",
+      "id": "heal",
+      "path": "assets/art/actions/heal.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted heal control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/end",
+      "category": "actions",
+      "id": "end",
+      "path": "assets/art/actions/end.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted end control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/undo",
+      "category": "actions",
+      "id": "undo",
+      "path": "assets/art/actions/undo.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted undo control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/siegeAttack",
+      "category": "actions",
+      "id": "siegeAttack",
+      "path": "assets/art/actions/siegeAttack.svg",
+      "size": 32,
+      "faction": true,
+      "description": "Clean optically weighted siegeAttack control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/bombard",
+      "category": "actions",
+      "id": "bombard",
+      "path": "assets/art/actions/bombard.svg",
+      "size": 32,
+      "faction": true,
+      "description": "Clean optically weighted bombard control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/sentinelFire",
+      "category": "actions",
+      "id": "sentinelFire",
+      "path": "assets/art/actions/sentinelFire.svg",
+      "size": 32,
+      "faction": true,
+      "description": "Clean optically weighted sentinelFire control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/deploy",
+      "category": "actions",
+      "id": "deploy",
+      "path": "assets/art/actions/deploy.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted deploy control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/undeploy",
+      "category": "actions",
+      "id": "undeploy",
+      "path": "assets/art/actions/undeploy.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted undeploy control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/north",
+      "category": "actions",
+      "id": "north",
+      "path": "assets/art/actions/north.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted north control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/east",
+      "category": "actions",
+      "id": "east",
+      "path": "assets/art/actions/east.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted east control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/south",
+      "category": "actions",
+      "id": "south",
+      "path": "assets/art/actions/south.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted south control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/west",
+      "category": "actions",
+      "id": "west",
+      "path": "assets/art/actions/west.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted west control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/protect",
+      "category": "actions",
+      "id": "protect",
+      "path": "assets/art/actions/protect.svg",
+      "size": 32,
+      "faction": true,
+      "description": "Clean optically weighted protect control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/immobilize",
+      "category": "actions",
+      "id": "immobilize",
+      "path": "assets/art/actions/immobilize.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted immobilize control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/disable",
+      "category": "actions",
+      "id": "disable",
+      "path": "assets/art/actions/disable.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted disable control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/makeGrass",
+      "category": "actions",
+      "id": "makeGrass",
+      "path": "assets/art/actions/makeGrass.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted makeGrass control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/makeFarmland",
+      "category": "actions",
+      "id": "makeFarmland",
+      "path": "assets/art/actions/makeFarmland.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted makeFarmland control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/clearForest",
+      "category": "actions",
+      "id": "clearForest",
+      "path": "assets/art/actions/clearForest.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted clearForest control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/removeFarmland",
+      "category": "actions",
+      "id": "removeFarmland",
+      "path": "assets/art/actions/removeFarmland.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted removeFarmland control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/bridge",
+      "category": "actions",
+      "id": "bridge",
+      "path": "assets/art/actions/bridge.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted bridge control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/buildBarricade",
+      "category": "actions",
+      "id": "buildBarricade",
+      "path": "assets/art/actions/buildBarricade.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted buildBarricade control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/dismantleBarricade",
+      "category": "actions",
+      "id": "dismantleBarricade",
+      "path": "assets/art/actions/dismantleBarricade.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted dismantleBarricade control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/cancelWork",
+      "category": "actions",
+      "id": "cancelWork",
+      "path": "assets/art/actions/cancelWork.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted cancelWork control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/placeTrap",
+      "category": "actions",
+      "id": "placeTrap",
+      "path": "assets/art/actions/placeTrap.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted placeTrap control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/placeBomb",
+      "category": "actions",
+      "id": "placeBomb",
+      "path": "assets/art/actions/placeBomb.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted placeBomb control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/disarmTrap",
+      "category": "actions",
+      "id": "disarmTrap",
+      "path": "assets/art/actions/disarmTrap.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted disarmTrap control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/disarmBomb",
+      "category": "actions",
+      "id": "disarmBomb",
+      "path": "assets/art/actions/disarmBomb.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted disarmBomb control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/warning",
+      "category": "actions",
+      "id": "warning",
+      "path": "assets/art/actions/warning.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted warning control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/timer",
+      "category": "actions",
+      "id": "timer",
+      "path": "assets/art/actions/timer.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted timer control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/board",
+      "category": "actions",
+      "id": "board",
+      "path": "assets/art/actions/board.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted board control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/unload",
+      "category": "actions",
+      "id": "unload",
+      "path": "assets/art/actions/unload.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted unload control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/passengers",
+      "category": "actions",
+      "id": "passengers",
+      "path": "assets/art/actions/passengers.svg",
+      "size": 32,
+      "faction": true,
+      "description": "Clean optically weighted passengers control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/capacity",
+      "category": "actions",
+      "id": "capacity",
+      "path": "assets/art/actions/capacity.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted capacity control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/selectPassenger",
+      "category": "actions",
+      "id": "selectPassenger",
+      "path": "assets/art/actions/selectPassenger.svg",
+      "size": 32,
+      "faction": true,
+      "description": "Clean optically weighted selectPassenger control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/recruit",
+      "category": "actions",
+      "id": "recruit",
+      "path": "assets/art/actions/recruit.svg",
+      "size": 32,
+      "faction": true,
+      "description": "Clean optically weighted recruit control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/demolish",
+      "category": "actions",
+      "id": "demolish",
+      "path": "assets/art/actions/demolish.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted demolish control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/productionOn",
+      "category": "actions",
+      "id": "productionOn",
+      "path": "assets/art/actions/productionOn.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted productionOn control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/productionOff",
+      "category": "actions",
+      "id": "productionOff",
+      "path": "assets/art/actions/productionOff.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted productionOff control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/starved",
+      "category": "actions",
+      "id": "starved",
+      "path": "assets/art/actions/starved.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted starved control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/buy",
+      "category": "actions",
+      "id": "buy",
+      "path": "assets/art/actions/buy.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted buy control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/sell",
+      "category": "actions",
+      "id": "sell",
+      "path": "assets/art/actions/sell.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted sell control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/license",
+      "category": "actions",
+      "id": "license",
+      "path": "assets/art/actions/license.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted license control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/locked",
+      "category": "actions",
+      "id": "locked",
+      "path": "assets/art/actions/locked.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted locked control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/unlocked",
+      "category": "actions",
+      "id": "unlocked",
+      "path": "assets/art/actions/unlocked.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted unlocked control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/input",
+      "category": "actions",
+      "id": "input",
+      "path": "assets/art/actions/input.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted input control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/output",
+      "category": "actions",
+      "id": "output",
+      "path": "assets/art/actions/output.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted output control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/capture",
+      "category": "actions",
+      "id": "capture",
+      "path": "assets/art/actions/capture.svg",
+      "size": 32,
+      "faction": true,
+      "description": "Clean optically weighted capture control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/visibility",
+      "category": "actions",
+      "id": "visibility",
+      "path": "assets/art/actions/visibility.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted visibility control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/detection",
+      "category": "actions",
+      "id": "detection",
+      "path": "assets/art/actions/detection.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted detection control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/mountain",
+      "category": "actions",
+      "id": "mountain",
+      "path": "assets/art/actions/mountain.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted mountain control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/next",
+      "category": "actions",
+      "id": "next",
+      "path": "assets/art/actions/next.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted next control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/fit",
+      "category": "actions",
+      "id": "fit",
+      "path": "assets/art/actions/fit.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted fit control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/menu",
+      "category": "actions",
+      "id": "menu",
+      "path": "assets/art/actions/menu.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted menu control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/close",
+      "category": "actions",
+      "id": "close",
+      "path": "assets/art/actions/close.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted close control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/cancel",
+      "category": "actions",
+      "id": "cancel",
+      "path": "assets/art/actions/cancel.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted cancel control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/confirm",
+      "category": "actions",
+      "id": "confirm",
+      "path": "assets/art/actions/confirm.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted confirm control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/expand",
+      "category": "actions",
+      "id": "expand",
+      "path": "assets/art/actions/expand.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted expand control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/collapse",
+      "category": "actions",
+      "id": "collapse",
+      "path": "assets/art/actions/collapse.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted collapse control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/settings",
+      "category": "actions",
+      "id": "settings",
+      "path": "assets/art/actions/settings.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted settings control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/save",
+      "category": "actions",
+      "id": "save",
+      "path": "assets/art/actions/save.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted save control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/load",
+      "category": "actions",
+      "id": "load",
+      "path": "assets/art/actions/load.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted load control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/info",
+      "category": "actions",
+      "id": "info",
+      "path": "assets/art/actions/info.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted info control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/wait",
+      "category": "actions",
+      "id": "wait",
+      "path": "assets/art/actions/wait.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted wait control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/skip",
+      "category": "actions",
+      "id": "skip",
+      "path": "assets/art/actions/skip.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted skip control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/speedNormal",
+      "category": "actions",
+      "id": "speedNormal",
+      "path": "assets/art/actions/speedNormal.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted speedNormal control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/speedFast",
+      "category": "actions",
+      "id": "speedFast",
+      "path": "assets/art/actions/speedFast.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted speedFast control",
+      "variantOf": null
+    },
+    {
+      "key": "actions/speedInstant",
+      "category": "actions",
+      "id": "speedInstant",
+      "path": "assets/art/actions/speedInstant.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean optically weighted speedInstant control",
       "variantOf": null
     },
     {
@@ -2459,7 +2459,7 @@
       "path": "assets/art/actions/movement.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional movement pictogram",
+      "description": "Clean optically weighted movement control",
       "variantOf": null
     },
     {
@@ -2469,7 +2469,7 @@
       "path": "assets/art/actions/damage.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional damage pictogram",
+      "description": "Clean optically weighted damage control",
       "variantOf": null
     },
     {
@@ -2479,7 +2479,7 @@
       "path": "assets/art/actions/defense.svg",
       "size": 32,
       "faction": true,
-      "description": "Functional defense pictogram",
+      "description": "Clean optically weighted defense control",
       "variantOf": null
     },
     {
@@ -2489,7 +2489,7 @@
       "path": "assets/art/actions/action.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional action pictogram",
+      "description": "Clean optically weighted action control",
       "variantOf": null
     },
     {
@@ -2499,7 +2499,7 @@
       "path": "assets/art/actions/round.svg",
       "size": 32,
       "faction": false,
-      "description": "Functional round pictogram",
+      "description": "Clean optically weighted round control",
       "variantOf": null
     },
     {
@@ -2509,7 +2509,7 @@
       "path": "assets/art/actions/monument.svg",
       "size": 32,
       "faction": true,
-      "description": "Functional monument pictogram",
+      "description": "Clean optically weighted monument control",
       "variantOf": null
     },
     {
@@ -2519,7 +2519,7 @@
       "path": "assets/art/actions/faction.svg",
       "size": 32,
       "faction": true,
-      "description": "Functional faction pictogram",
+      "description": "Clean optically weighted faction control",
       "variantOf": null
     },
     {
@@ -2529,7 +2529,7 @@
       "path": "assets/art/status/immobilized.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate immobilized gameplay overlay",
+      "description": "Separate clean immobilized overlay",
       "variantOf": null
     },
     {
@@ -2539,7 +2539,7 @@
       "path": "assets/art/status/disabled.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate disabled gameplay overlay",
+      "description": "Separate clean disabled overlay",
       "variantOf": null
     },
     {
@@ -2549,7 +2549,7 @@
       "path": "assets/art/status/protected.svg",
       "size": 32,
       "faction": true,
-      "description": "Separate protected gameplay overlay",
+      "description": "Separate clean protected overlay",
       "variantOf": null
     },
     {
@@ -2559,7 +2559,7 @@
       "path": "assets/art/status/deployed.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate deployed gameplay overlay",
+      "description": "Separate clean deployed overlay",
       "variantOf": null
     },
     {
@@ -2569,7 +2569,7 @@
       "path": "assets/art/status/carrying.svg",
       "size": 32,
       "faction": true,
-      "description": "Separate carrying gameplay overlay",
+      "description": "Separate clean carrying overlay",
       "variantOf": null
     },
     {
@@ -2579,7 +2579,7 @@
       "path": "assets/art/status/exhausted.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate exhausted gameplay overlay",
+      "description": "Separate clean exhausted overlay",
       "variantOf": null
     },
     {
@@ -2589,7 +2589,7 @@
       "path": "assets/art/status/healing.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate healing gameplay overlay",
+      "description": "Separate clean healing overlay",
       "variantOf": null
     },
     {
@@ -2599,7 +2599,7 @@
       "path": "assets/art/status/charged.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate charged gameplay overlay",
+      "description": "Separate clean charged overlay",
       "variantOf": null
     },
     {
@@ -2609,7 +2609,7 @@
       "path": "assets/art/status/spent.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate spent gameplay overlay",
+      "description": "Separate clean spent overlay",
       "variantOf": null
     },
     {
@@ -2619,7 +2619,7 @@
       "path": "assets/art/status/construction.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate construction gameplay overlay",
+      "description": "Separate clean construction overlay",
       "variantOf": null
     },
     {
@@ -2629,7 +2629,7 @@
       "path": "assets/art/status/paused.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate paused gameplay overlay",
+      "description": "Separate clean paused overlay",
       "variantOf": null
     },
     {
@@ -2639,7 +2639,7 @@
       "path": "assets/art/status/starved.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate starved gameplay overlay",
+      "description": "Separate clean starved overlay",
       "variantOf": null
     },
     {
@@ -2649,7 +2649,7 @@
       "path": "assets/art/status/selected.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate selected gameplay overlay",
+      "description": "Separate clean selected overlay",
       "variantOf": null
     },
     {
@@ -2659,7 +2659,7 @@
       "path": "assets/art/status/reach.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate reach gameplay overlay",
+      "description": "Separate clean reach overlay",
       "variantOf": null
     },
     {
@@ -2669,7 +2669,7 @@
       "path": "assets/art/status/target.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate target gameplay overlay",
+      "description": "Separate clean target overlay",
       "variantOf": null
     },
     {
@@ -2679,7 +2679,7 @@
       "path": "assets/art/status/invalid.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate invalid gameplay overlay",
+      "description": "Separate clean invalid overlay",
       "variantOf": null
     },
     {
@@ -2689,7 +2689,7 @@
       "path": "assets/art/status/supply.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate supply gameplay overlay",
+      "description": "Separate clean supply overlay",
       "variantOf": null
     },
     {
@@ -2699,7 +2699,7 @@
       "path": "assets/art/status/capture.svg",
       "size": 32,
       "faction": true,
-      "description": "Separate capture gameplay overlay",
+      "description": "Separate clean capture overlay",
       "variantOf": null
     },
     {
@@ -2709,7 +2709,7 @@
       "path": "assets/art/status/recruitment.svg",
       "size": 32,
       "faction": true,
-      "description": "Separate recruitment gameplay overlay",
+      "description": "Separate clean recruitment overlay",
       "variantOf": null
     },
     {
@@ -2719,7 +2719,7 @@
       "path": "assets/art/status/warning.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate warning gameplay overlay",
+      "description": "Separate clean warning overlay",
       "variantOf": null
     },
     {
@@ -2729,7 +2729,7 @@
       "path": "assets/art/status/timer.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate timer gameplay overlay",
+      "description": "Separate clean timer overlay",
       "variantOf": null
     },
     {
@@ -2739,7 +2739,7 @@
       "path": "assets/art/status/stale.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate stale gameplay overlay",
+      "description": "Separate clean stale overlay",
       "variantOf": null
     },
     {
@@ -2749,7 +2749,7 @@
       "path": "assets/art/status/organic.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate organic gameplay overlay",
+      "description": "Separate clean organic overlay",
       "variantOf": null
     },
     {
@@ -2759,7 +2759,7 @@
       "path": "assets/art/status/mechanical.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate mechanical gameplay overlay",
+      "description": "Separate clean mechanical overlay",
       "variantOf": null
     },
     {
@@ -2769,7 +2769,7 @@
       "path": "assets/art/status/north.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate north gameplay overlay",
+      "description": "Separate clean north overlay",
       "variantOf": null
     },
     {
@@ -2779,7 +2779,7 @@
       "path": "assets/art/status/east.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate east gameplay overlay",
+      "description": "Separate clean east overlay",
       "variantOf": null
     },
     {
@@ -2789,7 +2789,7 @@
       "path": "assets/art/status/south.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate south gameplay overlay",
+      "description": "Separate clean south overlay",
       "variantOf": null
     },
     {
@@ -2799,7 +2799,7 @@
       "path": "assets/art/status/west.svg",
       "size": 32,
       "faction": false,
-      "description": "Separate west gameplay overlay",
+      "description": "Separate clean west overlay",
       "variantOf": null
     }
   ]

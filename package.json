@@ -1,6 +1,6 @@
 {
   "name": "verdant-frontiers",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,7 +8,9 @@
     "build": "node scripts/build.mjs",
     "test": "npm run build && node --test tests/*.test.mjs",
     "android": "sh scripts/build-android.sh",
-    "simulate": "npm run build && node scripts/simulate-v3.mjs"
+    "simulate": "npm run build && node scripts/simulate-v3.mjs",
+    "art:validate": "npm run build && node scripts/validate-art.mjs",
+    "art:gallery": "node scripts/gallery-art.mjs"
   },
   "devDependencies": {
     "fake-indexeddb": "6.2.5",

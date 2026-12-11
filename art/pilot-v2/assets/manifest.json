@@ -1,0 +1,295 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "key": "units/worker",
+      "category": "units",
+      "id": "worker",
+      "path": "art/pilot-v2/assets/units/worker.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot worker",
+      "variantOf": null
+    },
+    {
+      "key": "units/scout",
+      "category": "units",
+      "id": "scout",
+      "path": "art/pilot-v2/assets/units/scout.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot scout",
+      "variantOf": null
+    },
+    {
+      "key": "units/fighter",
+      "category": "units",
+      "id": "fighter",
+      "path": "art/pilot-v2/assets/units/fighter.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot fighter",
+      "variantOf": null
+    },
+    {
+      "key": "units/guardian",
+      "category": "units",
+      "id": "guardian",
+      "path": "art/pilot-v2/assets/units/guardian.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot guardian",
+      "variantOf": null
+    },
+    {
+      "key": "units/siege",
+      "category": "units",
+      "id": "siege",
+      "path": "art/pilot-v2/assets/units/siege.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot siege",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/hq",
+      "category": "buildings",
+      "id": "hq",
+      "path": "art/pilot-v2/assets/buildings/hq.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot hq",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/lumber",
+      "category": "buildings",
+      "id": "lumber",
+      "path": "art/pilot-v2/assets/buildings/lumber.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot lumber",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/farm",
+      "category": "buildings",
+      "id": "farm",
+      "path": "art/pilot-v2/assets/buildings/farm.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot farm",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/mine",
+      "category": "buildings",
+      "id": "mine",
+      "path": "art/pilot-v2/assets/buildings/mine.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot mine",
+      "variantOf": null
+    },
+    {
+      "key": "buildings/watchtower",
+      "category": "buildings",
+      "id": "watchtower",
+      "path": "art/pilot-v2/assets/buildings/watchtower.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot watchtower",
+      "variantOf": null
+    },
+    {
+      "key": "terrain/farmland",
+      "category": "terrain",
+      "id": "farmland",
+      "path": "art/pilot-v2/assets/terrain/farmland.svg",
+      "size": 64,
+      "faction": false,
+      "description": "Clean-v2 pilot farmland",
+      "variantOf": null
+    },
+    {
+      "key": "terrain/grass",
+      "category": "terrain",
+      "id": "grass",
+      "path": "art/pilot-v2/assets/terrain/grass.svg",
+      "size": 64,
+      "faction": false,
+      "description": "Clean-v2 pilot grass",
+      "variantOf": null
+    },
+    {
+      "key": "terrain/forest",
+      "category": "terrain",
+      "id": "forest",
+      "path": "art/pilot-v2/assets/terrain/forest.svg",
+      "size": 64,
+      "faction": false,
+      "description": "Clean-v2 pilot forest",
+      "variantOf": null
+    },
+    {
+      "key": "terrain/mountain",
+      "category": "terrain",
+      "id": "mountain",
+      "path": "art/pilot-v2/assets/terrain/mountain.svg",
+      "size": 64,
+      "faction": false,
+      "description": "Clean-v2 pilot mountain",
+      "variantOf": null
+    },
+    {
+      "key": "terrain/water",
+      "category": "terrain",
+      "id": "water",
+      "path": "art/pilot-v2/assets/terrain/water.svg",
+      "size": 64,
+      "faction": false,
+      "description": "Clean-v2 pilot water",
+      "variantOf": null
+    },
+    {
+      "key": "resources/wood",
+      "category": "resources",
+      "id": "wood",
+      "path": "art/pilot-v2/assets/resources/wood.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot wood",
+      "variantOf": null
+    },
+    {
+      "key": "resources/food",
+      "category": "resources",
+      "id": "food",
+      "path": "art/pilot-v2/assets/resources/food.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot food",
+      "variantOf": null
+    },
+    {
+      "key": "resources/ore",
+      "category": "resources",
+      "id": "ore",
+      "path": "art/pilot-v2/assets/resources/ore.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot ore",
+      "variantOf": null
+    },
+    {
+      "key": "resources/gold",
+      "category": "resources",
+      "id": "gold",
+      "path": "art/pilot-v2/assets/resources/gold.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot gold",
+      "variantOf": null
+    },
+    {
+      "key": "resources/metal",
+      "category": "resources",
+      "id": "metal",
+      "path": "art/pilot-v2/assets/resources/metal.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot metal",
+      "variantOf": null
+    },
+    {
+      "key": "actions/hp",
+      "category": "actions",
+      "id": "hp",
+      "path": "art/pilot-v2/assets/actions/hp.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot hp",
+      "variantOf": null
+    },
+    {
+      "key": "actions/plantForest",
+      "category": "actions",
+      "id": "plantForest",
+      "path": "art/pilot-v2/assets/actions/plantForest.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot plantForest",
+      "variantOf": null
+    },
+    {
+      "key": "actions/move",
+      "category": "actions",
+      "id": "move",
+      "path": "art/pilot-v2/assets/actions/move.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot move",
+      "variantOf": null
+    },
+    {
+      "key": "actions/attack",
+      "category": "actions",
+      "id": "attack",
+      "path": "art/pilot-v2/assets/actions/attack.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot attack",
+      "variantOf": null
+    },
+    {
+      "key": "actions/construct",
+      "category": "actions",
+      "id": "construct",
+      "path": "art/pilot-v2/assets/actions/construct.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot construct",
+      "variantOf": null
+    },
+    {
+      "key": "actions/heal",
+      "category": "actions",
+      "id": "heal",
+      "path": "art/pilot-v2/assets/actions/heal.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot heal",
+      "variantOf": null
+    },
+    {
+      "key": "actions/end",
+      "category": "actions",
+      "id": "end",
+      "path": "art/pilot-v2/assets/actions/end.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot end",
+      "variantOf": null
+    },
+    {
+      "key": "actions/undo",
+      "category": "actions",
+      "id": "undo",
+      "path": "art/pilot-v2/assets/actions/undo.svg",
+      "size": 32,
+      "faction": false,
+      "description": "Clean-v2 pilot undo",
+      "variantOf": null
+    },
+    {
+      "key": "deposits/crystals-mountain",
+      "category": "deposits",
+      "id": "crystals-mountain",
+      "path": "art/pilot-v2/assets/deposits/crystals-mountain.svg",
+      "size": 64,
+      "faction": false,
+      "description": "Quiet mineral overlay",
+      "variantOf": "crystals"
+    }
+  ]
+}

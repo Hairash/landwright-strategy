@@ -42,3 +42,7 @@ No physical Android browser/device automation session was available. UI tests us
 ## 3.1 vector artwork update
 
 The complete original storybook SVG pack replaces map pawns, roof letters and menu placeholders. All 22 resource quantities remain visible, and contextual portraits reuse map art. Portrait play, Fit/pinch zoom, fog, tooltips and saved cameras remain supported. See [art/README.md](art/README.md), [offline gallery](art/gallery.html), and [verification](docs/vector-art-verification.md). APK version 3.1.0 (8) uses the existing package and private signing identity.
+
+## 3.2 clean vector redesign
+
+Version **3.2.0 (9)** replaces the prior artwork with the clean geometric direction in [the new brief](docs/clean-vector-art-v2.md): simpler silhouettes, quiet terrain, consistent outlines, grounded map tokens and separate HP/ownership footers. All 280 asset IDs, gameplay rules, portrait layout, resource counts, tooltips, saves and camera behavior remain supported. See [the full gallery](art/gallery.html), [pilot comparison](art/pilot-v2/gallery.html), [art instructions](art/README.md), and [release verification](docs/clean-vector-v2-verification.md). The previous SVG pack remains under `art/legacy-v1/` for comparison.
