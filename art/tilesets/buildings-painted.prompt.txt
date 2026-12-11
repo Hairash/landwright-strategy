@@ -1,0 +1,8 @@
+Imagegen edit target: art/tilesets/buildings.png
+Transparent background requested. Same five columns/four rows and 20 objects in source order. Crisp outlined storybook vector-like sprites matching the supplied family; strong dark outlines, warm cream stone/plaster, brown timber, gold harvest/cargo, neutral gray metal, readable at 48px.
+
+Mark one meaningful entire ownership surface saturated magenta #ff00ff: full roof faces, canvas awnings or tent panels. Never a thin line or arbitrary horizontal cutoff. Preserve neutral structural materials, medical red cross and cargo. No other magenta/purple/blue regions; potion green, water muted gray teal. Add a corner cloth flag when no suitable surface exists. No labels, frames or background.
+
+Rows: HQ, farmhouse, wheat field, lumber shed, mine; furnace, watermill, market, warehouse, apothecary; hospital, harbor, shipyard, lighthouse, watchtower; fort, wooden palisade, stone wall, obelisk, ballista.
+
+Accepted result preserved source positions and painted complete roofs/awnings and hospital canvas. It omitted several requested flags and the apothecary roof; the deterministic code-native corner-flag layer completes those masks during authoring. Generated raw sheet is an ownership template only and is never shown directly in the game.

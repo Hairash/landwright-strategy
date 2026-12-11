@@ -1116,7 +1116,12 @@
         "assets/sprites/buildings/hq-2.png",
         "assets/sprites/buildings/hq-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/hq-base.png",
+        "mask": "assets/sprites/buildings/hq-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1143,7 +1148,12 @@
         "assets/sprites/buildings/lumber-2.png",
         "assets/sprites/buildings/lumber-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/lumber-base.png",
+        "mask": "assets/sprites/buildings/lumber-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1170,7 +1180,12 @@
         "assets/sprites/buildings/farm-2.png",
         "assets/sprites/buildings/farm-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/farm-base.png",
+        "mask": "assets/sprites/buildings/farm-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color food identity.",
       "layers": [
         {
@@ -1207,7 +1222,12 @@
         "assets/sprites/buildings/mine-2.png",
         "assets/sprites/buildings/mine-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/mine-base.png",
+        "mask": "assets/sprites/buildings/mine-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1234,7 +1254,12 @@
         "assets/sprites/buildings/fishery-2.png",
         "assets/sprites/buildings/fishery-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/fishery-base.png",
+        "mask": "assets/sprites/buildings/fishery-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color pearls identity.",
       "layers": [
         {
@@ -1271,7 +1296,12 @@
         "assets/sprites/buildings/weaver-2.png",
         "assets/sprites/buildings/weaver-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/weaver-base.png",
+        "mask": "assets/sprites/buildings/weaver-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color textile identity.",
       "layers": [
         {
@@ -1308,7 +1338,12 @@
         "assets/sprites/buildings/sawmill-2.png",
         "assets/sprites/buildings/sawmill-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/sawmill-base.png",
+        "mask": "assets/sprites/buildings/sawmill-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color tools identity.",
       "layers": [
         {
@@ -1345,7 +1380,12 @@
         "assets/sprites/buildings/watermill-2.png",
         "assets/sprites/buildings/watermill-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/watermill-base.png",
+        "mask": "assets/sprites/buildings/watermill-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1372,7 +1412,12 @@
         "assets/sprites/buildings/masonry-2.png",
         "assets/sprites/buildings/masonry-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/masonry-base.png",
+        "mask": "assets/sprites/buildings/masonry-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color bricks identity.",
       "layers": [
         {
@@ -1409,7 +1454,12 @@
         "assets/sprites/buildings/smelter-2.png",
         "assets/sprites/buildings/smelter-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/smelter-base.png",
+        "mask": "assets/sprites/buildings/smelter-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1436,7 +1486,12 @@
         "assets/sprites/buildings/toolmaker-2.png",
         "assets/sprites/buildings/toolmaker-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/toolmaker-base.png",
+        "mask": "assets/sprites/buildings/toolmaker-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color tools identity.",
       "layers": [
         {
@@ -1473,7 +1528,12 @@
         "assets/sprites/buildings/armory-2.png",
         "assets/sprites/buildings/armory-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/armory-base.png",
+        "mask": "assets/sprites/buildings/armory-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color equipment identity.",
       "layers": [
         {
@@ -1510,7 +1570,12 @@
         "assets/sprites/buildings/agriculture-2.png",
         "assets/sprites/buildings/agriculture-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/agriculture-base.png",
+        "mask": "assets/sprites/buildings/agriculture-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color herbs identity.",
       "layers": [
         {
@@ -1547,7 +1612,12 @@
         "assets/sprites/buildings/engineering-2.png",
         "assets/sprites/buildings/engineering-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/engineering-base.png",
+        "mask": "assets/sprites/buildings/engineering-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color instruments identity.",
       "layers": [
         {
@@ -1584,7 +1654,12 @@
         "assets/sprites/buildings/training-2.png",
         "assets/sprites/buildings/training-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/training-base.png",
+        "mask": "assets/sprites/buildings/training-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color equipment identity.",
       "layers": [
         {
@@ -1621,7 +1696,12 @@
         "assets/sprites/buildings/explorers-2.png",
         "assets/sprites/buildings/explorers-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/explorers-base.png",
+        "mask": "assets/sprites/buildings/explorers-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color instruments identity.",
       "layers": [
         {
@@ -1658,7 +1738,12 @@
         "assets/sprites/buildings/merchants-2.png",
         "assets/sprites/buildings/merchants-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/merchants-base.png",
+        "mask": "assets/sprites/buildings/merchants-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color gold identity.",
       "layers": [
         {
@@ -1695,7 +1780,12 @@
         "assets/sprites/buildings/market-2.png",
         "assets/sprites/buildings/market-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/market-base.png",
+        "mask": "assets/sprites/buildings/market-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1722,7 +1812,12 @@
         "assets/sprites/buildings/barracks-2.png",
         "assets/sprites/buildings/barracks-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/barracks-base.png",
+        "mask": "assets/sprites/buildings/barracks-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color equipment identity.",
       "layers": [
         {
@@ -1759,7 +1854,12 @@
         "assets/sprites/buildings/workshop-2.png",
         "assets/sprites/buildings/workshop-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/workshop-base.png",
+        "mask": "assets/sprites/buildings/workshop-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1786,7 +1886,12 @@
         "assets/sprites/buildings/watchtower-2.png",
         "assets/sprites/buildings/watchtower-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/watchtower-base.png",
+        "mask": "assets/sprites/buildings/watchtower-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1813,7 +1918,12 @@
         "assets/sprites/buildings/fort-2.png",
         "assets/sprites/buildings/fort-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/fort-base.png",
+        "mask": "assets/sprites/buildings/fort-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1840,7 +1950,12 @@
         "assets/sprites/buildings/shipyard-2.png",
         "assets/sprites/buildings/shipyard-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/shipyard-base.png",
+        "mask": "assets/sprites/buildings/shipyard-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1867,7 +1982,12 @@
         "assets/sprites/buildings/lighthouse-2.png",
         "assets/sprites/buildings/lighthouse-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/lighthouse-base.png",
+        "mask": "assets/sprites/buildings/lighthouse-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1894,7 +2014,12 @@
         "assets/sprites/buildings/monument-2.png",
         "assets/sprites/buildings/monument-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/monument-base.png",
+        "mask": "assets/sprites/buildings/monument-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -1921,7 +2046,12 @@
         "assets/sprites/buildings/crystalMine-2.png",
         "assets/sprites/buildings/crystalMine-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/crystalMine-base.png",
+        "mask": "assets/sprites/buildings/crystalMine-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color crystals identity.",
       "layers": [
         {
@@ -1958,7 +2088,12 @@
         "assets/sprites/buildings/oilWell-2.png",
         "assets/sprites/buildings/oilWell-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/oilWell-base.png",
+        "mask": "assets/sprites/buildings/oilWell-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color oil identity.",
       "layers": [
         {
@@ -1995,7 +2130,12 @@
         "assets/sprites/buildings/spiceGarden-2.png",
         "assets/sprites/buildings/spiceGarden-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/spiceGarden-base.png",
+        "mask": "assets/sprites/buildings/spiceGarden-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color spices identity.",
       "layers": [
         {
@@ -2032,7 +2172,12 @@
         "assets/sprites/buildings/tungstenMine-2.png",
         "assets/sprites/buildings/tungstenMine-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/tungstenMine-base.png",
+        "mask": "assets/sprites/buildings/tungstenMine-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color tungsten identity.",
       "layers": [
         {
@@ -2069,7 +2214,12 @@
         "assets/sprites/buildings/herbGarden-2.png",
         "assets/sprites/buildings/herbGarden-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/herbGarden-base.png",
+        "mask": "assets/sprites/buildings/herbGarden-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color herbs identity.",
       "layers": [
         {
@@ -2106,7 +2256,12 @@
         "assets/sprites/buildings/pearlCollector-2.png",
         "assets/sprites/buildings/pearlCollector-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/pearlCollector-base.png",
+        "mask": "assets/sprites/buildings/pearlCollector-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color pearls identity.",
       "layers": [
         {
@@ -2143,7 +2298,12 @@
         "assets/sprites/buildings/precision-2.png",
         "assets/sprites/buildings/precision-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/precision-base.png",
+        "mask": "assets/sprites/buildings/precision-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color instruments identity.",
       "layers": [
         {
@@ -2180,7 +2340,12 @@
         "assets/sprites/buildings/refinery-2.png",
         "assets/sprites/buildings/refinery-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/refinery-base.png",
+        "mask": "assets/sprites/buildings/refinery-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color oil identity.",
       "layers": [
         {
@@ -2217,7 +2382,12 @@
         "assets/sprites/buildings/luxury-2.png",
         "assets/sprites/buildings/luxury-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/luxury-base.png",
+        "mask": "assets/sprites/buildings/luxury-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color luxuries identity.",
       "layers": [
         {
@@ -2254,7 +2424,12 @@
         "assets/sprites/buildings/alloyForge-2.png",
         "assets/sprites/buildings/alloyForge-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/alloyForge-base.png",
+        "mask": "assets/sprites/buildings/alloyForge-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color alloy identity.",
       "layers": [
         {
@@ -2301,7 +2476,12 @@
         "assets/sprites/buildings/apothecaryGuild-2.png",
         "assets/sprites/buildings/apothecaryGuild-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/apothecaryGuild-base.png",
+        "mask": "assets/sprites/buildings/apothecaryGuild-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -2328,7 +2508,12 @@
         "assets/sprites/buildings/jeweler-2.png",
         "assets/sprites/buildings/jeweler-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/jeweler-base.png",
+        "mask": "assets/sprites/buildings/jeweler-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color jewelry identity.",
       "layers": [
         {
@@ -2365,7 +2550,12 @@
         "assets/sprites/buildings/fortification-2.png",
         "assets/sprites/buildings/fortification-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/fortification-base.png",
+        "mask": "assets/sprites/buildings/fortification-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color alloy identity.",
       "layers": [
         {
@@ -2412,7 +2602,12 @@
         "assets/sprites/buildings/exchange-2.png",
         "assets/sprites/buildings/exchange-3.png"
       ],
-      "recipe": "role-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/exchange-base.png",
+        "mask": "assets/sprites/buildings/exchange-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-role-composite",
       "note": "Supplied building plus large fixed-color instruments identity.",
       "layers": [
         {
@@ -2449,7 +2644,12 @@
         "assets/sprites/buildings/harbor-2.png",
         "assets/sprites/buildings/harbor-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/harbor-base.png",
+        "mask": "assets/sprites/buildings/harbor-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -2476,7 +2676,12 @@
         "assets/sprites/buildings/ballista-2.png",
         "assets/sprites/buildings/ballista-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/ballista-base.png",
+        "mask": "assets/sprites/buildings/ballista-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -2503,7 +2708,12 @@
         "assets/sprites/buildings/hospital-2.png",
         "assets/sprites/buildings/hospital-3.png"
       ],
-      "recipe": "direct",
+      "paint": {
+        "base": "assets/sprites/buildings/hospital-base.png",
+        "mask": "assets/sprites/buildings/hospital-mask.png",
+        "region": "roof/awning/tent"
+      },
+      "recipe": "artist-masked-direct",
       "note": "",
       "layers": [
         {
@@ -2530,7 +2740,12 @@
         "assets/sprites/buildings/wall-2.png",
         "assets/sprites/buildings/wall-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-base.png",
+        "mask": "assets/sprites/buildings/wall-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 0",
       "layers": [
         {
@@ -2557,7 +2772,12 @@
         "assets/sprites/buildings/wall-1-2.png",
         "assets/sprites/buildings/wall-1-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-1-base.png",
+        "mask": "assets/sprites/buildings/wall-1-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 1",
       "layers": [
         {
@@ -2596,7 +2816,12 @@
         "assets/sprites/buildings/wall-2-2.png",
         "assets/sprites/buildings/wall-2-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-2-base.png",
+        "mask": "assets/sprites/buildings/wall-2-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 2",
       "layers": [
         {
@@ -2635,7 +2860,12 @@
         "assets/sprites/buildings/wall-3-2.png",
         "assets/sprites/buildings/wall-3-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-3-base.png",
+        "mask": "assets/sprites/buildings/wall-3-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 3",
       "layers": [
         {
@@ -2686,7 +2916,12 @@
         "assets/sprites/buildings/wall-4-2.png",
         "assets/sprites/buildings/wall-4-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-4-base.png",
+        "mask": "assets/sprites/buildings/wall-4-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 4",
       "layers": [
         {
@@ -2725,7 +2960,12 @@
         "assets/sprites/buildings/wall-5-2.png",
         "assets/sprites/buildings/wall-5-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-5-base.png",
+        "mask": "assets/sprites/buildings/wall-5-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 5",
       "layers": [
         {
@@ -2776,7 +3016,12 @@
         "assets/sprites/buildings/wall-6-2.png",
         "assets/sprites/buildings/wall-6-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-6-base.png",
+        "mask": "assets/sprites/buildings/wall-6-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 6",
       "layers": [
         {
@@ -2827,7 +3072,12 @@
         "assets/sprites/buildings/wall-7-2.png",
         "assets/sprites/buildings/wall-7-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-7-base.png",
+        "mask": "assets/sprites/buildings/wall-7-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 7",
       "layers": [
         {
@@ -2890,7 +3140,12 @@
         "assets/sprites/buildings/wall-8-2.png",
         "assets/sprites/buildings/wall-8-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-8-base.png",
+        "mask": "assets/sprites/buildings/wall-8-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 8",
       "layers": [
         {
@@ -2929,7 +3184,12 @@
         "assets/sprites/buildings/wall-9-2.png",
         "assets/sprites/buildings/wall-9-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-9-base.png",
+        "mask": "assets/sprites/buildings/wall-9-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 9",
       "layers": [
         {
@@ -2980,7 +3240,12 @@
         "assets/sprites/buildings/wall-10-2.png",
         "assets/sprites/buildings/wall-10-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-10-base.png",
+        "mask": "assets/sprites/buildings/wall-10-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 10",
       "layers": [
         {
@@ -3031,7 +3296,12 @@
         "assets/sprites/buildings/wall-11-2.png",
         "assets/sprites/buildings/wall-11-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-11-base.png",
+        "mask": "assets/sprites/buildings/wall-11-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 11",
       "layers": [
         {
@@ -3094,7 +3364,12 @@
         "assets/sprites/buildings/wall-12-2.png",
         "assets/sprites/buildings/wall-12-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-12-base.png",
+        "mask": "assets/sprites/buildings/wall-12-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 12",
       "layers": [
         {
@@ -3145,7 +3420,12 @@
         "assets/sprites/buildings/wall-13-2.png",
         "assets/sprites/buildings/wall-13-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-13-base.png",
+        "mask": "assets/sprites/buildings/wall-13-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 13",
       "layers": [
         {
@@ -3208,7 +3488,12 @@
         "assets/sprites/buildings/wall-14-2.png",
         "assets/sprites/buildings/wall-14-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-14-base.png",
+        "mask": "assets/sprites/buildings/wall-14-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 14",
       "layers": [
         {
@@ -3271,7 +3556,12 @@
         "assets/sprites/buildings/wall-15-2.png",
         "assets/sprites/buildings/wall-15-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/wall-15-base.png",
+        "mask": "assets/sprites/buildings/wall-15-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 15",
       "layers": [
         {
@@ -3346,7 +3636,12 @@
         "assets/sprites/buildings/stonewall-2.png",
         "assets/sprites/buildings/stonewall-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-base.png",
+        "mask": "assets/sprites/buildings/stonewall-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 0",
       "layers": [
         {
@@ -3373,7 +3668,12 @@
         "assets/sprites/buildings/stonewall-1-2.png",
         "assets/sprites/buildings/stonewall-1-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-1-base.png",
+        "mask": "assets/sprites/buildings/stonewall-1-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 1",
       "layers": [
         {
@@ -3412,7 +3712,12 @@
         "assets/sprites/buildings/stonewall-2-2.png",
         "assets/sprites/buildings/stonewall-2-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-2-base.png",
+        "mask": "assets/sprites/buildings/stonewall-2-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 2",
       "layers": [
         {
@@ -3451,7 +3756,12 @@
         "assets/sprites/buildings/stonewall-3-2.png",
         "assets/sprites/buildings/stonewall-3-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-3-base.png",
+        "mask": "assets/sprites/buildings/stonewall-3-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 3",
       "layers": [
         {
@@ -3502,7 +3812,12 @@
         "assets/sprites/buildings/stonewall-4-2.png",
         "assets/sprites/buildings/stonewall-4-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-4-base.png",
+        "mask": "assets/sprites/buildings/stonewall-4-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 4",
       "layers": [
         {
@@ -3541,7 +3856,12 @@
         "assets/sprites/buildings/stonewall-5-2.png",
         "assets/sprites/buildings/stonewall-5-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-5-base.png",
+        "mask": "assets/sprites/buildings/stonewall-5-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 5",
       "layers": [
         {
@@ -3592,7 +3912,12 @@
         "assets/sprites/buildings/stonewall-6-2.png",
         "assets/sprites/buildings/stonewall-6-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-6-base.png",
+        "mask": "assets/sprites/buildings/stonewall-6-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 6",
       "layers": [
         {
@@ -3643,7 +3968,12 @@
         "assets/sprites/buildings/stonewall-7-2.png",
         "assets/sprites/buildings/stonewall-7-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-7-base.png",
+        "mask": "assets/sprites/buildings/stonewall-7-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 7",
       "layers": [
         {
@@ -3706,7 +4036,12 @@
         "assets/sprites/buildings/stonewall-8-2.png",
         "assets/sprites/buildings/stonewall-8-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-8-base.png",
+        "mask": "assets/sprites/buildings/stonewall-8-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 8",
       "layers": [
         {
@@ -3745,7 +4080,12 @@
         "assets/sprites/buildings/stonewall-9-2.png",
         "assets/sprites/buildings/stonewall-9-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-9-base.png",
+        "mask": "assets/sprites/buildings/stonewall-9-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 9",
       "layers": [
         {
@@ -3796,7 +4136,12 @@
         "assets/sprites/buildings/stonewall-10-2.png",
         "assets/sprites/buildings/stonewall-10-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-10-base.png",
+        "mask": "assets/sprites/buildings/stonewall-10-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 10",
       "layers": [
         {
@@ -3847,7 +4192,12 @@
         "assets/sprites/buildings/stonewall-11-2.png",
         "assets/sprites/buildings/stonewall-11-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-11-base.png",
+        "mask": "assets/sprites/buildings/stonewall-11-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 11",
       "layers": [
         {
@@ -3910,7 +4260,12 @@
         "assets/sprites/buildings/stonewall-12-2.png",
         "assets/sprites/buildings/stonewall-12-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-12-base.png",
+        "mask": "assets/sprites/buildings/stonewall-12-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 12",
       "layers": [
         {
@@ -3961,7 +4316,12 @@
         "assets/sprites/buildings/stonewall-13-2.png",
         "assets/sprites/buildings/stonewall-13-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-13-base.png",
+        "mask": "assets/sprites/buildings/stonewall-13-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 13",
       "layers": [
         {
@@ -4024,7 +4384,12 @@
         "assets/sprites/buildings/stonewall-14-2.png",
         "assets/sprites/buildings/stonewall-14-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-14-base.png",
+        "mask": "assets/sprites/buildings/stonewall-14-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 14",
       "layers": [
         {
@@ -4087,7 +4452,12 @@
         "assets/sprites/buildings/stonewall-15-2.png",
         "assets/sprites/buildings/stonewall-15-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/stonewall-15-base.png",
+        "mask": "assets/sprites/buildings/stonewall-15-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 15",
       "layers": [
         {
@@ -4162,7 +4532,12 @@
         "assets/sprites/buildings/reinforcedWall-2.png",
         "assets/sprites/buildings/reinforcedWall-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 0",
       "layers": [
         {
@@ -4209,7 +4584,12 @@
         "assets/sprites/buildings/reinforcedWall-1-2.png",
         "assets/sprites/buildings/reinforcedWall-1-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-1-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-1-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 1",
       "layers": [
         {
@@ -4268,7 +4648,12 @@
         "assets/sprites/buildings/reinforcedWall-2-2.png",
         "assets/sprites/buildings/reinforcedWall-2-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-2-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-2-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 2",
       "layers": [
         {
@@ -4327,7 +4712,12 @@
         "assets/sprites/buildings/reinforcedWall-3-2.png",
         "assets/sprites/buildings/reinforcedWall-3-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-3-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-3-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 3",
       "layers": [
         {
@@ -4398,7 +4788,12 @@
         "assets/sprites/buildings/reinforcedWall-4-2.png",
         "assets/sprites/buildings/reinforcedWall-4-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-4-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-4-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 4",
       "layers": [
         {
@@ -4457,7 +4852,12 @@
         "assets/sprites/buildings/reinforcedWall-5-2.png",
         "assets/sprites/buildings/reinforcedWall-5-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-5-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-5-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 5",
       "layers": [
         {
@@ -4528,7 +4928,12 @@
         "assets/sprites/buildings/reinforcedWall-6-2.png",
         "assets/sprites/buildings/reinforcedWall-6-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-6-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-6-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 6",
       "layers": [
         {
@@ -4599,7 +5004,12 @@
         "assets/sprites/buildings/reinforcedWall-7-2.png",
         "assets/sprites/buildings/reinforcedWall-7-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-7-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-7-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 7",
       "layers": [
         {
@@ -4682,7 +5092,12 @@
         "assets/sprites/buildings/reinforcedWall-8-2.png",
         "assets/sprites/buildings/reinforcedWall-8-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-8-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-8-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 8",
       "layers": [
         {
@@ -4741,7 +5156,12 @@
         "assets/sprites/buildings/reinforcedWall-9-2.png",
         "assets/sprites/buildings/reinforcedWall-9-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-9-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-9-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 9",
       "layers": [
         {
@@ -4812,7 +5232,12 @@
         "assets/sprites/buildings/reinforcedWall-10-2.png",
         "assets/sprites/buildings/reinforcedWall-10-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-10-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-10-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 10",
       "layers": [
         {
@@ -4883,7 +5308,12 @@
         "assets/sprites/buildings/reinforcedWall-11-2.png",
         "assets/sprites/buildings/reinforcedWall-11-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-11-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-11-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 11",
       "layers": [
         {
@@ -4966,7 +5396,12 @@
         "assets/sprites/buildings/reinforcedWall-12-2.png",
         "assets/sprites/buildings/reinforcedWall-12-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-12-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-12-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 12",
       "layers": [
         {
@@ -5037,7 +5472,12 @@
         "assets/sprites/buildings/reinforcedWall-13-2.png",
         "assets/sprites/buildings/reinforcedWall-13-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-13-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-13-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 13",
       "layers": [
         {
@@ -5120,7 +5560,12 @@
         "assets/sprites/buildings/reinforcedWall-14-2.png",
         "assets/sprites/buildings/reinforcedWall-14-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-14-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-14-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 14",
       "layers": [
         {
@@ -5203,7 +5648,12 @@
         "assets/sprites/buildings/reinforcedWall-15-2.png",
         "assets/sprites/buildings/reinforcedWall-15-3.png"
       ],
-      "recipe": "connection-composite",
+      "paint": {
+        "base": "assets/sprites/buildings/reinforcedWall-15-base.png",
+        "mask": "assets/sprites/buildings/reinforcedWall-15-mask.png",
+        "region": "corner flag"
+      },
+      "recipe": "artist-masked-connection-composite",
       "note": "Existing N1/E2/S4/W8 connection mask 15",
       "layers": [
         {

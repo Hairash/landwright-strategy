@@ -26,5 +26,9 @@
   "actions": {
     "original": "file_00000000a84481f4acceb45ec5f49d47.png",
     "sha256": "b267280b62ba5e67e29a99a2297336ace5e1f05b44b14eadcbd8971861340ae8"
+  },
+  "buildings-painted": {
+    "original": "imagegen edit of buildings.png; ownership surfaces marked magenta",
+    "sha256": "4bc72e48445d30cf6a01a9e0968893e168d0a45c42ddca006f1d94c799602362"
   }
 }

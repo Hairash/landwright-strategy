@@ -40,96 +40,96 @@
 | resources/alloy | resource-composite | resources 4, resources 4 |  |
 | resources/medicine | direct | resources 21 |  |
 | resources/jewelry | direct | resources 22 |  |
-| buildings/hq | direct | buildings 0 |  |
-| buildings/lumber | direct | buildings 3 |  |
-| buildings/farm | role-composite | buildings 1, resources 1 | Supplied building plus large fixed-color food identity. |
-| buildings/mine | direct | buildings 4 |  |
-| buildings/fishery | role-composite | buildings 11, resources 14 | Supplied building plus large fixed-color pearls identity. |
-| buildings/weaver | role-composite | buildings 8, resources 16 | Supplied building plus large fixed-color textile identity. |
-| buildings/sawmill | role-composite | buildings 3, resources 17 | Supplied building plus large fixed-color tools identity. |
-| buildings/watermill | direct | buildings 6 |  |
-| buildings/masonry | role-composite | buildings 8, resources 7 | Supplied building plus large fixed-color bricks identity. |
-| buildings/smelter | direct | buildings 5 |  |
-| buildings/toolmaker | role-composite | buildings 8, resources 17 | Supplied building plus large fixed-color tools identity. |
-| buildings/armory | role-composite | buildings 8, resources 20 | Supplied building plus large fixed-color equipment identity. |
-| buildings/agriculture | role-composite | buildings 2, resources 13 | Supplied building plus large fixed-color herbs identity. |
-| buildings/engineering | role-composite | buildings 8, actions 5 | Supplied building plus large fixed-color instruments identity. |
-| buildings/training | role-composite | buildings 1, resources 20 | Supplied building plus large fixed-color equipment identity. |
-| buildings/explorers | role-composite | buildings 1, actions 5 | Supplied building plus large fixed-color instruments identity. |
-| buildings/merchants | role-composite | buildings 7, resources 5 | Supplied building plus large fixed-color gold identity. |
-| buildings/market | direct | buildings 7 |  |
-| buildings/barracks | role-composite | buildings 15, resources 20 | Supplied building plus large fixed-color equipment identity. |
-| buildings/workshop | direct | buildings 8 |  |
-| buildings/watchtower | direct | buildings 14 |  |
-| buildings/fort | direct | buildings 15 |  |
-| buildings/shipyard | direct | buildings 12 |  |
-| buildings/lighthouse | direct | buildings 13 |  |
-| buildings/monument | direct | buildings 18 |  |
-| buildings/crystalMine | role-composite | buildings 4, resources 10 | Supplied building plus large fixed-color crystals identity. |
-| buildings/oilWell | role-composite | buildings 12, resources 11 | Supplied building plus large fixed-color oil identity. |
-| buildings/spiceGarden | role-composite | buildings 2, resources 12 | Supplied building plus large fixed-color spices identity. |
-| buildings/tungstenMine | role-composite | buildings 4, resources 3 | Supplied building plus large fixed-color tungsten identity. |
-| buildings/herbGarden | role-composite | buildings 2, resources 13 | Supplied building plus large fixed-color herbs identity. |
-| buildings/pearlCollector | role-composite | buildings 11, resources 14 | Supplied building plus large fixed-color pearls identity. |
-| buildings/precision | role-composite | buildings 9, actions 5 | Supplied building plus large fixed-color instruments identity. |
-| buildings/refinery | role-composite | buildings 5, resources 11 | Supplied building plus large fixed-color oil identity. |
-| buildings/luxury | role-composite | buildings 7, objects 5 | Supplied building plus large fixed-color luxuries identity. |
-| buildings/alloyForge | role-composite | buildings 5, resources 4, resources 4 | Supplied building plus large fixed-color alloy identity. |
-| buildings/apothecaryGuild | direct | buildings 9 |  |
-| buildings/jeweler | role-composite | buildings 1, resources 22 | Supplied building plus large fixed-color jewelry identity. |
-| buildings/fortification | role-composite | buildings 15, resources 4, resources 4 | Supplied building plus large fixed-color alloy identity. |
-| buildings/exchange | role-composite | buildings 7, actions 5 | Supplied building plus large fixed-color instruments identity. |
-| buildings/harbor | direct | buildings 11 |  |
-| buildings/ballista | direct | buildings 19 |  |
-| buildings/hospital | direct | buildings 10 |  |
-| buildings/wall | connection-composite | buildings 16 | Existing N1/E2/S4/W8 connection mask 0 |
-| buildings/wall-1 | connection-composite | buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 1 |
-| buildings/wall-2 | connection-composite | buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 2 |
-| buildings/wall-3 | connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 3 |
-| buildings/wall-4 | connection-composite | buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 4 |
-| buildings/wall-5 | connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 5 |
-| buildings/wall-6 | connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 6 |
-| buildings/wall-7 | connection-composite | buildings 16, buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 7 |
-| buildings/wall-8 | connection-composite | buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 8 |
-| buildings/wall-9 | connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 9 |
-| buildings/wall-10 | connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 10 |
-| buildings/wall-11 | connection-composite | buildings 16, buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 11 |
-| buildings/wall-12 | connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 12 |
-| buildings/wall-13 | connection-composite | buildings 16, buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 13 |
-| buildings/wall-14 | connection-composite | buildings 16, buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 14 |
-| buildings/wall-15 | connection-composite | buildings 16, buildings 16, buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 15 |
-| buildings/stonewall | connection-composite | buildings 17 | Existing N1/E2/S4/W8 connection mask 0 |
-| buildings/stonewall-1 | connection-composite | buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 1 |
-| buildings/stonewall-2 | connection-composite | buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 2 |
-| buildings/stonewall-3 | connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 3 |
-| buildings/stonewall-4 | connection-composite | buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 4 |
-| buildings/stonewall-5 | connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 5 |
-| buildings/stonewall-6 | connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 6 |
-| buildings/stonewall-7 | connection-composite | buildings 17, buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 7 |
-| buildings/stonewall-8 | connection-composite | buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 8 |
-| buildings/stonewall-9 | connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 9 |
-| buildings/stonewall-10 | connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 10 |
-| buildings/stonewall-11 | connection-composite | buildings 17, buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 11 |
-| buildings/stonewall-12 | connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 12 |
-| buildings/stonewall-13 | connection-composite | buildings 17, buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 13 |
-| buildings/stonewall-14 | connection-composite | buildings 17, buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 14 |
-| buildings/stonewall-15 | connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 15 |
-| buildings/reinforcedWall | connection-composite | buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 0 |
-| buildings/reinforcedWall-1 | connection-composite | buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 1 |
-| buildings/reinforcedWall-2 | connection-composite | buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 2 |
-| buildings/reinforcedWall-3 | connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 3 |
-| buildings/reinforcedWall-4 | connection-composite | buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 4 |
-| buildings/reinforcedWall-5 | connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 5 |
-| buildings/reinforcedWall-6 | connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 6 |
-| buildings/reinforcedWall-7 | connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 7 |
-| buildings/reinforcedWall-8 | connection-composite | buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 8 |
-| buildings/reinforcedWall-9 | connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 9 |
-| buildings/reinforcedWall-10 | connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 10 |
-| buildings/reinforcedWall-11 | connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 11 |
-| buildings/reinforcedWall-12 | connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 12 |
-| buildings/reinforcedWall-13 | connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 13 |
-| buildings/reinforcedWall-14 | connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 14 |
-| buildings/reinforcedWall-15 | connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 15 |
+| buildings/hq | artist-masked-direct | buildings 0 |  |
+| buildings/lumber | artist-masked-direct | buildings 3 |  |
+| buildings/farm | artist-masked-role-composite | buildings 1, resources 1 | Supplied building plus large fixed-color food identity. |
+| buildings/mine | artist-masked-direct | buildings 4 |  |
+| buildings/fishery | artist-masked-role-composite | buildings 11, resources 14 | Supplied building plus large fixed-color pearls identity. |
+| buildings/weaver | artist-masked-role-composite | buildings 8, resources 16 | Supplied building plus large fixed-color textile identity. |
+| buildings/sawmill | artist-masked-role-composite | buildings 3, resources 17 | Supplied building plus large fixed-color tools identity. |
+| buildings/watermill | artist-masked-direct | buildings 6 |  |
+| buildings/masonry | artist-masked-role-composite | buildings 8, resources 7 | Supplied building plus large fixed-color bricks identity. |
+| buildings/smelter | artist-masked-direct | buildings 5 |  |
+| buildings/toolmaker | artist-masked-role-composite | buildings 8, resources 17 | Supplied building plus large fixed-color tools identity. |
+| buildings/armory | artist-masked-role-composite | buildings 8, resources 20 | Supplied building plus large fixed-color equipment identity. |
+| buildings/agriculture | artist-masked-role-composite | buildings 2, resources 13 | Supplied building plus large fixed-color herbs identity. |
+| buildings/engineering | artist-masked-role-composite | buildings 8, actions 5 | Supplied building plus large fixed-color instruments identity. |
+| buildings/training | artist-masked-role-composite | buildings 1, resources 20 | Supplied building plus large fixed-color equipment identity. |
+| buildings/explorers | artist-masked-role-composite | buildings 1, actions 5 | Supplied building plus large fixed-color instruments identity. |
+| buildings/merchants | artist-masked-role-composite | buildings 7, resources 5 | Supplied building plus large fixed-color gold identity. |
+| buildings/market | artist-masked-direct | buildings 7 |  |
+| buildings/barracks | artist-masked-role-composite | buildings 15, resources 20 | Supplied building plus large fixed-color equipment identity. |
+| buildings/workshop | artist-masked-direct | buildings 8 |  |
+| buildings/watchtower | artist-masked-direct | buildings 14 |  |
+| buildings/fort | artist-masked-direct | buildings 15 |  |
+| buildings/shipyard | artist-masked-direct | buildings 12 |  |
+| buildings/lighthouse | artist-masked-direct | buildings 13 |  |
+| buildings/monument | artist-masked-direct | buildings 18 |  |
+| buildings/crystalMine | artist-masked-role-composite | buildings 4, resources 10 | Supplied building plus large fixed-color crystals identity. |
+| buildings/oilWell | artist-masked-role-composite | buildings 12, resources 11 | Supplied building plus large fixed-color oil identity. |
+| buildings/spiceGarden | artist-masked-role-composite | buildings 2, resources 12 | Supplied building plus large fixed-color spices identity. |
+| buildings/tungstenMine | artist-masked-role-composite | buildings 4, resources 3 | Supplied building plus large fixed-color tungsten identity. |
+| buildings/herbGarden | artist-masked-role-composite | buildings 2, resources 13 | Supplied building plus large fixed-color herbs identity. |
+| buildings/pearlCollector | artist-masked-role-composite | buildings 11, resources 14 | Supplied building plus large fixed-color pearls identity. |
+| buildings/precision | artist-masked-role-composite | buildings 9, actions 5 | Supplied building plus large fixed-color instruments identity. |
+| buildings/refinery | artist-masked-role-composite | buildings 5, resources 11 | Supplied building plus large fixed-color oil identity. |
+| buildings/luxury | artist-masked-role-composite | buildings 7, objects 5 | Supplied building plus large fixed-color luxuries identity. |
+| buildings/alloyForge | artist-masked-role-composite | buildings 5, resources 4, resources 4 | Supplied building plus large fixed-color alloy identity. |
+| buildings/apothecaryGuild | artist-masked-direct | buildings 9 |  |
+| buildings/jeweler | artist-masked-role-composite | buildings 1, resources 22 | Supplied building plus large fixed-color jewelry identity. |
+| buildings/fortification | artist-masked-role-composite | buildings 15, resources 4, resources 4 | Supplied building plus large fixed-color alloy identity. |
+| buildings/exchange | artist-masked-role-composite | buildings 7, actions 5 | Supplied building plus large fixed-color instruments identity. |
+| buildings/harbor | artist-masked-direct | buildings 11 |  |
+| buildings/ballista | artist-masked-direct | buildings 19 |  |
+| buildings/hospital | artist-masked-direct | buildings 10 |  |
+| buildings/wall | artist-masked-connection-composite | buildings 16 | Existing N1/E2/S4/W8 connection mask 0 |
+| buildings/wall-1 | artist-masked-connection-composite | buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 1 |
+| buildings/wall-2 | artist-masked-connection-composite | buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 2 |
+| buildings/wall-3 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 3 |
+| buildings/wall-4 | artist-masked-connection-composite | buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 4 |
+| buildings/wall-5 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 5 |
+| buildings/wall-6 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 6 |
+| buildings/wall-7 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 7 |
+| buildings/wall-8 | artist-masked-connection-composite | buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 8 |
+| buildings/wall-9 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 9 |
+| buildings/wall-10 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 10 |
+| buildings/wall-11 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 11 |
+| buildings/wall-12 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 12 |
+| buildings/wall-13 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 13 |
+| buildings/wall-14 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 14 |
+| buildings/wall-15 | artist-masked-connection-composite | buildings 16, buildings 16, buildings 16, buildings 16, buildings 16 | Existing N1/E2/S4/W8 connection mask 15 |
+| buildings/stonewall | artist-masked-connection-composite | buildings 17 | Existing N1/E2/S4/W8 connection mask 0 |
+| buildings/stonewall-1 | artist-masked-connection-composite | buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 1 |
+| buildings/stonewall-2 | artist-masked-connection-composite | buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 2 |
+| buildings/stonewall-3 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 3 |
+| buildings/stonewall-4 | artist-masked-connection-composite | buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 4 |
+| buildings/stonewall-5 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 5 |
+| buildings/stonewall-6 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 6 |
+| buildings/stonewall-7 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 7 |
+| buildings/stonewall-8 | artist-masked-connection-composite | buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 8 |
+| buildings/stonewall-9 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 9 |
+| buildings/stonewall-10 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 10 |
+| buildings/stonewall-11 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 11 |
+| buildings/stonewall-12 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 12 |
+| buildings/stonewall-13 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 13 |
+| buildings/stonewall-14 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 14 |
+| buildings/stonewall-15 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, buildings 17 | Existing N1/E2/S4/W8 connection mask 15 |
+| buildings/reinforcedWall | artist-masked-connection-composite | buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 0 |
+| buildings/reinforcedWall-1 | artist-masked-connection-composite | buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 1 |
+| buildings/reinforcedWall-2 | artist-masked-connection-composite | buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 2 |
+| buildings/reinforcedWall-3 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 3 |
+| buildings/reinforcedWall-4 | artist-masked-connection-composite | buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 4 |
+| buildings/reinforcedWall-5 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 5 |
+| buildings/reinforcedWall-6 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 6 |
+| buildings/reinforcedWall-7 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 7 |
+| buildings/reinforcedWall-8 | artist-masked-connection-composite | buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 8 |
+| buildings/reinforcedWall-9 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 9 |
+| buildings/reinforcedWall-10 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 10 |
+| buildings/reinforcedWall-11 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 11 |
+| buildings/reinforcedWall-12 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 12 |
+| buildings/reinforcedWall-13 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 13 |
+| buildings/reinforcedWall-14 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 14 |
+| buildings/reinforcedWall-15 | artist-masked-connection-composite | buildings 17, buildings 17, buildings 17, buildings 17, buildings 17, resources 4, resources 4 | Existing N1/E2/S4/W8 connection mask 15 |
 | terrain/grass | direct | terrain 0 |  |
 | terrain/grass-1 | direct | terrain 0 |  |
 | terrain/grass-2 | direct | terrain 1 |  |

@@ -1,29 +1,32 @@
-# Landwright supplied sprites · 3.4.0
+# Landwright · calm terrain and dynamic building paint · 3.5.0
 
-The active artwork now uses the user's supplied PNG tilesets. This request supersedes the earlier SVG-only and three-tone authoring rules. The previous vector packs, manuals, and galleries remain historical references; the runtime catalog uses the supplied sprite pack.
+The supplied unit, object and resource sprites retain their vivid palette. All nine terrain variants receive a separate calm grade: luminance-weighted saturation 32%, contrast slope 55%, and channel offset 38.25/255. This compresses terrain channels to 38–179 while preserving opaque square coverage. Forest contours, mountain snow, water, crops and desert are all treated; units, buildings, deposits and hazards remain vivid.
 
-Open `sprites-gallery.html` alongside this project directory to review every mapping at 128/64/48/32px, all four owner palettes, HUD resources and a mixed board. See `sprite-inventory.md` for exact game IDs, source cells, composites and directional/connection variants. The gallery and generated proof PNGs are composition previews, not Android screenshots.
+## Redrawn buildings and meaningful owner regions
 
-## Sources and mapping
+`tilesets/buildings-painted.png` is an imagegen edit of the supplied `buildings.png`. Complete roof faces, awnings and tent canvas are deliberately marked magenta by the artist. Original wood, plaster, stone, metal, cargo, red hospital crosses and water remain separate. The source sheet is an authoring template, never displayed directly in the game. The originals and SHA-256 provenance remain in `tilesets/sources.json`.
 
-Seven unchanged originals are stored in `tilesets/`; `sources.json` records their original filenames and SHA-256 hashes. Six sheets supply the live art; the alternate terrain sheet is retained for provenance. Authoring sheets and galleries are outside runtime assets and are excluded from APK/PWA builds.
+The baker extracts the marked surfaces into grayscale `*-mask.png` files and writes a neutral `*-base.png`. It no longer selects building pixels by vertical height or generic blue/brown hue. Missing paintable surfaces get a deliberately drawn cloth flag on a pole in the upper corner: mines, fields, stone towers, walls, cranes, the obelisk, ballista and the apothecary house. These retain their original structural materials. Roof/awning/tent regions and flags have clear outlines rather than arbitrary color strips.
 
-The 280 game mappings cover 16 unit states, 90 building/connection states, 22 resources, nine terrain variants, eight deposits, six landmarks, 22 improvements, 79 actions and 28 statuses. No units, resources, capabilities or gameplay rules were added. Existing inventory IDs remain authoritative.
+Every one of the 90 building states—including all wall connections—has a base and explicit mask. Resource emblems occlude the mask, so clothing dye cannot spill over a building's product symbol. Hospital's red cross stays fixed. The same mask is used for every owner.
 
-Direct matches use cropped supplied pixels. Missing building types use a supplied building with a large resource emblem. Guardian uses the supplied armored defender plus shield; Transport uses a crate store and wheeled chassis. Siege uses the supplied cannon with existing siege rules. Deployed Sentinel variants rotate a weapon region while keeping operator and tripod upright. Walls/bridges retain existing N1/E2/S4/W8 connection masks. These approximations are listed in the inventory for later dedicated art replacements.
+At runtime the catalog embeds base/mask PNGs in a self-contained SVG. An sRGB color matrix multiplies the mask's grayscale lighting by the owner's actual RGB palette. Canvas and UI use the same resolved artwork. Resolved markup and images are cached per ID/owner; no per-frame pixel recoloring occurs. This supports owner changes and neutral previews without selecting precolored building files. Four-owner PNGs are retained only for visual proofs and galleries; tests compare them with the runtime mask math. Units continue to use their existing four-color PNG variants.
 
-## Player colors
+## Inventory and review
 
-Each of the 106 owned mappings has neutral plus four player variants, using the existing player assignments. Clothing, flags and shields use the source blue regions. Fighter also colors its torso uniform. Buildings color roofs, flags or selected base regions; Hospital retains its red medical cross. Color masks preserve source lighting, opacity and unselected materials. Guardian's large shield supplies its ownership color. Ships retain their neutral sails and use colored flags.
+The same 280 game mappings remain: 16 unit states, 90 building/connection states, 22 resources, nine terrain variants, eight deposits, six landmarks, 22 improvements, 79 actions and 28 statuses. The 704 color-preview PNGs plus 180 building base/mask PNGs are committed. No game types, resources or rules were added.
 
-The 704 committed runtime PNGs are 256px square. Foregrounds are transparent; terrain fills an opaque square without the sheet's rounded frame. Soft sheet debris and tiny disconnected neighboring fragments are removed during extraction. Resource deposits overlay the existing terrain. Existing fog projection, visibility, camera, saves, portrait layout and game rules are unchanged.
+Open `sprites-gallery.html` alongside the project to inspect all mappings at 128/64/48/32px, player previews, resource strip and a mixed board. See `sprite-inventory.md` for source cells/composites. Proof PNGs under ignored `artifacts/` are composition previews, not Android screenshots. Legacy vector galleries and older manuals remain historical references.
 
-## Reproduce and validate
+Missing exact game types still use a supplied/redrawn building with a resource emblem. Guardian, Transport and deployed Sentinel retain their previous composite recipes; wall/bridge connection bits remain N1/E2/S4/W8. Source sheets and authoring galleries are outside runtime assets and excluded from APK/PWA bundles.
 
-- Edit explicit crop, mask and composition recipes in `../scripts/bake-sprites.mjs`, then run `npm run sprites:bake`. This optional offline authoring step uses Node's built-in PNG codec and zlib; no image service or native graphics package is required.
-- `npm run build` loads the committed PNG manifest and compiles the offline runtime catalog. It does not rebake artwork.
-- `npm test` includes provenance hashes, full coverage, dimensions/transparency, four distinct owner colors, identical owner alpha masks, preserved neutral materials, and the existing game/UI/fog/cache tests. Legacy vector checks still validate the archived canonical SVG library.
-- `node scripts/sprite-gallery.mjs` regenerates the current HTML gallery. `node scripts/preview-sprites.mjs` generates local contact sheets and mixed-board proofs under ignored `artifacts/`.
-- `npm run android` builds and signs with the existing private signing identity; `python scripts/verify-apk.py` checks the resulting package.
+## Reproduce
 
-Runtime images load locally and are cached per sprite/owner. Asset-ready events schedule a shared redraw. No runtime recoloring or network image dependency is introduced. Physical Android visual and touch review remains a manual check.
+- Edit the magenta ownership regions in the authoring sheet, or update explicit composition recipes in `../scripts/bake-sprites.mjs`. `../scripts/paint-regions.mjs` handles artist-mask extraction, flag geometry, color compositing and the terrain grade.
+- `npm run sprites:bake` regenerates PNGs and manifests offline using Node built-ins. Regular builds do not run imagegen or rebake art.
+- `npm run build` embeds building masks into the runtime catalog and compiles the offline game.
+- `npm test` checks provenance, inventory, opacity, owner geometry, dynamic building color resolution, unchanged materials, preview/live mask parity and terrain grade, alongside existing game/UI/fog/save/cache tests. Archived vector tests remain included.
+- `node scripts/sprite-gallery.mjs` and `node scripts/preview-sprites.mjs` regenerate current visual reviews after baking/building.
+- `npm run android` and `python scripts/verify-apk.py` produce and validate the signed update using the existing private identity.
+
+Portrait, saves, camera behavior, observer projection and game rules are unchanged. Physical Android visual and touch testing remains a manual check.
