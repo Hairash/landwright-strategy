@@ -16,3 +16,16 @@ html,body,body *{user-select:none;-webkit-user-select:none;-webkit-touch-callout
 .map-note.bot-action{display:block;max-width:calc(100% - 135px);font-size:12px;letter-spacing:0;border-color:#edc36a;white-space:normal}
 
 .resources{display:flex;flex-wrap:wrap;max-height:27dvh;overflow:auto}.resources>.resource{flex:1 1 21%}.resources>details{flex:1 1 28%;min-width:0;background:#24483b;border-radius:8px}.resources>details[open]{flex-basis:100%}.resources summary{min-height:44px;display:flex;gap:4px;align-items:center;font-size:11px;padding:4px;cursor:pointer}.resources summary .game-icon{width:20px;height:20px}.resource-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px}.group-filter button{font-size:10px;padding:7px;min-height:44px}.actions{overflow-wrap:anywhere}
+/* Original storybook vector presentation; quantities stay visible in portrait. */
+:root{--ink:#28352b;--cream:#f2d49d;--moss:#526949}
+.game-icon{fill:initial;stroke:initial;flex-shrink:0;vertical-align:middle;overflow:visible}
+.resources{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;max-height:none;overflow:visible;width:100%;flex-basis:100%}
+.resources>.resource{display:flex;align-items:center;justify-content:center;gap:3px;min-width:0;padding:3px 1px;border-radius:6px;background:#1e3c31;font-variant-numeric:tabular-nums;min-height:29px;font-size:12px}
+.resources>.resource .game-icon{width:23px;height:23px}.resource strong{font-weight:600}.resource span{display:none}
+.top{position:relative;padding-top:8px}.top .identity{min-height:34px;padding-right:98px}.top>#knowledge,.top>#pause{position:absolute;top:7px;min-height:36px;width:40px;padding:5px}.top>#pause{right:8px}.top>#knowledge{right:53px}
+.map-note:empty{display:none}.map-buttons{left:auto;right:9px}.map-buttons button{width:40px;height:40px;min-height:40px;padding:6px}
+.unit-portrait{width:58px;height:58px;flex-shrink:0;background:#c4c58e;border:2px solid #536447;border-radius:11px;padding:2px}.unit-portrait .game-icon{width:100%;height:100%}.context-head{align-items:center;gap:9px}.context-heading{flex:1;min-width:0}.context-heading h3{margin:0}.unit-stats{display:flex;gap:12px;margin-top:3px;font-size:12px}.unit-stats span{display:flex;align-items:center;gap:3px}.unit-stats .game-icon{width:19px;height:19px}.context-head>button{width:38px;flex-shrink:0}.actions button>.game-icon{width:30px;height:30px;margin-right:5px}.actions button{align-items:center;border-color:#78906c}.game .context{background:#244537}.bottom{background:#1d392f}.game button{box-shadow:0 2px 0 #142e27}
+@media(min-width:650px){.resources{grid-template-columns:repeat(11,minmax(0,1fr))}}
+@media(max-height:650px){.resources>.resource{min-height:23px;font-size:11px;padding:0}.resources>.resource .game-icon{width:20px;height:20px}.unit-portrait{width:46px;height:46px}}
+.top{grid-template-columns:1fr;grid-template-areas:'identity' 'resources'}.top .identity{padding-right:84px;gap:7px}.actions button>.game-icon{float:left;margin-left:0}.context-head>button .game-icon{width:24px;height:24px}
+.resources>.resource:nth-child(4),.resources>.resource:nth-child(10),.resources>.resource:nth-child(16){box-shadow:inset -2px 0 #82976b}.unit-portrait{cursor:help}

@@ -20,3 +20,6 @@ artifacts/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Compiled SVG catalog (rebuilt from canonical art)
+src/assets/art/catalog.ts

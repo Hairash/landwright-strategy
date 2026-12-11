@@ -38,3 +38,7 @@ The app-specific personal debug signing key remains outside shared storage at `~
 See [V3 verification](docs/verification-v3.md) and [simulation results](docs/simulation-v3.json). Earlier release reports are historical. The test suite covers engine rules, fog, save migration/roundtrips, UI commands, long presses, all nine tutorials and offline caching. APK verification compares every bundled web asset against `dist`, and checks signature/alignment. Checksums are in `artifacts/SHA256SUMS`.
 
 No physical Android browser/device automation session was available. UI tests use Happy DOM and a mocked Canvas; they do not prove physical touch readability or animation smoothness. Bot tactics are bounded heuristics, not an optimal strategic search. The initial V3 economy is expensive, several simulations remain unfinished at their caps, and competitive balance needs human playtesting.
+
+## 3.1 vector artwork update
+
+The complete original storybook SVG pack replaces map pawns, roof letters and menu placeholders. All 22 resource quantities remain visible, and contextual portraits reuse map art. Portrait play, Fit/pinch zoom, fog, tooltips and saved cameras remain supported. See [art/README.md](art/README.md), [offline gallery](art/gallery.html), and [verification](docs/vector-art-verification.md). APK version 3.1.0 (8) uses the existing package and private signing identity.

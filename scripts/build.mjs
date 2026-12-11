@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';import {createHash} from 'node:crypto';import {execFileSync} from 'node:child_process';
+await import('./compile-art.mjs');
 await fs.mkdir('dist',{recursive:true});execFileSync(process.execPath,['node_modules/typescript/bin/tsc','--project','tsconfig.json'],{stdio:'inherit'});
 for(const f of ['index.html','style.css','manifest.webmanifest','sw.js'])await fs.copyFile(f,'dist/'+f);await fs.cp('assets','dist/assets',{recursive:true});
 const entries=[];async function walk(dir){for(const e of await fs.readdir(dir,{withFileTypes:true})){const p=dir+'/'+e.name;if(e.isDirectory())await walk(p);else entries.push('./'+p.slice(5))}}await walk('dist');const hash=createHash('sha256');for(const f of entries.filter(f=>f!=='./sw.js').sort())hash.update(await fs.readFile('dist/'+f.slice(2)));const version=hash.digest('hex').slice(0,12);const sw=(await fs.readFile('sw.js','utf8')).replace('/*VERSION*/',version);await fs.writeFile('dist/sw.js',sw.replace('/*PRECACHE*/[]',JSON.stringify(entries.filter(f=>f!=='./sw.js'))));console.log('Built offline distribution:',entries.length,'files');
