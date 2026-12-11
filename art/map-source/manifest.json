@@ -1,0 +1,709 @@
+{
+  "width": 256,
+  "height": 256,
+  "format": "RGBA PNG",
+  "sprites": [
+    {
+      "id": "units/worker",
+      "path": "sprites/units/worker.png",
+      "atlas_row": 1,
+      "atlas_column": 1
+    },
+    {
+      "id": "units/fighter",
+      "path": "sprites/units/fighter.png",
+      "atlas_row": 1,
+      "atlas_column": 2
+    },
+    {
+      "id": "units/scout",
+      "path": "sprites/units/scout.png",
+      "atlas_row": 1,
+      "atlas_column": 3
+    },
+    {
+      "id": "units/siege",
+      "path": "sprites/units/siege.png",
+      "atlas_row": 1,
+      "atlas_column": 4
+    },
+    {
+      "id": "units/transport",
+      "path": "sprites/units/transport.png",
+      "atlas_row": 2,
+      "atlas_column": 1
+    },
+    {
+      "id": "units/warship",
+      "path": "sprites/units/warship.png",
+      "atlas_row": 2,
+      "atlas_column": 2
+    },
+    {
+      "id": "units/archer",
+      "path": "sprites/units/archer.png",
+      "atlas_row": 2,
+      "atlas_column": 3
+    },
+    {
+      "id": "units/spearman",
+      "path": "sprites/units/spearman.png",
+      "atlas_row": 2,
+      "atlas_column": 4
+    },
+    {
+      "id": "units/trapper",
+      "path": "sprites/units/trapper.png",
+      "atlas_row": 3,
+      "atlas_column": 1
+    },
+    {
+      "id": "units/demolitionist",
+      "path": "sprites/units/demolitionist.png",
+      "atlas_row": 3,
+      "atlas_column": 2
+    },
+    {
+      "id": "units/medic",
+      "path": "sprites/units/medic.png",
+      "atlas_row": 3,
+      "atlas_column": 3
+    },
+    {
+      "id": "units/lookout",
+      "path": "sprites/units/lookout.png",
+      "atlas_row": 3,
+      "atlas_column": 4
+    },
+    {
+      "id": "buildings/headquarters",
+      "path": "sprites/buildings/headquarters.png",
+      "atlas_row": 1,
+      "atlas_column": 1
+    },
+    {
+      "id": "buildings/dwelling",
+      "path": "sprites/buildings/dwelling.png",
+      "atlas_row": 1,
+      "atlas_column": 2
+    },
+    {
+      "id": "buildings/farm",
+      "path": "sprites/buildings/farm.png",
+      "atlas_row": 1,
+      "atlas_column": 3
+    },
+    {
+      "id": "buildings/sawmill",
+      "path": "sprites/buildings/sawmill.png",
+      "atlas_row": 1,
+      "atlas_column": 4
+    },
+    {
+      "id": "buildings/mine",
+      "path": "sprites/buildings/mine.png",
+      "atlas_row": 1,
+      "atlas_column": 5
+    },
+    {
+      "id": "buildings/forge",
+      "path": "sprites/buildings/forge.png",
+      "atlas_row": 2,
+      "atlas_column": 1
+    },
+    {
+      "id": "buildings/watermill",
+      "path": "sprites/buildings/watermill.png",
+      "atlas_row": 2,
+      "atlas_column": 2
+    },
+    {
+      "id": "buildings/market",
+      "path": "sprites/buildings/market.png",
+      "atlas_row": 2,
+      "atlas_column": 3
+    },
+    {
+      "id": "buildings/warehouse",
+      "path": "sprites/buildings/warehouse.png",
+      "atlas_row": 2,
+      "atlas_column": 4
+    },
+    {
+      "id": "buildings/pharmacy",
+      "path": "sprites/buildings/pharmacy.png",
+      "atlas_row": 2,
+      "atlas_column": 5
+    },
+    {
+      "id": "buildings/medical_tent",
+      "path": "sprites/buildings/medical_tent.png",
+      "atlas_row": 3,
+      "atlas_column": 1
+    },
+    {
+      "id": "buildings/harbor",
+      "path": "sprites/buildings/harbor.png",
+      "atlas_row": 3,
+      "atlas_column": 2
+    },
+    {
+      "id": "buildings/shipyard",
+      "path": "sprites/buildings/shipyard.png",
+      "atlas_row": 3,
+      "atlas_column": 3
+    },
+    {
+      "id": "buildings/lighthouse",
+      "path": "sprites/buildings/lighthouse.png",
+      "atlas_row": 3,
+      "atlas_column": 4
+    },
+    {
+      "id": "buildings/watchtower",
+      "path": "sprites/buildings/watchtower.png",
+      "atlas_row": 3,
+      "atlas_column": 5
+    },
+    {
+      "id": "buildings/defensive_tower",
+      "path": "sprites/buildings/defensive_tower.png",
+      "atlas_row": 4,
+      "atlas_column": 1
+    },
+    {
+      "id": "buildings/wooden_palisade",
+      "path": "sprites/buildings/wooden_palisade.png",
+      "atlas_row": 4,
+      "atlas_column": 2
+    },
+    {
+      "id": "buildings/stone_wall",
+      "path": "sprites/buildings/stone_wall.png",
+      "atlas_row": 4,
+      "atlas_column": 3
+    },
+    {
+      "id": "buildings/great_monument",
+      "path": "sprites/buildings/great_monument.png",
+      "atlas_row": 4,
+      "atlas_column": 4
+    },
+    {
+      "id": "buildings/ballista_turret",
+      "path": "sprites/buildings/ballista_turret.png",
+      "atlas_row": 4,
+      "atlas_column": 5
+    },
+    {
+      "id": "terrain/grassland",
+      "path": "sprites/terrain/grassland.png",
+      "atlas_row": 1,
+      "atlas_column": 1
+    },
+    {
+      "id": "terrain/dry_field",
+      "path": "sprites/terrain/dry_field.png",
+      "atlas_row": 1,
+      "atlas_column": 2
+    },
+    {
+      "id": "terrain/forest",
+      "path": "sprites/terrain/forest.png",
+      "atlas_row": 1,
+      "atlas_column": 3
+    },
+    {
+      "id": "terrain/hills",
+      "path": "sprites/terrain/hills.png",
+      "atlas_row": 1,
+      "atlas_column": 4
+    },
+    {
+      "id": "terrain/mountains",
+      "path": "sprites/terrain/mountains.png",
+      "atlas_row": 2,
+      "atlas_column": 1
+    },
+    {
+      "id": "terrain/deep_water",
+      "path": "sprites/terrain/deep_water.png",
+      "atlas_row": 2,
+      "atlas_column": 2
+    },
+    {
+      "id": "terrain/shallow_water",
+      "path": "sprites/terrain/shallow_water.png",
+      "atlas_row": 2,
+      "atlas_column": 3
+    },
+    {
+      "id": "terrain/sand",
+      "path": "sprites/terrain/sand.png",
+      "atlas_row": 2,
+      "atlas_column": 4
+    },
+    {
+      "id": "terrain/marsh",
+      "path": "sprites/terrain/marsh.png",
+      "atlas_row": 3,
+      "atlas_column": 1
+    },
+    {
+      "id": "terrain/snow",
+      "path": "sprites/terrain/snow.png",
+      "atlas_row": 3,
+      "atlas_column": 2
+    },
+    {
+      "id": "terrain/crystal_deposit",
+      "path": "sprites/terrain/crystal_deposit.png",
+      "atlas_row": 3,
+      "atlas_column": 3
+    },
+    {
+      "id": "terrain/oil_seep",
+      "path": "sprites/terrain/oil_seep.png",
+      "atlas_row": 3,
+      "atlas_column": 4
+    },
+    {
+      "id": "terrain/saffron_field",
+      "path": "sprites/terrain/saffron_field.png",
+      "atlas_row": 4,
+      "atlas_column": 1
+    },
+    {
+      "id": "terrain/gold_deposit",
+      "path": "sprites/terrain/gold_deposit.png",
+      "atlas_row": 4,
+      "atlas_column": 2
+    },
+    {
+      "id": "terrain/dye_herb_patch",
+      "path": "sprites/terrain/dye_herb_patch.png",
+      "atlas_row": 4,
+      "atlas_column": 3
+    },
+    {
+      "id": "terrain/pearl_bed",
+      "path": "sprites/terrain/pearl_bed.png",
+      "atlas_row": 4,
+      "atlas_column": 4
+    },
+    {
+      "id": "resources/wood",
+      "path": "sprites/resources/wood.png",
+      "atlas_row": 1,
+      "atlas_column": 1
+    },
+    {
+      "id": "resources/food",
+      "path": "sprites/resources/food.png",
+      "atlas_row": 1,
+      "atlas_column": 2
+    },
+    {
+      "id": "resources/stone",
+      "path": "sprites/resources/stone.png",
+      "atlas_row": 1,
+      "atlas_column": 3
+    },
+    {
+      "id": "resources/ore",
+      "path": "sprites/resources/ore.png",
+      "atlas_row": 1,
+      "atlas_column": 4
+    },
+    {
+      "id": "resources/metal",
+      "path": "sprites/resources/metal.png",
+      "atlas_row": 1,
+      "atlas_column": 5
+    },
+    {
+      "id": "resources/gold",
+      "path": "sprites/resources/gold.png",
+      "atlas_row": 1,
+      "atlas_column": 6
+    },
+    {
+      "id": "resources/cut_stone",
+      "path": "sprites/resources/cut_stone.png",
+      "atlas_row": 2,
+      "atlas_column": 1
+    },
+    {
+      "id": "resources/bricks",
+      "path": "sprites/resources/bricks.png",
+      "atlas_row": 2,
+      "atlas_column": 2
+    },
+    {
+      "id": "resources/parts",
+      "path": "sprites/resources/parts.png",
+      "atlas_row": 2,
+      "atlas_column": 3
+    },
+    {
+      "id": "resources/elixir",
+      "path": "sprites/resources/elixir.png",
+      "atlas_row": 2,
+      "atlas_column": 4
+    },
+    {
+      "id": "resources/crystal",
+      "path": "sprites/resources/crystal.png",
+      "atlas_row": 2,
+      "atlas_column": 5
+    },
+    {
+      "id": "resources/oil",
+      "path": "sprites/resources/oil.png",
+      "atlas_row": 2,
+      "atlas_column": 6
+    },
+    {
+      "id": "resources/saffron",
+      "path": "sprites/resources/saffron.png",
+      "atlas_row": 3,
+      "atlas_column": 1
+    },
+    {
+      "id": "resources/dye_herbs",
+      "path": "sprites/resources/dye_herbs.png",
+      "atlas_row": 3,
+      "atlas_column": 2
+    },
+    {
+      "id": "resources/pearls",
+      "path": "sprites/resources/pearls.png",
+      "atlas_row": 3,
+      "atlas_column": 3
+    },
+    {
+      "id": "resources/gem",
+      "path": "sprites/resources/gem.png",
+      "atlas_row": 3,
+      "atlas_column": 4
+    },
+    {
+      "id": "resources/cloth",
+      "path": "sprites/resources/cloth.png",
+      "atlas_row": 3,
+      "atlas_column": 5
+    },
+    {
+      "id": "resources/tools",
+      "path": "sprites/resources/tools.png",
+      "atlas_row": 3,
+      "atlas_column": 6
+    },
+    {
+      "id": "resources/planks",
+      "path": "sprites/resources/planks.png",
+      "atlas_row": 4,
+      "atlas_column": 1
+    },
+    {
+      "id": "resources/barrel",
+      "path": "sprites/resources/barrel.png",
+      "atlas_row": 4,
+      "atlas_column": 2
+    },
+    {
+      "id": "resources/banner",
+      "path": "sprites/resources/banner.png",
+      "atlas_row": 4,
+      "atlas_column": 3
+    },
+    {
+      "id": "resources/medicine",
+      "path": "sprites/resources/medicine.png",
+      "atlas_row": 4,
+      "atlas_column": 4
+    },
+    {
+      "id": "resources/relic",
+      "path": "sprites/resources/relic.png",
+      "atlas_row": 4,
+      "atlas_column": 5
+    },
+    {
+      "id": "resources/book",
+      "path": "sprites/resources/book.png",
+      "atlas_row": 4,
+      "atlas_column": 6
+    },
+    {
+      "id": "map_objects/ruins_keystone",
+      "path": "sprites/map_objects/ruins_keystone.png",
+      "atlas_row": 1,
+      "atlas_column": 1
+    },
+    {
+      "id": "map_objects/ruins_temple",
+      "path": "sprites/map_objects/ruins_temple.png",
+      "atlas_row": 1,
+      "atlas_column": 2
+    },
+    {
+      "id": "map_objects/ruins_monoliths",
+      "path": "sprites/map_objects/ruins_monoliths.png",
+      "atlas_row": 1,
+      "atlas_column": 3
+    },
+    {
+      "id": "map_objects/ruins_bust",
+      "path": "sprites/map_objects/ruins_bust.png",
+      "atlas_row": 1,
+      "atlas_column": 4
+    },
+    {
+      "id": "map_objects/ruins_keep",
+      "path": "sprites/map_objects/ruins_keep.png",
+      "atlas_row": 1,
+      "atlas_column": 5
+    },
+    {
+      "id": "map_objects/treasure_chest",
+      "path": "sprites/map_objects/treasure_chest.png",
+      "atlas_row": 2,
+      "atlas_column": 1
+    },
+    {
+      "id": "map_objects/boulders",
+      "path": "sprites/map_objects/boulders.png",
+      "atlas_row": 2,
+      "atlas_column": 2
+    },
+    {
+      "id": "map_objects/barricade",
+      "path": "sprites/map_objects/barricade.png",
+      "atlas_row": 2,
+      "atlas_column": 3
+    },
+    {
+      "id": "map_objects/spike_trap",
+      "path": "sprites/map_objects/spike_trap.png",
+      "atlas_row": 2,
+      "atlas_column": 4
+    },
+    {
+      "id": "map_objects/net_trap",
+      "path": "sprites/map_objects/net_trap.png",
+      "atlas_row": 2,
+      "atlas_column": 5
+    },
+    {
+      "id": "map_objects/bomb_trap",
+      "path": "sprites/map_objects/bomb_trap.png",
+      "atlas_row": 3,
+      "atlas_column": 1
+    },
+    {
+      "id": "map_objects/rockfall_trap",
+      "path": "sprites/map_objects/rockfall_trap.png",
+      "atlas_row": 3,
+      "atlas_column": 2
+    },
+    {
+      "id": "map_objects/wooden_bridge_ns",
+      "path": "sprites/map_objects/wooden_bridge_ns.png",
+      "atlas_row": 3,
+      "atlas_column": 3
+    },
+    {
+      "id": "map_objects/wooden_bridge_ew",
+      "path": "sprites/map_objects/wooden_bridge_ew.png",
+      "atlas_row": 3,
+      "atlas_column": 4
+    },
+    {
+      "id": "map_objects/stone_bridge_ew",
+      "path": "sprites/map_objects/stone_bridge_ew.png",
+      "atlas_row": 3,
+      "atlas_column": 5
+    },
+    {
+      "id": "actions/move",
+      "path": "sprites/actions/move.png",
+      "atlas_row": 1,
+      "atlas_column": 1
+    },
+    {
+      "id": "actions/attack",
+      "path": "sprites/actions/attack.png",
+      "atlas_row": 1,
+      "atlas_column": 2
+    },
+    {
+      "id": "actions/build",
+      "path": "sprites/actions/build.png",
+      "atlas_row": 1,
+      "atlas_column": 3
+    },
+    {
+      "id": "actions/repair",
+      "path": "sprites/actions/repair.png",
+      "atlas_row": 1,
+      "atlas_column": 4
+    },
+    {
+      "id": "actions/recruit",
+      "path": "sprites/actions/recruit.png",
+      "atlas_row": 1,
+      "atlas_column": 5
+    },
+    {
+      "id": "actions/scout",
+      "path": "sprites/actions/scout.png",
+      "atlas_row": 1,
+      "atlas_column": 6
+    },
+    {
+      "id": "actions/farm",
+      "path": "sprites/actions/farm.png",
+      "atlas_row": 2,
+      "atlas_column": 1
+    },
+    {
+      "id": "actions/chop",
+      "path": "sprites/actions/chop.png",
+      "atlas_row": 2,
+      "atlas_column": 2
+    },
+    {
+      "id": "actions/mine",
+      "path": "sprites/actions/mine.png",
+      "atlas_row": 2,
+      "atlas_column": 3
+    },
+    {
+      "id": "actions/improve",
+      "path": "sprites/actions/improve.png",
+      "atlas_row": 2,
+      "atlas_column": 4
+    },
+    {
+      "id": "actions/craft",
+      "path": "sprites/actions/craft.png",
+      "atlas_row": 2,
+      "atlas_column": 5
+    },
+    {
+      "id": "actions/trade",
+      "path": "sprites/actions/trade.png",
+      "atlas_row": 2,
+      "atlas_column": 6
+    },
+    {
+      "id": "actions/onboard",
+      "path": "sprites/actions/onboard.png",
+      "atlas_row": 3,
+      "atlas_column": 1
+    },
+    {
+      "id": "actions/disembark",
+      "path": "sprites/actions/disembark.png",
+      "atlas_row": 3,
+      "atlas_column": 2
+    },
+    {
+      "id": "actions/capture",
+      "path": "sprites/actions/capture.png",
+      "atlas_row": 3,
+      "atlas_column": 3
+    },
+    {
+      "id": "actions/link",
+      "path": "sprites/actions/link.png",
+      "atlas_row": 3,
+      "atlas_column": 4
+    },
+    {
+      "id": "actions/heal",
+      "path": "sprites/actions/heal.png",
+      "atlas_row": 3,
+      "atlas_column": 5
+    },
+    {
+      "id": "actions/defend",
+      "path": "sprites/actions/defend.png",
+      "atlas_row": 3,
+      "atlas_column": 6
+    },
+    {
+      "id": "actions/set_trap",
+      "path": "sprites/actions/set_trap.png",
+      "atlas_row": 4,
+      "atlas_column": 1
+    },
+    {
+      "id": "actions/disarm_trap",
+      "path": "sprites/actions/disarm_trap.png",
+      "atlas_row": 4,
+      "atlas_column": 2
+    },
+    {
+      "id": "actions/build_bridge",
+      "path": "sprites/actions/build_bridge.png",
+      "atlas_row": 4,
+      "atlas_column": 3
+    },
+    {
+      "id": "actions/demolish",
+      "path": "sprites/actions/demolish.png",
+      "atlas_row": 4,
+      "atlas_column": 4
+    },
+    {
+      "id": "actions/wait",
+      "path": "sprites/actions/wait.png",
+      "atlas_row": 4,
+      "atlas_column": 5
+    },
+    {
+      "id": "actions/undo",
+      "path": "sprites/actions/undo.png",
+      "atlas_row": 4,
+      "atlas_column": 6
+    },
+    {
+      "id": "actions/end_turn",
+      "path": "sprites/actions/end_turn.png",
+      "atlas_row": 5,
+      "atlas_column": 1
+    },
+    {
+      "id": "actions/gather",
+      "path": "sprites/actions/gather.png",
+      "atlas_row": 5,
+      "atlas_column": 2
+    },
+    {
+      "id": "actions/clear_terrain",
+      "path": "sprites/actions/clear_terrain.png",
+      "atlas_row": 5,
+      "atlas_column": 3
+    },
+    {
+      "id": "actions/upgrade",
+      "path": "sprites/actions/upgrade.png",
+      "atlas_row": 5,
+      "atlas_column": 4
+    },
+    {
+      "id": "actions/raze_building",
+      "path": "sprites/actions/raze_building.png",
+      "atlas_row": 5,
+      "atlas_column": 5
+    },
+    {
+      "id": "actions/fortify",
+      "path": "sprites/actions/fortify.png",
+      "atlas_row": 5,
+      "atlas_column": 6
+    }
+  ]
+}

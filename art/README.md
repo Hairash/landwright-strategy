@@ -1,3 +1,9 @@
+# Current map correction layer · 3.6.0
+
+The latest overrides are documented in [map-rendering-fixes.md](../docs/map-rendering-fixes.md). They take priority over the historical 3.5 authoring notes below: HQ is **flag-only**, Fishery is the supplied wave-free harbor without a pearl emblem, Farm colors its small outbuilding, and mountains/deposit tiles use the complete source PNG with a renderer base fill. Named landmark IDs use a single supplied badged arch. Native pack terrain colors remain unchanged.
+
+`assets/sprites/map-tiles.json` registers full terrain/deposit PNGs and their background fills; the original 280 gameplay-art mappings retain their IDs. `node scripts/integrate-map-fixes.mjs` reproduces the new overrides from `art/map-source/`. The archived full source manifest is retained alongside the selected inputs and hashes. The older `sprites:bake` command targets historical sheets and should not be used to overwrite this drop.
+
 # Landwright · calm terrain and dynamic building paint · 3.5.0
 
 The supplied unit, object and resource sprites retain their vivid palette. All nine terrain variants receive a separate calm grade: luminance-weighted saturation 32%, contrast slope 55%, and channel offset 38.25/255. This compresses terrain channels to 38–179 while preserving opaque square coverage. Forest contours, mountain snow, water, crops and desert are all treated; units, buildings, deposits and hazards remain vivid.

@@ -2,7 +2,7 @@
 
 Offline Android strategy game with a seeded square map, deterministic combat, fog, human/bot configurations, hot seat, nine short tutorials, autosave, JSON import/export and an offline PWA.
 
-Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.5.0 (12)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
+Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.6.0 (13)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
 
 ## Source repository
 
@@ -58,3 +58,7 @@ Version **3.4.0 (11)** uses the supplied unit, building, terrain, resource, obje
 ## 3.5 calm terrain and dynamic building paint
 
 Version **3.5.0 (12)** makes all terrain substantially calmer, darker and less contrasty than game objects. Redrawn buildings use complete roofs, awnings, tent canvas or small corner flags as explicit ownership masks. The game applies the current player's color dynamically while preserving neutral architecture. See [art instructions](art/README.md), [updated gallery](art/sprites-gallery.html), and [brief/verification](docs/calm-terrain-painted-buildings.md). Older galleries are historical.
+
+## 3.6 map rendering corrections
+
+Version **3.6.0 (13)** uses a flag-only HQ mask, the wave-free harbor for Fishery, the completed-Farm crop-bed sprite, complete uncropped mountains, five named unified landmark arches, and full-cell strategic-resource terrain instead of inventory icons. Gameplay IDs, saves, production and placement rules are unchanged. See [runtime mappings, causes and checks](docs/map-rendering-fixes.md) and [interactive diagnostic board](art/map-render-review.html). Tungsten has no matching deposit terrain in the pack; the legacy generic landmark has no matching unbadged arch.

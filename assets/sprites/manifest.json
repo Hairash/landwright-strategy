@@ -1119,10 +1119,10 @@
       "paint": {
         "base": "assets/sprites/buildings/hq-base.png",
         "mask": "assets/sprites/buildings/hq-mask.png",
-        "region": "roof/awning/tent"
+        "region": "flag interior only"
       },
-      "recipe": "artist-masked-direct",
-      "note": "",
+      "recipe": "explicit-pack-mask",
+      "note": "flag interior only",
       "layers": [
         {
           "sheet": "buildings",
@@ -1135,7 +1135,8 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "sourcePNG": "art/map-source/sprites/buildings/headquarters.png"
     },
     {
       "key": "buildings/lumber",
@@ -1183,10 +1184,10 @@
       "paint": {
         "base": "assets/sprites/buildings/farm-base.png",
         "mask": "assets/sprites/buildings/farm-mask.png",
-        "region": "roof/awning/tent"
+        "region": "small gray outbuilding only"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color food identity.",
+      "recipe": "explicit-pack-mask",
+      "note": "small gray outbuilding only",
       "layers": [
         {
           "sheet": "buildings",
@@ -1209,7 +1210,8 @@
             0.43
           ]
         }
-      ]
+      ],
+      "sourcePNG": "art/map-source/sprites/buildings/farm.png"
     },
     {
       "key": "buildings/mine",
@@ -1257,10 +1259,10 @@
       "paint": {
         "base": "assets/sprites/buildings/fishery-base.png",
         "mask": "assets/sprites/buildings/fishery-mask.png",
-        "region": "roof/awning/tent"
+        "region": "harbor roof; no waves or pearl emblem"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color pearls identity.",
+      "recipe": "explicit-pack-mask",
+      "note": "harbor roof; no waves or pearl emblem",
       "layers": [
         {
           "sheet": "buildings",
@@ -1283,7 +1285,8 @@
             0.43
           ]
         }
-      ]
+      ],
+      "sourcePNG": "art/map-source/sprites/buildings/harbor.png"
     },
     {
       "key": "buildings/weaver",
@@ -2647,10 +2650,10 @@
       "paint": {
         "base": "assets/sprites/buildings/harbor-base.png",
         "mask": "assets/sprites/buildings/harbor-mask.png",
-        "region": "roof/awning/tent"
+        "region": "harbor roof"
       },
-      "recipe": "artist-masked-direct",
-      "note": "",
+      "recipe": "explicit-pack-mask",
+      "note": "harbor roof",
       "layers": [
         {
           "sheet": "buildings",
@@ -2663,7 +2666,8 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "sourcePNG": "art/map-source/sprites/buildings/harbor.png"
     },
     {
       "key": "buildings/ballista",
@@ -5828,10 +5832,10 @@
     {
       "key": "terrain/mountain",
       "faction": false,
-      "surface": "opaque",
+      "surface": "transparent-tile",
       "neutral": "assets/sprites/terrain/mountain.png",
       "owners": [],
-      "recipe": "direct",
+      "recipe": "full-pack-tile-no-crop",
       "note": "",
       "layers": [
         {
@@ -5845,7 +5849,8 @@
           ],
           "stretch": true
         }
-      ]
+      ],
+      "sourcePNG": "art/map-source/sprites/terrain/mountains.png"
     },
     {
       "key": "terrain/water",
@@ -6115,8 +6120,8 @@
       "surface": "transparent",
       "neutral": "assets/sprites/landmarks/granary.png",
       "owners": [],
-      "recipe": "landmark-composite",
-      "note": "",
+      "recipe": "single-badged-pack-composite",
+      "note": "Draw exactly once; subtype granary",
       "layers": [
         {
           "sheet": "buildings",
@@ -6138,7 +6143,8 @@
             0.47
           ]
         }
-      ]
+      ],
+      "sourcePNG": "art/map-source/sprites/map_objects/ruins_keystone.png"
     },
     {
       "key": "landmarks/quarry",
@@ -6146,8 +6152,8 @@
       "surface": "transparent",
       "neutral": "assets/sprites/landmarks/quarry.png",
       "owners": [],
-      "recipe": "landmark-composite",
-      "note": "",
+      "recipe": "single-badged-pack-composite",
+      "note": "Draw exactly once; subtype quarry",
       "layers": [
         {
           "sheet": "objects",
@@ -6159,7 +6165,8 @@
             0.86
           ]
         }
-      ]
+      ],
+      "sourcePNG": "art/map-source/sprites/map_objects/ruins_monoliths.png"
     },
     {
       "key": "landmarks/trading",
@@ -6167,8 +6174,8 @@
       "surface": "transparent",
       "neutral": "assets/sprites/landmarks/trading.png",
       "owners": [],
-      "recipe": "landmark-composite",
-      "note": "",
+      "recipe": "single-badged-pack-composite",
+      "note": "Draw exactly once; subtype trading",
       "layers": [
         {
           "sheet": "objects",
@@ -6190,7 +6197,8 @@
             0.35
           ]
         }
-      ]
+      ],
+      "sourcePNG": "art/map-source/sprites/map_objects/ruins_temple.png"
     },
     {
       "key": "landmarks/grove",
@@ -6198,8 +6206,8 @@
       "surface": "transparent",
       "neutral": "assets/sprites/landmarks/grove.png",
       "owners": [],
-      "recipe": "landmark-composite",
-      "note": "",
+      "recipe": "single-badged-pack-composite",
+      "note": "Draw exactly once; subtype grove",
       "layers": [
         {
           "sheet": "terrain",
@@ -6228,7 +6236,8 @@
             0.43
           ]
         }
-      ]
+      ],
+      "sourcePNG": "art/map-source/sprites/map_objects/ruins_bust.png"
     },
     {
       "key": "landmarks/tower",
@@ -6236,8 +6245,8 @@
       "surface": "transparent",
       "neutral": "assets/sprites/landmarks/tower.png",
       "owners": [],
-      "recipe": "landmark-composite",
-      "note": "",
+      "recipe": "single-badged-pack-composite",
+      "note": "Draw exactly once; subtype tower",
       "layers": [
         {
           "sheet": "objects",
@@ -6249,7 +6258,8 @@
             0.86
           ]
         }
-      ]
+      ],
+      "sourcePNG": "art/map-source/sprites/map_objects/ruins_keep.png"
     },
     {
       "key": "landmarks/generic",

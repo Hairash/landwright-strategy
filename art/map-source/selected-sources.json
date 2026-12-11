@@ -1,0 +1,66 @@
+[
+  {
+    "path": "sprites/buildings/headquarters.png",
+    "sha256": "74f63bd0237b20bb2bc5d8e7cfbdc7ab207d2eb58dec5ee8cf599d9f74c920f7"
+  },
+  {
+    "path": "sprites/buildings/harbor.png",
+    "sha256": "4d62acd0163dae446be2bffc75c8be9ac6dc62fcdf7265faa3df98a72f68f489"
+  },
+  {
+    "path": "sprites/buildings/farm.png",
+    "sha256": "1bd3663783f39233e422a0ec5ec9aa8f220ac9250272777056ea5d4abee8c17f"
+  },
+  {
+    "path": "sprites/terrain/mountains.png",
+    "sha256": "58291cad173bf3805210497d29b2990ca5ed91ced003d1b1b46c8ea6d5294d27"
+  },
+  {
+    "path": "sprites/terrain/hills.png",
+    "sha256": "04be648cc3ce4dd644a77ce1265e6dc2f3ce1429e37bd8e1323824bdc7b36ad1"
+  },
+  {
+    "path": "sprites/terrain/crystal_deposit.png",
+    "sha256": "8faffd6656daa704dfeb540ccf471a58f0eb2611a4e36a098d6c96fd1dfab938"
+  },
+  {
+    "path": "sprites/terrain/oil_seep.png",
+    "sha256": "a1c78caea2d626d47887fbc9647ee18caf9d893efe6baead7269e4025db51d47"
+  },
+  {
+    "path": "sprites/terrain/saffron_field.png",
+    "sha256": "3a5b5993612a7ef4e8759d67306fbccde862a0d52f6d542a466273d9dd307632"
+  },
+  {
+    "path": "sprites/terrain/gold_deposit.png",
+    "sha256": "be057cd44ad6af8e0973e47d9fafc3ab64a8c1f0a6747723459c265e6c1df24d"
+  },
+  {
+    "path": "sprites/terrain/dye_herb_patch.png",
+    "sha256": "09232417626114f0366220820f422e0788efde5aa7d8e2a63ea9abf3a4b26744"
+  },
+  {
+    "path": "sprites/terrain/pearl_bed.png",
+    "sha256": "9dad8178e81d6b3d964d1a5fcb6f5abd3c67a96be739a60671ae53a9414148aa"
+  },
+  {
+    "path": "sprites/map_objects/ruins_keystone.png",
+    "sha256": "497584d6d8e129d8b2a6221f3032624edd95f72273f99d598b91a5cff14d51f4"
+  },
+  {
+    "path": "sprites/map_objects/ruins_monoliths.png",
+    "sha256": "95d37e814b7f11bc28fa0bce41db194383384073e3b43cbccd894bb551713433"
+  },
+  {
+    "path": "sprites/map_objects/ruins_temple.png",
+    "sha256": "338d7c70834a46310d2f85c5a98340cb00bf7e12bcf2d8393d5e5a049c15dac4"
+  },
+  {
+    "path": "sprites/map_objects/ruins_bust.png",
+    "sha256": "fc5a8b641fb131473926f0404ca2e5025eae53afdc74ff53b30efde1907da7f7"
+  },
+  {
+    "path": "sprites/map_objects/ruins_keep.png",
+    "sha256": "a831946450c142a49639d8d55a4b95da56cb9e031c4de2310769df3ca673160c"
+  }
+]

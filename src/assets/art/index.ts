@@ -8,3 +8,5 @@ export function artIcon(key:string,owner?:number){return artMarkup(key,owner).re
 export function onArtReady(fn:()=>void){listeners.add(fn);return ()=>listeners.delete(fn)}
 export function drawArt(ctx:CanvasRenderingContext2D,key:string,x:number,y:number,width=1,height=width,owner?:number){const entry=catalog[key];if(!entry)throw Error('Missing artwork: '+key);const id=key+':'+(entry.faction?owner??'neutral':'neutral');let img=images.get(id);if(!img){img=document.createElement('img');img.dataset.artKey=key;images.set(id,img);img.onload=()=>{if(!scheduled){scheduled=true;requestAnimationFrame(()=>{scheduled=false;for(const listener of listeners)listener()})}};img.src=(!entry.dynamic&&spriteURL(entry,owner))||'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(artMarkup(key,owner))}if(img.complete&&img.naturalWidth)ctx.drawImage(img,x,y,width,height)}
 export function artExists(key:string){return !!catalog[key]}
+
+export function artBackground(key:string){return catalog[key]?.background}

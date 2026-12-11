@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "key": "terrain/mountain",
+      "path": "assets/sprites/terrain/mountain.png",
+      "size": 64,
+      "background": "#928b8c",
+      "source": "art/map-source/sprites/terrain/mountains.png",
+      "sha256": "58291cad173bf3805210497d29b2990ca5ed91ced003d1b1b46c8ea6d5294d27"
+    },
+    {
+      "key": "terrain/hills",
+      "path": "assets/sprites/map-tiles/hills.png",
+      "size": 64,
+      "background": "#9b9571",
+      "source": "art/map-source/sprites/terrain/hills.png",
+      "sha256": "04be648cc3ce4dd644a77ce1265e6dc2f3ce1429e37bd8e1323824bdc7b36ad1"
+    },
+    {
+      "key": "deposit-tiles/crystals",
+      "path": "assets/sprites/map-tiles/crystal_deposit.png",
+      "size": 64,
+      "background": "#8e8888",
+      "source": "art/map-source/sprites/terrain/crystal_deposit.png",
+      "sha256": "8faffd6656daa704dfeb540ccf471a58f0eb2611a4e36a098d6c96fd1dfab938"
+    },
+    {
+      "key": "deposit-tiles/oil",
+      "path": "assets/sprites/map-tiles/oil_seep.png",
+      "size": 64,
+      "background": "#a28770",
+      "source": "art/map-source/sprites/terrain/oil_seep.png",
+      "sha256": "a1c78caea2d626d47887fbc9647ee18caf9d893efe6baead7269e4025db51d47"
+    },
+    {
+      "key": "deposit-tiles/spices",
+      "path": "assets/sprites/map-tiles/saffron_field.png",
+      "size": 64,
+      "background": "#bd9e7b",
+      "source": "art/map-source/sprites/terrain/saffron_field.png",
+      "sha256": "3a5b5993612a7ef4e8759d67306fbccde862a0d52f6d542a466273d9dd307632"
+    },
+    {
+      "key": "deposit-tiles/gold",
+      "path": "assets/sprites/map-tiles/gold_deposit.png",
+      "size": 64,
+      "background": "#8d7f75",
+      "source": "art/map-source/sprites/terrain/gold_deposit.png",
+      "sha256": "be057cd44ad6af8e0973e47d9fafc3ab64a8c1f0a6747723459c265e6c1df24d"
+    },
+    {
+      "key": "deposit-tiles/herbs",
+      "path": "assets/sprites/map-tiles/dye_herb_patch.png",
+      "size": 64,
+      "background": "#999369",
+      "source": "art/map-source/sprites/terrain/dye_herb_patch.png",
+      "sha256": "09232417626114f0366220820f422e0788efde5aa7d8e2a63ea9abf3a4b26744"
+    },
+    {
+      "key": "deposit-tiles/pearls",
+      "path": "assets/sprites/map-tiles/pearl_bed.png",
+      "size": 64,
+      "background": "#8a9891",
+      "source": "art/map-source/sprites/terrain/pearl_bed.png",
+      "sha256": "9dad8178e81d6b3d964d1a5fcb6f5abd3c67a96be739a60671ae53a9414148aa"
+    }
+  ]
+}
