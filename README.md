@@ -2,7 +2,7 @@
 
 Offline Android strategy game with a seeded square map, deterministic combat, fog, human/bot configurations, hot seat, nine short tutorials, autosave, JSON import/export and an offline PWA.
 
-Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.0.0 (7)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
+Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.4.0 (11)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
 
 ## Source repository
 
@@ -50,3 +50,7 @@ Version **3.2.0 (9)** replaces the prior artwork with the clean geometric direct
 ## 3.3 silhouette clarity patch
 
 Version **3.3.0 (10)** implements [the patch manual](docs/clean-vector-v2-patch.md): independent unit body shapes and stances, stronger building profiles, controlled faction accents, and at most three fill tones per SVG. [The gallery](art/gallery.html) includes a solid silhouette toggle and comparisons with the immediately preceding clean-v2 pack. House is not a gameplay building and was not added. See [verification](docs/silhouette-patch-verification.md).
+
+## 3.4 supplied sprite update
+
+Version **3.4.0 (11)** uses the supplied unit, building, terrain, resource, object and action tilesets. All units and buildings have four player colors on clothing, shields, flags, roofs or bases. Existing game rules and save data are unchanged. Where the sheets have no exact match, supplied sprite composites distinguish the game type. See [current sprite gallery](art/sprites-gallery.html), [mapping and authoring instructions](art/README.md), [complete mapping](art/sprite-inventory.md) and [release verification](docs/supplied-sprites-verification.md). Older vector galleries above are historical.

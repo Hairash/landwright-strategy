@@ -1,47 +1,29 @@
-# Landwright · silhouette clarity patch · app 3.3
+# Landwright supplied sprites · 3.4.0
 
-This pack follows `../docs/clean-vector-art-v2.md` together with the stricter `../docs/clean-vector-v2-patch.md`. The patch takes priority for silhouette clarity, three-tone simplification and controlled player accents. All six supplied approved/comparison images are retained in `reference/clean-v2/`. They are development references only. Every gameplay asset is independently authored SVG; no crops, bitmaps, text glyphs, stock icon pack, cloud generation or external services are used in sprites.
+The active artwork now uses the user's supplied PNG tilesets. This request supersedes the earlier SVG-only and three-tone authoring rules. The previous vector packs, manuals, and galleries remain historical references; the runtime catalog uses the supplied sprite pack.
 
-## Design and visual review
+Open `sprites-gallery.html` alongside this project directory to review every mapping at 128/64/48/32px, all four owner palettes, HUD resources and a mixed board. See `sprite-inventory.md` for exact game IDs, source cells, composites and directional/connection variants. The gallery and generated proof PNGs are composition previews, not Android screenshots.
 
-The redesign uses deliberate contours, one warm near-black ink family, larger uninterrupted color areas, restrained material shading, common ground baselines and optically consistent outlines. Worker, Scout, Fighter, Guardian, Trapper, Bombardier and Apothecary now have independently drawn heads, bodies and stances, without faces. Worker is hunched with a sack, Scout runs with a long spyglass, Fighter has a wide armored stance, Guardian is dominated by a tower shield, Bombardier by a round charge, and Apothecary by a bell cloak and large bottle. Mechanical units and ships have separate cargo/combat profiles. Every canonical SVG has at most three fill colors; foreground contours use one ink. Player color is limited to caps, shields, banners, stripes or trim, rather than whole bodies. Buildings use compact architecture and conspicuous structural equipment. Terrain is quieter: most grass is unmarked, forest has two simple tree masses, mountains have broad faces, and water has two subdued short waves. Thin grid lines and common contact shadows are rendered separately by Canvas. HP and ownership dots occupy a separate footer under foregrounds.
+## Sources and mapping
 
-A **32-asset pilot** was created before expanding the library. It is retained in `pilot-v2/`. Pilot and final HTML galleries compare the old/new pack on the same board with dense/sparse areas, multiple factions, selection, HP and remembered terrain. They include actual HUD-sized resource strips and explicitly labeled worker-panel mockups. The pilot includes all seven required unit classes, HQ, Lumber Mill, Mine, Watchtower, forest/mountain/water and oil/crystal deposits. **House is absent from the live building inventory**, so none was added. Solid silhouette previews were inspected alongside color previews at 128/64/48/32px; the gallery has a silhouette toggle. All assets appear at 24/32/48/64/128 CSS px; resources additionally appear at 16px. All owner palettes, Sentinel directions, wall/bridge masks, valid deposits, seven terrain/foreground combinations and visibility states are included.
+Seven unchanged originals are stored in `tilesets/`; `sources.json` records their original filenames and SHA-256 hashes. Six sheets supply the live art; the alternate terrain sheet is retained for provenance. Authoring sheets and galleries are outside runtime assets and are excluded from APK/PWA builds.
 
-The pilot, final mixed-board proof, main contact sheet, symbol proof and connection sheet were rasterized locally with optional existing Cairo/Pillow tooling and inspected. Those are isolated art/composition proofs, **not Android game screenshots**. Final browser/WebView visuals and physical touch performance remain for on-device review. The browser-independent HTML galleries are fully generated without a graphics converter or native graphics dependency.
+The 280 game mappings cover 16 unit states, 90 building/connection states, 22 resources, nine terrain variants, eight deposits, six landmarks, 22 improvements, 79 actions and 28 statuses. No units, resources, capabilities or gameplay rules were added. Existing inventory IDs remain authoritative.
 
-The immediately preceding clean-v2 pack is retained in `legacy-v2/` and Git history at `c7554b0`; the first pack remains in `legacy-v1/`. Comparisons now use the immediately preceding clean-v2 pack. It is used only for development comparisons and is never loaded as runtime fallback. The archived original authoring script is under `../scripts/legacy/`; it is historical reference, not part of the build. Canonical new sprites contain 1,073 simple vector shapes versus 1,187 in the preceding clean-v2 pack; shape count is reported for comparison, not used as a quality threshold.
+Direct matches use cropped supplied pixels. Missing building types use a supplied building with a large resource emblem. Guardian uses the supplied armored defender plus shield; Transport uses a crate store and wheeled chassis. Siege uses the supplied cannon with existing siege rules. Deployed Sentinel variants rotate a weapon region while keeping operator and tripod upright. Walls/bridges retain existing N1/E2/S4/W8 connection masks. These approximations are listed in the inventory for later dedicated art replacements.
 
-## Complete inventory
+## Player colors
 
-| Category | SVGs | Implemented coverage |
-|---|---:|---|
-| Units | 16 | 12 live types; undeployed Sentinel plus four upright deployed directions |
-| Buildings | 90 | All 45 live types plus 45 additional wall connection masks |
-| Resources | 22 | Exact live stock inventory; no new resources |
-| Terrain | 9 | Seven types and two sparse grass variants |
-| Deposits | 8 | All legal terrain combinations for six natural deposit families |
-| Landmarks | 6 | Five typed landmarks and intentional legacy generic landmark |
-| Improvements | 22 | 16 bridge masks and armed/pending barricade/trap/bomb states |
-| Actions | 79 | Actual contextual controls, navigation, stats and victory symbols |
-| Status | 28 | Separate gameplay/status overlays |
-| **Total** | **280** | **No inventory discrepancy or missing ID** |
+Each of the 106 owned mappings has neutral plus four player variants, using the existing player assignments. Clothing, flags and shields use the source blue regions. Fighter also colors its torso uniform. Buildings color roofs, flags or selected base regions; Hospital retains its red medical cross. Color masks preserve source lighting, opacity and unselected materials. Guardian's large shield supplies its ownership color. Ships retain their neutral sails and use colored flags.
 
-See `inventory.md` and `../assets/art/manifest.json` for ID, path, purpose, faction and variant mappings. Wall/bridge masks retain N=1, E=2, S=4, W=8. Same-owner mixed-wall connection rules remain unchanged. Sentinel barrels rotate independently of upright chassis.
+The 704 committed runtime PNGs are 256px square. Foregrounds are transparent; terrain fills an opaque square without the sheet's rounded frame. Soft sheet debris and tiny disconnected neighboring fragments are removed during extraction. Resource deposits overlay the existing terrain. Existing fog projection, visibility, camera, saves, portrait layout and game rules are unchanged.
 
-## Canonical SVG and palette contract
+## Reproduce and validate
 
-Map sprites and terrain use 64×64 viewBoxes; resource/action/status icons use 32×32. Foregrounds are transparent. Terrain is an opaque borderless square; there are no baked grid lines or rounded tile corners. Materials retain fixed colors. Only `__FACTION_BASE__`, `__FACTION_SHADOW__`, and `__FACTION_LIGHT__` accents change via `../src/assets/art/palette.ts`. Existing four player base colors and assignments are unchanged. Identical geometry is used for every owner. Owner-number dot markers supplement color.
+- Edit explicit crop, mask and composition recipes in `../scripts/bake-sprites.mjs`, then run `npm run sprites:bake`. This optional offline authoring step uses Node's built-in PNG codec and zlib; no image service or native graphics package is required.
+- `npm run build` loads the committed PNG manifest and compiles the offline runtime catalog. It does not rebake artwork.
+- `npm test` includes provenance hashes, full coverage, dimensions/transparency, four distinct owner colors, identical owner alpha masks, preserved neutral materials, and the existing game/UI/fog/cache tests. Legacy vector checks still validate the archived canonical SVG library.
+- `node scripts/sprite-gallery.mjs` regenerates the current HTML gallery. `node scripts/preview-sprites.mjs` generates local contact sheets and mixed-board proofs under ignored `artifacts/`.
+- `npm run android` builds and signs with the existing private signing identity; `python scripts/verify-apk.py` checks the resulting package.
 
-`../src/assets/art/index.ts` caches resolved SVG strings and lazily loaded Canvas image variants. It does not parse/recolor on every frame. Asset-ready events schedule a shared redraw; destroying a map removes its listener. The map consumes the same observer-projected state. Unknown tiles reveal no terrain/deposits, concealed hazards stay concealed, remembered content stays remembered. Art cannot consult unprojected live enemy state.
-
-## Edit, generate, validate
-
-- Edit canonical `../assets/art/<category>/<id>.svg` directly, or update the explicit drawing paths in `../scripts/generate-art.mjs`. `node scripts/generate-art.mjs` deliberately overwrites the full canonical library. `--pilot` writes only `art/pilot-v2/assets/` and leaves the playable library intact.
-- `npm run build` compiles the canonical manifest/SVGs into the ignored `src/assets/art/catalog.ts`, then builds the normal offline distribution. No authoring or graphics converter runs during builds. `scripts/art-patch.mjs` contains independent patch silhouettes and the author-time three-tone policy; it is applied before canonical SVG output.
-- `npm run art:validate` builds and runs deterministic Node validation, using only existing project dev dependencies. It checks the three-fill-tone limit and consistent foreground ink, full inventory/variant coverage, source contracts, owner accents, palette resolution, unchanged faction geometry, safe local SVG, foreground bounds including transforms/strokes, and baseline space for HP. Orthogonal connectors intentionally meet cell edges.
-- `npm test` includes the validator and all existing game/UI/fog/cache tests. No gameplay or save format changes are needed.
-- After building, `npm run art:gallery` regenerates standalone `gallery.html`; `node scripts/gallery-art.mjs --pilot` regenerates the pilot gallery. Open either locally without network access.
-- Optional existing Python Pillow/system Cairo can produce local proof PNGs: `python scripts/preview-art.py`, `python scripts/preview-composition.py [--pilot]`, `python scripts/preview-symbols.py`, `python scripts/preview-silhouettes.py [--pilot]`. These limited proof renderers approximate rounded rectangles and are not required to build, validate or view the HTML gallery.
-
-Large reference images, archive, pilot and galleries are outside runtime `assets/` and are excluded from the APK/PWA. See `../docs/silhouette-patch-verification.md` for release checks and actual limitations.
+Runtime images load locally and are cached per sprite/owner. Asset-ready events schedule a shared redraw. No runtime recoloring or network image dependency is introduced. Physical Android visual and touch review remains a manual check.

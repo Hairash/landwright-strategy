@@ -1,0 +1,30 @@
+{
+  "units": {
+    "original": "file_0000000026f48243b4ab38ca8a780560.png",
+    "sha256": "c1772783df43efca13e1d62318f888f64794c4ae4f18b4efe9ba123809be45c6"
+  },
+  "buildings": {
+    "original": "file_00000000f25481f4b25ccc2b2d152b71.png",
+    "sha256": "7f6e7ccd30871abaf1602ce447c0dfd53e04218d9151552edf232e8648c61988"
+  },
+  "objects": {
+    "original": "file_00000000819081f491094a98a36d6c5b.png",
+    "sha256": "610ffe3de479818e1bdf23793a2fa8e8a74bfffe34e36cea105069988bb46eba"
+  },
+  "terrain": {
+    "original": "file_000000000cec81f49f202d2f5f745a65.png",
+    "sha256": "fc912e53d78cb8d8e9e745ca5df9768aa5fae641d575e5090a5ef24efd43dc5d"
+  },
+  "terrain-alternate": {
+    "original": "file_00000000c3fc81f48850846e77031c06.png",
+    "sha256": "795ced5fa56221af55d2952f9365b34812a0b801217df56fd019492d25ff5cdf"
+  },
+  "resources": {
+    "original": "file_0000000095d081f4befe4a23a71286a7.png",
+    "sha256": "572833f8317afd064572448d797622dff0728b05f8c30aa5c5b5ba4b618f24c5"
+  },
+  "actions": {
+    "original": "file_00000000a84481f4acceb45ec5f49d47.png",
+    "sha256": "b267280b62ba5e67e29a99a2297336ace5e1f05b44b14eadcbd8971861340ae8"
+  }
+}
