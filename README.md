@@ -46,3 +46,7 @@ The complete original storybook SVG pack replaces map pawns, roof letters and me
 ## 3.2 clean vector redesign
 
 Version **3.2.0 (9)** replaces the prior artwork with the clean geometric direction in [the new brief](docs/clean-vector-art-v2.md): simpler silhouettes, quiet terrain, consistent outlines, grounded map tokens and separate HP/ownership footers. All 280 asset IDs, gameplay rules, portrait layout, resource counts, tooltips, saves and camera behavior remain supported. See [the full gallery](art/gallery.html), [pilot comparison](art/pilot-v2/gallery.html), [art instructions](art/README.md), and [release verification](docs/clean-vector-v2-verification.md). The previous SVG pack remains under `art/legacy-v1/` for comparison.
+
+## 3.3 silhouette clarity patch
+
+Version **3.3.0 (10)** implements [the patch manual](docs/clean-vector-v2-patch.md): independent unit body shapes and stances, stronger building profiles, controlled faction accents, and at most three fill tones per SVG. [The gallery](art/gallery.html) includes a solid silhouette toggle and comparisons with the immediately preceding clean-v2 pack. House is not a gameplay building and was not added. See [verification](docs/silhouette-patch-verification.md).

@@ -7,7 +7,7 @@ spec=importlib.util.spec_from_file_location('preview',root/'scripts/preview-art.
 pilot='--pilot' in sys.argv
 manifest=json.loads((root/('art/pilot-v2/assets/manifest.json' if pilot else 'assets/art/manifest.json')).read_text())
 new={a['key']:root/a['path'] for a in manifest['items']}
-old={a['key']:root/'art/legacy-v1'/a['category']/(a['id']+'.svg') for a in json.loads((root/'art/legacy-v1/manifest.json').read_text())['items']}
+old={a['key']:root/'art/legacy-v2'/a['category']/(a['id']+'.svg') for a in json.loads((root/'art/legacy-v2/manifest.json').read_text())['items']}
 resources=json.loads(re.search(r'export const RES:Resource\[\]=(\[[^;]+\])', (root/'src/config/balance.ts').read_text()).group(1).replace("'",'"'))
 board=json.loads((root/'art/preview-board.json').read_text());cache={}
 def get(k,size,owner,pack):
@@ -32,7 +32,7 @@ def drawboard(pack,size):
     fog=Image.new('RGBA',(size,size),(137,149,140,153));out.alpha_composite(fog,(x*size,y*size))
    if [x,y]==board['selected']:d.rectangle((x*size+2,y*size+2,(x+1)*size-3,(y+1)*size-3),outline='#FFE49B',width=2)
  return out
-proof=Image.new('RGB',(1060,1020),'#EBD3A0');d=ImageDraw.Draw(proof);d.text((12,8),'Previous pack / same layout',fill='#293329');d.text((540,8),'Clean geometry v2 / composition proof, not app screenshot',fill='#293329')
+proof=Image.new('RGB',(1060,1020),'#EBD3A0');d=ImageDraw.Draw(proof);d.text((12,8),'Previous pack / same layout',fill='#293329');d.text((540,8),'Silhouette patch / composition proof, not app screenshot',fill='#293329')
 for x,pack in [(12,old),(540,new)]:
  im=drawboard(pack,64);proof.paste(im,(x,30),im);small=drawboard(pack,32);proof.paste(small,(x,560),small)
  # Actual size resource strip.
@@ -41,4 +41,4 @@ for x,pack in [(12,old),(540,new)]:
   rx=x+(i%6)*55;ry=825+(i//6)*26
   if ry+24>=1020:break
   im=get(k,24,None,pack);proof.paste(im,(rx,ry),im);d.text((rx+25,ry+5),str((i*3+2)%17),fill='#EBD3A0')
-p=root/'artifacts'/('clean-v2-pilot.png' if pilot else 'clean-v2-board-proof.png');p.parent.mkdir(exist_ok=True);proof.save(p);print(p)
+p=root/'artifacts'/('silhouette-pilot.png' if pilot else 'silhouette-board-proof.png');p.parent.mkdir(exist_ok=True);proof.save(p);print(p)

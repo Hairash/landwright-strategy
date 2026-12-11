@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "contract": "Clean v2: map 64px, icons 32px. Transparent foreground; borderless opaque terrain. N1 E2 S4 W8 masks.",
   "items": [
     {
@@ -53,36 +53,6 @@
       "variantOf": null
     },
     {
-      "key": "units/transport",
-      "category": "units",
-      "id": "transport",
-      "path": "assets/art/units/transport.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Clean silhouette: transport; consistent baseline and material planes",
-      "variantOf": null
-    },
-    {
-      "key": "units/transportShip",
-      "category": "units",
-      "id": "transportShip",
-      "path": "assets/art/units/transportShip.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Clean silhouette: transportShip; consistent baseline and material planes",
-      "variantOf": null
-    },
-    {
-      "key": "units/warship",
-      "category": "units",
-      "id": "warship",
-      "path": "assets/art/units/warship.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Clean silhouette: warship; consistent baseline and material planes",
-      "variantOf": null
-    },
-    {
       "key": "units/trapper",
       "category": "units",
       "id": "trapper",
@@ -110,6 +80,36 @@
       "size": 64,
       "faction": true,
       "description": "Clean silhouette: apothecary; consistent baseline and material planes",
+      "variantOf": null
+    },
+    {
+      "key": "units/transport",
+      "category": "units",
+      "id": "transport",
+      "path": "assets/art/units/transport.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean silhouette: transport; consistent baseline and material planes",
+      "variantOf": null
+    },
+    {
+      "key": "units/transportShip",
+      "category": "units",
+      "id": "transportShip",
+      "path": "assets/art/units/transportShip.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean silhouette: transportShip; consistent baseline and material planes",
+      "variantOf": null
+    },
+    {
+      "key": "units/warship",
+      "category": "units",
+      "id": "warship",
+      "path": "assets/art/units/warship.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean silhouette: warship; consistent baseline and material planes",
       "variantOf": null
     },
     {

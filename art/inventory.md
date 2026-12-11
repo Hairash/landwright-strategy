@@ -1,4 +1,4 @@
-# Live game art inventory · clean v2
+# Live game art inventory · silhouette patch
 
 Canonical standalone SVGs. IDs and variants preserve gameplay. Old pack retained in `legacy-v1/`.
 
@@ -9,12 +9,12 @@ Canonical standalone SVGs. IDs and variants preserve gameplay. Old pack retained
 | units/fighter | assets/art/units/fighter.svg | Clean silhouette: fighter; consistent baseline and material planes | 4 + neutral | — |
 | units/guardian | assets/art/units/guardian.svg | Clean silhouette: guardian; consistent baseline and material planes | 4 + neutral | — |
 | units/siege | assets/art/units/siege.svg | Clean silhouette: siege; consistent baseline and material planes | 4 + neutral | — |
-| units/transport | assets/art/units/transport.svg | Clean silhouette: transport; consistent baseline and material planes | 4 + neutral | — |
-| units/transportShip | assets/art/units/transportShip.svg | Clean silhouette: transportShip; consistent baseline and material planes | 4 + neutral | — |
-| units/warship | assets/art/units/warship.svg | Clean silhouette: warship; consistent baseline and material planes | 4 + neutral | — |
 | units/trapper | assets/art/units/trapper.svg | Clean silhouette: trapper; consistent baseline and material planes | 4 + neutral | — |
 | units/bombardier | assets/art/units/bombardier.svg | Clean silhouette: bombardier; consistent baseline and material planes | 4 + neutral | — |
 | units/apothecary | assets/art/units/apothecary.svg | Clean silhouette: apothecary; consistent baseline and material planes | 4 + neutral | — |
+| units/transport | assets/art/units/transport.svg | Clean silhouette: transport; consistent baseline and material planes | 4 + neutral | — |
+| units/transportShip | assets/art/units/transportShip.svg | Clean silhouette: transportShip; consistent baseline and material planes | 4 + neutral | — |
+| units/warship | assets/art/units/warship.svg | Clean silhouette: warship; consistent baseline and material planes | 4 + neutral | — |
 | units/sentinel | assets/art/units/sentinel.svg | Clean silhouette: sentinel; consistent baseline and material planes | 4 + neutral | — |
 | units/sentinel-east | assets/art/units/sentinel-east.svg | Upright deployed Sentinel; barrel east | 4 + neutral | sentinel |
 | units/sentinel-south | assets/art/units/sentinel-south.svg | Upright deployed Sentinel; barrel south | 4 + neutral | sentinel |

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "items": [
     {
       "key": "units/worker",
@@ -9,16 +9,6 @@
       "size": 64,
       "faction": true,
       "description": "Clean-v2 pilot worker",
-      "variantOf": null
-    },
-    {
-      "key": "units/scout",
-      "category": "units",
-      "id": "scout",
-      "path": "art/pilot-v2/assets/units/scout.svg",
-      "size": 64,
-      "faction": true,
-      "description": "Clean-v2 pilot scout",
       "variantOf": null
     },
     {
@@ -32,6 +22,16 @@
       "variantOf": null
     },
     {
+      "key": "units/scout",
+      "category": "units",
+      "id": "scout",
+      "path": "art/pilot-v2/assets/units/scout.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot scout",
+      "variantOf": null
+    },
+    {
       "key": "units/guardian",
       "category": "units",
       "id": "guardian",
@@ -42,13 +42,33 @@
       "variantOf": null
     },
     {
-      "key": "units/siege",
+      "key": "units/bombardier",
       "category": "units",
-      "id": "siege",
-      "path": "art/pilot-v2/assets/units/siege.svg",
+      "id": "bombardier",
+      "path": "art/pilot-v2/assets/units/bombardier.svg",
       "size": 64,
       "faction": true,
-      "description": "Clean-v2 pilot siege",
+      "description": "Clean-v2 pilot bombardier",
+      "variantOf": null
+    },
+    {
+      "key": "units/apothecary",
+      "category": "units",
+      "id": "apothecary",
+      "path": "art/pilot-v2/assets/units/apothecary.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot apothecary",
+      "variantOf": null
+    },
+    {
+      "key": "units/sentinel",
+      "category": "units",
+      "id": "sentinel",
+      "path": "art/pilot-v2/assets/units/sentinel.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Clean-v2 pilot sentinel",
       "variantOf": null
     },
     {
@@ -280,6 +300,16 @@
       "faction": false,
       "description": "Clean-v2 pilot undo",
       "variantOf": null
+    },
+    {
+      "key": "deposits/oil-grass",
+      "category": "deposits",
+      "id": "oil-grass",
+      "path": "art/pilot-v2/assets/deposits/oil-grass.svg",
+      "size": 64,
+      "faction": false,
+      "description": "Quiet oil seep",
+      "variantOf": "oil"
     },
     {
       "key": "deposits/crystals-mountain",
