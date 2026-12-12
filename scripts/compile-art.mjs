@@ -11,3 +11,7 @@ if(sprites&&raster.size!==Object.keys(entries).length)throw Error('Sprite / game
 const tilePack=JSON.parse(await fs.readFile('assets/sprites/map-tiles.json','utf8'));
 for(const tile of tilePack.items){if(!tile.key.startsWith('terrain/')&&!tile.key.startsWith('deposit-tiles/'))throw Error('Invalid map tile '+tile.key);entries[tile.key]={category:tile.key.split('/')[0],id:tile.key.split('/')[1],size:tile.size,faction:false,svg:'',dynamic:false,background:tile.background,sprite:{neutral:'./'+tile.path,owners:[]}};}
 await fs.mkdir('src/assets/art',{recursive:true});await fs.writeFile('src/assets/art/catalog.ts','// Generated catalog; source sprites and crop recipes are canonical.\nexport const catalog:Record<string,{svg:string;category:string;id:string;size:number;faction:boolean;dynamic?:boolean;background?:string;render?:{scale:number;baseline:number;sourceBaseline:number};sprite?:{neutral:string;owners:string[]}}>= JSON.parse('+JSON.stringify(JSON.stringify(entries))+');\n');
+// Graph-only artwork is intentionally separate from gameplay catalog IDs.
+const unlockMap=JSON.parse(await fs.readFile('assets/sprites/unlock-ui/map.json','utf8'));
+for(const group of Object.values(unlockMap))for(const path of Object.values(group))await fs.access(path);
+await fs.writeFile('src/assets/art/unlock-icons.ts','// Generated from assets/sprites/unlock-ui/map.json.\nexport const unlockIcons:Record<string,Record<string,string>> = '+JSON.stringify(unlockMap)+';\n');

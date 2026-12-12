@@ -1,0 +1,58 @@
+{
+  "licenses": {
+    "timber": "assets/sprites/unlock-ui/license-timber.png",
+    "masonry": "assets/sprites/unlock-ui/license-masonry.png",
+    "metal": "assets/sprites/unlock-ui/license-metal.png",
+    "textile": "assets/sprites/unlock-ui/license-textile.png",
+    "industrial": "assets/sprites/unlock-ui/license-industrial.png",
+    "military": "assets/sprites/unlock-ui/license-military.png",
+    "strategic": "assets/sprites/unlock-ui/license-strategic.png",
+    "specialized": "assets/sprites/unlock-ui/license-specialized.png"
+  },
+  "capabilities": {
+    "walls": "assets/sprites/unlock-ui/capabilities-walls.png",
+    "agriculture": "assets/sprites/unlock-ui/capabilities-agriculture.png",
+    "engineering": "assets/sprites/unlock-ui/capabilities-engineering.png",
+    "training": "assets/sprites/unlock-ui/capabilities-training.png",
+    "explorers": "assets/sprites/unlock-ui/capabilities-explorers.png",
+    "merchants": "assets/sprites/unlock-ui/capabilities-merchants.png",
+    "naval": "assets/sprites/unlock-ui/capabilities-naval.png",
+    "alloy": "assets/sprites/unlock-ui/capabilities-alloy.png",
+    "fortification": "assets/sprites/unlock-ui/capabilities-fortification.png",
+    "precision": "assets/sprites/unlock-ui/capabilities-precision.png",
+    "demolition": "assets/sprites/unlock-ui/capabilities-demolition.png",
+    "medicine": "assets/sprites/unlock-ui/capabilities-medicine.png",
+    "luxury": "assets/sprites/unlock-ui/capabilities-luxury.png",
+    "jewelry": "assets/sprites/unlock-ui/capabilities-jewelry.png"
+  },
+  "abilities": {
+    "farmland": "assets/sprites/unlock-ui/abilities-farmland.png",
+    "forest": "assets/sprites/unlock-ui/abilities-forest.png",
+    "bridge": "assets/sprites/unlock-ui/abilities-bridge.png",
+    "barricade": "assets/sprites/unlock-ui/abilities-barricade.png",
+    "capture": "assets/sprites/unlock-ui/abilities-capture.png",
+    "counterattack": "assets/sprites/unlock-ui/abilities-counterattack.png",
+    "mountainTraversal": "assets/sprites/unlock-ui/abilities-mountainTraversal.png",
+    "disarm": "assets/sprites/unlock-ui/abilities-disarm.png"
+  },
+  "trade": {
+    "alloy": "assets/sprites/unlock-ui/trade-alloy.png",
+    "bricks": "assets/sprites/unlock-ui/trade-bricks.png",
+    "crystals": "assets/sprites/unlock-ui/trade-crystals.png",
+    "equipment": "assets/sprites/unlock-ui/trade-equipment.png",
+    "herbs": "assets/sprites/unlock-ui/trade-herbs.png",
+    "instruments": "assets/sprites/unlock-ui/trade-instruments.png",
+    "jewelry": "assets/sprites/unlock-ui/trade-jewelry.png",
+    "luxuries": "assets/sprites/unlock-ui/trade-luxuries.png",
+    "medicine": "assets/sprites/unlock-ui/trade-medicine.png",
+    "metal": "assets/sprites/unlock-ui/trade-metal.png",
+    "munitions": "assets/sprites/unlock-ui/trade-munitions.png",
+    "oil": "assets/sprites/unlock-ui/trade-oil.png",
+    "pearls": "assets/sprites/unlock-ui/trade-pearls.png",
+    "planks": "assets/sprites/unlock-ui/trade-planks.png",
+    "spices": "assets/sprites/unlock-ui/trade-spices.png",
+    "textile": "assets/sprites/unlock-ui/trade-textile.png",
+    "tools": "assets/sprites/unlock-ui/trade-tools.png",
+    "tungsten": "assets/sprites/unlock-ui/trade-tungsten.png"
+  }
+}

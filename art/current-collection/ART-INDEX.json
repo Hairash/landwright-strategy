@@ -1,0 +1,2553 @@
+{
+  "units/worker": {
+    "neutral": "assets/sprites/units/worker-neutral.png",
+    "owners": [
+      "assets/sprites/units/worker-0.png",
+      "assets/sprites/units/worker-1.png",
+      "assets/sprites/units/worker-2.png",
+      "assets/sprites/units/worker-3.png"
+    ]
+  },
+  "units/fighter": {
+    "neutral": "assets/sprites/units/fighter-neutral.png",
+    "owners": [
+      "assets/sprites/units/fighter-0.png",
+      "assets/sprites/units/fighter-1.png",
+      "assets/sprites/units/fighter-2.png",
+      "assets/sprites/units/fighter-3.png"
+    ]
+  },
+  "units/scout": {
+    "neutral": "assets/sprites/units/scout-neutral.png",
+    "owners": [
+      "assets/sprites/units/scout-0.png",
+      "assets/sprites/units/scout-1.png",
+      "assets/sprites/units/scout-2.png",
+      "assets/sprites/units/scout-3.png"
+    ]
+  },
+  "units/siege": {
+    "neutral": "assets/sprites/units/siege-neutral.png",
+    "owners": [
+      "assets/sprites/units/siege-0.png",
+      "assets/sprites/units/siege-1.png",
+      "assets/sprites/units/siege-2.png",
+      "assets/sprites/units/siege-3.png"
+    ]
+  },
+  "units/transportShip": {
+    "neutral": "assets/sprites/units/transportShip-neutral.png",
+    "owners": [
+      "assets/sprites/units/transportShip-0.png",
+      "assets/sprites/units/transportShip-1.png",
+      "assets/sprites/units/transportShip-2.png",
+      "assets/sprites/units/transportShip-3.png"
+    ]
+  },
+  "units/warship": {
+    "neutral": "assets/sprites/units/warship-neutral.png",
+    "owners": [
+      "assets/sprites/units/warship-0.png",
+      "assets/sprites/units/warship-1.png",
+      "assets/sprites/units/warship-2.png",
+      "assets/sprites/units/warship-3.png"
+    ]
+  },
+  "units/trapper": {
+    "neutral": "assets/sprites/units/trapper-neutral.png",
+    "owners": [
+      "assets/sprites/units/trapper-0.png",
+      "assets/sprites/units/trapper-1.png",
+      "assets/sprites/units/trapper-2.png",
+      "assets/sprites/units/trapper-3.png"
+    ]
+  },
+  "units/bombardier": {
+    "neutral": "assets/sprites/units/bombardier-neutral.png",
+    "owners": [
+      "assets/sprites/units/bombardier-0.png",
+      "assets/sprites/units/bombardier-1.png",
+      "assets/sprites/units/bombardier-2.png",
+      "assets/sprites/units/bombardier-3.png"
+    ]
+  },
+  "units/apothecary": {
+    "neutral": "assets/sprites/units/apothecary-neutral.png",
+    "owners": [
+      "assets/sprites/units/apothecary-0.png",
+      "assets/sprites/units/apothecary-1.png",
+      "assets/sprites/units/apothecary-2.png",
+      "assets/sprites/units/apothecary-3.png"
+    ]
+  },
+  "units/sentinel": {
+    "neutral": "assets/sprites/units/sentinel-neutral.png",
+    "owners": [
+      "assets/sprites/units/sentinel-0.png",
+      "assets/sprites/units/sentinel-1.png",
+      "assets/sprites/units/sentinel-2.png",
+      "assets/sprites/units/sentinel-3.png"
+    ]
+  },
+  "units/guardian": {
+    "neutral": "assets/sprites/units/guardian-neutral.png",
+    "owners": [
+      "assets/sprites/units/guardian-0.png",
+      "assets/sprites/units/guardian-1.png",
+      "assets/sprites/units/guardian-2.png",
+      "assets/sprites/units/guardian-3.png"
+    ],
+    "sourcePNG": "art/current-collection/extractors.png",
+    "sourceCell": [
+      3,
+      1
+    ]
+  },
+  "units/transport": {
+    "neutral": "assets/sprites/units/transport-neutral.png",
+    "owners": [
+      "assets/sprites/units/transport-0.png",
+      "assets/sprites/units/transport-1.png",
+      "assets/sprites/units/transport-2.png",
+      "assets/sprites/units/transport-3.png"
+    ]
+  },
+  "units/sentinel-east": {
+    "neutral": "assets/sprites/units/sentinel-east-neutral.png",
+    "owners": [
+      "assets/sprites/units/sentinel-east-0.png",
+      "assets/sprites/units/sentinel-east-1.png",
+      "assets/sprites/units/sentinel-east-2.png",
+      "assets/sprites/units/sentinel-east-3.png"
+    ]
+  },
+  "units/sentinel-south": {
+    "neutral": "assets/sprites/units/sentinel-south-neutral.png",
+    "owners": [
+      "assets/sprites/units/sentinel-south-0.png",
+      "assets/sprites/units/sentinel-south-1.png",
+      "assets/sprites/units/sentinel-south-2.png",
+      "assets/sprites/units/sentinel-south-3.png"
+    ]
+  },
+  "units/sentinel-west": {
+    "neutral": "assets/sprites/units/sentinel-west-neutral.png",
+    "owners": [
+      "assets/sprites/units/sentinel-west-0.png",
+      "assets/sprites/units/sentinel-west-1.png",
+      "assets/sprites/units/sentinel-west-2.png",
+      "assets/sprites/units/sentinel-west-3.png"
+    ]
+  },
+  "units/sentinel-north": {
+    "neutral": "assets/sprites/units/sentinel-north-neutral.png",
+    "owners": [
+      "assets/sprites/units/sentinel-north-0.png",
+      "assets/sprites/units/sentinel-north-1.png",
+      "assets/sprites/units/sentinel-north-2.png",
+      "assets/sprites/units/sentinel-north-3.png"
+    ]
+  },
+  "resources/wood": {
+    "neutral": "assets/sprites/resources/wood.png",
+    "owners": []
+  },
+  "resources/food": {
+    "neutral": "assets/sprites/resources/food.png",
+    "owners": []
+  },
+  "resources/ore": {
+    "neutral": "assets/sprites/resources/ore.png",
+    "owners": []
+  },
+  "resources/planks": {
+    "neutral": "assets/sprites/resources/planks.png",
+    "owners": []
+  },
+  "resources/bricks": {
+    "neutral": "assets/sprites/resources/bricks.png",
+    "owners": []
+  },
+  "resources/metal": {
+    "neutral": "assets/sprites/resources/metal.png",
+    "owners": []
+  },
+  "resources/textile": {
+    "neutral": "assets/sprites/resources/textile.png",
+    "owners": []
+  },
+  "resources/tools": {
+    "neutral": "assets/sprites/resources/tools.png",
+    "owners": []
+  },
+  "resources/equipment": {
+    "neutral": "assets/sprites/resources/equipment.png",
+    "owners": []
+  },
+  "resources/gold": {
+    "neutral": "assets/sprites/resources/gold.png",
+    "owners": []
+  },
+  "resources/crystals": {
+    "neutral": "assets/sprites/resources/crystals.png",
+    "owners": []
+  },
+  "resources/oil": {
+    "neutral": "assets/sprites/resources/oil.png",
+    "owners": []
+  },
+  "resources/spices": {
+    "neutral": "assets/sprites/resources/spices.png",
+    "owners": []
+  },
+  "resources/tungsten": {
+    "neutral": "assets/sprites/resources/tungsten.png",
+    "owners": [],
+    "sourcePNG": "art/current-collection/extractors.png",
+    "sourceCell": [
+      3,
+      2
+    ]
+  },
+  "resources/herbs": {
+    "neutral": "assets/sprites/resources/herbs.png",
+    "owners": []
+  },
+  "resources/pearls": {
+    "neutral": "assets/sprites/resources/pearls.png",
+    "owners": []
+  },
+  "resources/instruments": {
+    "neutral": "assets/sprites/resources/instruments.png",
+    "owners": []
+  },
+  "resources/munitions": {
+    "neutral": "assets/sprites/resources/munitions.png",
+    "owners": []
+  },
+  "resources/luxuries": {
+    "neutral": "assets/sprites/resources/luxuries.png",
+    "owners": []
+  },
+  "resources/alloy": {
+    "neutral": "assets/sprites/resources/alloy.png",
+    "owners": [],
+    "sourcePNG": "art/current-collection/extractors.png",
+    "sourceCell": [
+      3,
+      3
+    ]
+  },
+  "resources/medicine": {
+    "neutral": "assets/sprites/resources/medicine.png",
+    "owners": []
+  },
+  "resources/jewelry": {
+    "neutral": "assets/sprites/resources/jewelry.png",
+    "owners": []
+  },
+  "buildings/hq": {
+    "neutral": "assets/sprites/buildings/hq-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/hq-0.png",
+      "assets/sprites/buildings/hq-1.png",
+      "assets/sprites/buildings/hq-2.png",
+      "assets/sprites/buildings/hq-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/hq-base.png",
+      "mask": "assets/sprites/buildings/hq-mask.png",
+      "region": "supplied flag coverage only",
+      "coverageSource": "art/visual-fixes/masks/headquarters.png",
+      "registration": "full 256 x 256 source, no trimming",
+      "mode": "source-atop"
+    },
+    "sourcePNG": "art/visual-fixes/sprites/buildings/headquarters.png",
+    "render": {
+      "scale": 0.94,
+      "baseline": 0.88,
+      "sourceBaseline": 0.96875
+    }
+  },
+  "buildings/lumber": {
+    "neutral": "assets/sprites/buildings/lumber-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/lumber-0.png",
+      "assets/sprites/buildings/lumber-1.png",
+      "assets/sprites/buildings/lumber-2.png",
+      "assets/sprites/buildings/lumber-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/lumber-base.png",
+      "mask": "assets/sprites/buildings/lumber-mask.png",
+      "region": "gray roof only",
+      "coverageSource": "spatial neutral-material region in integrate-visual-fixes.py",
+      "registration": "full 256 x 256 source, no trimming",
+      "mode": "source-atop"
+    },
+    "sourcePNG": "art/visual-fixes/sprites/buildings/sawmill.png",
+    "render": {
+      "scale": 0.68,
+      "baseline": 0.88,
+      "sourceBaseline": 0.96484375
+    }
+  },
+  "buildings/farm": {
+    "neutral": "assets/sprites/buildings/farm-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/farm-0.png",
+      "assets/sprites/buildings/farm-1.png",
+      "assets/sprites/buildings/farm-2.png",
+      "assets/sprites/buildings/farm-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/farm-base.png",
+      "mask": "assets/sprites/buildings/farm-mask.png",
+      "region": "gray shed roof only; plow metal stays neutral",
+      "mode": "source-atop",
+      "coverageSource": "explicit roof region in scripts/integrate-farm-images.py",
+      "registration": "source crop [235,565,1072,1102], proportional fit, shared base/mask registration"
+    },
+    "sourcePNG": "art/farm-update/farm.png",
+    "render": {
+      "scale": 0.82,
+      "baseline": 0.88,
+      "sourceBaseline": 0.96484375
+    }
+  },
+  "buildings/mine": {
+    "neutral": "assets/sprites/buildings/mine-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/mine-0.png",
+      "assets/sprites/buildings/mine-1.png",
+      "assets/sprites/buildings/mine-2.png",
+      "assets/sprites/buildings/mine-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/mine-base.png",
+      "mask": "assets/sprites/buildings/mine-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/fishery": {
+    "neutral": "assets/sprites/buildings/fishery-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/fishery-0.png",
+      "assets/sprites/buildings/fishery-1.png",
+      "assets/sprites/buildings/fishery-2.png",
+      "assets/sprites/buildings/fishery-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/fishery-base.png",
+      "mask": "assets/sprites/buildings/fishery-mask.png",
+      "region": "roof fill",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration",
+      "mode": "source-atop"
+    },
+    "sourcePNG": "art/current-collection/industry.png",
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    },
+    "sourceCell": [
+      3,
+      3
+    ]
+  },
+  "buildings/weaver": {
+    "neutral": "assets/sprites/buildings/weaver-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/weaver-0.png",
+      "assets/sprites/buildings/weaver-1.png",
+      "assets/sprites/buildings/weaver-2.png",
+      "assets/sprites/buildings/weaver-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/weaver-base.png",
+      "mask": "assets/sprites/buildings/weaver-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      1,
+      2
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/sawmill": {
+    "neutral": "assets/sprites/buildings/sawmill-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/sawmill-0.png",
+      "assets/sprites/buildings/sawmill-1.png",
+      "assets/sprites/buildings/sawmill-2.png",
+      "assets/sprites/buildings/sawmill-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/sawmill-base.png",
+      "mask": "assets/sprites/buildings/sawmill-mask.png",
+      "region": "roof fill",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration",
+      "mode": "source-atop"
+    },
+    "sourcePNG": "art/current-collection/workshops.png",
+    "render": {
+      "scale": 0.68,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    },
+    "sourceCell": [
+      1,
+      1
+    ]
+  },
+  "buildings/watermill": {
+    "neutral": "assets/sprites/buildings/watermill-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/watermill-0.png",
+      "assets/sprites/buildings/watermill-1.png",
+      "assets/sprites/buildings/watermill-2.png",
+      "assets/sprites/buildings/watermill-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/watermill-base.png",
+      "mask": "assets/sprites/buildings/watermill-mask.png",
+      "region": "roof/awning/tent"
+    }
+  },
+  "buildings/masonry": {
+    "neutral": "assets/sprites/buildings/masonry-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/masonry-0.png",
+      "assets/sprites/buildings/masonry-1.png",
+      "assets/sprites/buildings/masonry-2.png",
+      "assets/sprites/buildings/masonry-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/masonry-base.png",
+      "mask": "assets/sprites/buildings/masonry-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      1,
+      3
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/smelter": {
+    "neutral": "assets/sprites/buildings/smelter-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/smelter-0.png",
+      "assets/sprites/buildings/smelter-1.png",
+      "assets/sprites/buildings/smelter-2.png",
+      "assets/sprites/buildings/smelter-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/smelter-base.png",
+      "mask": "assets/sprites/buildings/smelter-mask.png",
+      "region": "roof/awning/tent"
+    }
+  },
+  "buildings/toolmaker": {
+    "neutral": "assets/sprites/buildings/toolmaker-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/toolmaker-0.png",
+      "assets/sprites/buildings/toolmaker-1.png",
+      "assets/sprites/buildings/toolmaker-2.png",
+      "assets/sprites/buildings/toolmaker-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/toolmaker-base.png",
+      "mask": "assets/sprites/buildings/toolmaker-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      2,
+      1
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/armory": {
+    "neutral": "assets/sprites/buildings/armory-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/armory-0.png",
+      "assets/sprites/buildings/armory-1.png",
+      "assets/sprites/buildings/armory-2.png",
+      "assets/sprites/buildings/armory-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/armory-base.png",
+      "mask": "assets/sprites/buildings/armory-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      2,
+      2
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/agriculture": {
+    "neutral": "assets/sprites/buildings/agriculture-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/agriculture-0.png",
+      "assets/sprites/buildings/agriculture-1.png",
+      "assets/sprites/buildings/agriculture-2.png",
+      "assets/sprites/buildings/agriculture-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/agriculture-base.png",
+      "mask": "assets/sprites/buildings/agriculture-mask.png",
+      "region": "granary roof",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/agriculture.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/engineering": {
+    "neutral": "assets/sprites/buildings/engineering-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/engineering-0.png",
+      "assets/sprites/buildings/engineering-1.png",
+      "assets/sprites/buildings/engineering-2.png",
+      "assets/sprites/buildings/engineering-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/engineering-base.png",
+      "mask": "assets/sprites/buildings/engineering-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      2,
+      3
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/training": {
+    "neutral": "assets/sprites/buildings/training-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/training-0.png",
+      "assets/sprites/buildings/training-1.png",
+      "assets/sprites/buildings/training-2.png",
+      "assets/sprites/buildings/training-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/training-base.png",
+      "mask": "assets/sprites/buildings/training-mask.png",
+      "region": "practice shelter roof",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      3,
+      1
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/explorers": {
+    "neutral": "assets/sprites/buildings/explorers-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/explorers-0.png",
+      "assets/sprites/buildings/explorers-1.png",
+      "assets/sprites/buildings/explorers-2.png",
+      "assets/sprites/buildings/explorers-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/explorers-base.png",
+      "mask": "assets/sprites/buildings/explorers-mask.png",
+      "region": "front gable fascia",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/roof-revisions.png",
+    "sourceCell": [
+      1,
+      2
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/merchants": {
+    "neutral": "assets/sprites/buildings/merchants-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/merchants-0.png",
+      "assets/sprites/buildings/merchants-1.png",
+      "assets/sprites/buildings/merchants-2.png",
+      "assets/sprites/buildings/merchants-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/merchants-base.png",
+      "mask": "assets/sprites/buildings/merchants-mask.png",
+      "region": "front gable fascia",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/roof-revisions.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/market": {
+    "neutral": "assets/sprites/buildings/market-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/market-0.png",
+      "assets/sprites/buildings/market-1.png",
+      "assets/sprites/buildings/market-2.png",
+      "assets/sprites/buildings/market-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/market-base.png",
+      "mask": "assets/sprites/buildings/market-mask.png",
+      "region": "roof/awning/tent"
+    }
+  },
+  "buildings/barracks": {
+    "neutral": "assets/sprites/buildings/barracks-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/barracks-0.png",
+      "assets/sprites/buildings/barracks-1.png",
+      "assets/sprites/buildings/barracks-2.png",
+      "assets/sprites/buildings/barracks-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/barracks-base.png",
+      "mask": "assets/sprites/buildings/barracks-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/industry.png",
+    "sourceCell": [
+      1,
+      3
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/workshop": {
+    "neutral": "assets/sprites/buildings/workshop-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/workshop-0.png",
+      "assets/sprites/buildings/workshop-1.png",
+      "assets/sprites/buildings/workshop-2.png",
+      "assets/sprites/buildings/workshop-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/workshop-base.png",
+      "mask": "assets/sprites/buildings/workshop-mask.png",
+      "region": "roof/awning/tent"
+    }
+  },
+  "buildings/watchtower": {
+    "neutral": "assets/sprites/buildings/watchtower-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/watchtower-0.png",
+      "assets/sprites/buildings/watchtower-1.png",
+      "assets/sprites/buildings/watchtower-2.png",
+      "assets/sprites/buildings/watchtower-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/watchtower-base.png",
+      "mask": "assets/sprites/buildings/watchtower-mask.png",
+      "region": "roof/awning/tent"
+    }
+  },
+  "buildings/fort": {
+    "neutral": "assets/sprites/buildings/fort-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/fort-0.png",
+      "assets/sprites/buildings/fort-1.png",
+      "assets/sprites/buildings/fort-2.png",
+      "assets/sprites/buildings/fort-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/fort-base.png",
+      "mask": "assets/sprites/buildings/fort-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/shipyard": {
+    "neutral": "assets/sprites/buildings/shipyard-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/shipyard-0.png",
+      "assets/sprites/buildings/shipyard-1.png",
+      "assets/sprites/buildings/shipyard-2.png",
+      "assets/sprites/buildings/shipyard-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/shipyard-base.png",
+      "mask": "assets/sprites/buildings/shipyard-mask.png",
+      "region": "gray boat only; crane and supports preserved",
+      "coverageSource": "spatial neutral-material region in integrate-visual-fixes.py",
+      "registration": "full 256 x 256 source, no trimming",
+      "mode": "source-atop"
+    },
+    "sourcePNG": "art/visual-fixes/sprites/buildings/shipyard.png",
+    "render": {
+      "scale": 0.9,
+      "baseline": 0.88,
+      "sourceBaseline": 0.96484375
+    }
+  },
+  "buildings/lighthouse": {
+    "neutral": "assets/sprites/buildings/lighthouse-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/lighthouse-0.png",
+      "assets/sprites/buildings/lighthouse-1.png",
+      "assets/sprites/buildings/lighthouse-2.png",
+      "assets/sprites/buildings/lighthouse-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/lighthouse-base.png",
+      "mask": "assets/sprites/buildings/lighthouse-mask.png",
+      "region": "roof/awning/tent"
+    }
+  },
+  "buildings/monument": {
+    "neutral": "assets/sprites/buildings/monument-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/monument-0.png",
+      "assets/sprites/buildings/monument-1.png",
+      "assets/sprites/buildings/monument-2.png",
+      "assets/sprites/buildings/monument-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/monument-base.png",
+      "mask": "assets/sprites/buildings/monument-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/crystalMine": {
+    "neutral": "assets/sprites/buildings/crystalMine-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/crystalMine-0.png",
+      "assets/sprites/buildings/crystalMine-1.png",
+      "assets/sprites/buildings/crystalMine-2.png",
+      "assets/sprites/buildings/crystalMine-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/crystalMine-base.png",
+      "mask": "assets/sprites/buildings/crystalMine-mask.png",
+      "region": "cart body",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/extractors.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/oilWell": {
+    "neutral": "assets/sprites/buildings/oilWell-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/oilWell-0.png",
+      "assets/sprites/buildings/oilWell-1.png",
+      "assets/sprites/buildings/oilWell-2.png",
+      "assets/sprites/buildings/oilWell-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/oilWell-base.png",
+      "mask": "assets/sprites/buildings/oilWell-mask.png",
+      "region": "gray pump platform plate",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/ownership-revisions.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/spiceGarden": {
+    "neutral": "assets/sprites/buildings/spiceGarden-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/spiceGarden-0.png",
+      "assets/sprites/buildings/spiceGarden-1.png",
+      "assets/sprites/buildings/spiceGarden-2.png",
+      "assets/sprites/buildings/spiceGarden-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/spiceGarden-base.png",
+      "mask": "assets/sprites/buildings/spiceGarden-mask.png",
+      "region": "gray planter front board",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/ownership-revisions.png",
+    "sourceCell": [
+      2,
+      1
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/tungstenMine": {
+    "neutral": "assets/sprites/buildings/tungstenMine-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/tungstenMine-0.png",
+      "assets/sprites/buildings/tungstenMine-1.png",
+      "assets/sprites/buildings/tungstenMine-2.png",
+      "assets/sprites/buildings/tungstenMine-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/tungstenMine-base.png",
+      "mask": "assets/sprites/buildings/tungstenMine-mask.png",
+      "region": "cart body",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/extractors.png",
+    "sourceCell": [
+      1,
+      2
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/herbGarden": {
+    "neutral": "assets/sprites/buildings/herbGarden-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/herbGarden-0.png",
+      "assets/sprites/buildings/herbGarden-1.png",
+      "assets/sprites/buildings/herbGarden-2.png",
+      "assets/sprites/buildings/herbGarden-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/herbGarden-base.png",
+      "mask": "assets/sprites/buildings/herbGarden-mask.png",
+      "region": "gray planter front board",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/ownership-revisions.png",
+    "sourceCell": [
+      2,
+      2
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/pearlCollector": {
+    "neutral": "assets/sprites/buildings/pearlCollector-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/pearlCollector-0.png",
+      "assets/sprites/buildings/pearlCollector-1.png",
+      "assets/sprites/buildings/pearlCollector-2.png",
+      "assets/sprites/buildings/pearlCollector-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/pearlCollector-base.png",
+      "mask": "assets/sprites/buildings/pearlCollector-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/extractors.png",
+    "sourceCell": [
+      2,
+      2
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/precision": {
+    "neutral": "assets/sprites/buildings/precision-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/precision-0.png",
+      "assets/sprites/buildings/precision-1.png",
+      "assets/sprites/buildings/precision-2.png",
+      "assets/sprites/buildings/precision-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/precision-base.png",
+      "mask": "assets/sprites/buildings/precision-mask.png",
+      "region": "workshop canopy",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/roof-revisions.png",
+    "sourceCell": [
+      1,
+      3
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/refinery": {
+    "neutral": "assets/sprites/buildings/refinery-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/refinery-0.png",
+      "assets/sprites/buildings/refinery-1.png",
+      "assets/sprites/buildings/refinery-2.png",
+      "assets/sprites/buildings/refinery-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/refinery-base.png",
+      "mask": "assets/sprites/buildings/refinery-mask.png",
+      "region": "furnace roof",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/ownership-revisions.png",
+    "sourceCell": [
+      1,
+      2
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/luxury": {
+    "neutral": "assets/sprites/buildings/luxury-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/luxury-0.png",
+      "assets/sprites/buildings/luxury-1.png",
+      "assets/sprites/buildings/luxury-2.png",
+      "assets/sprites/buildings/luxury-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/luxury-base.png",
+      "mask": "assets/sprites/buildings/luxury-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/industry.png",
+    "sourceCell": [
+      1,
+      2
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/alloyForge": {
+    "neutral": "assets/sprites/buildings/alloyForge-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/alloyForge-0.png",
+      "assets/sprites/buildings/alloyForge-1.png",
+      "assets/sprites/buildings/alloyForge-2.png",
+      "assets/sprites/buildings/alloyForge-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/alloyForge-base.png",
+      "mask": "assets/sprites/buildings/alloyForge-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/industry.png",
+    "sourceCell": [
+      3,
+      1
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/apothecaryGuild": {
+    "neutral": "assets/sprites/buildings/apothecaryGuild-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/apothecaryGuild-0.png",
+      "assets/sprites/buildings/apothecaryGuild-1.png",
+      "assets/sprites/buildings/apothecaryGuild-2.png",
+      "assets/sprites/buildings/apothecaryGuild-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/apothecaryGuild-base.png",
+      "mask": "assets/sprites/buildings/apothecaryGuild-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/jeweler": {
+    "neutral": "assets/sprites/buildings/jeweler-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/jeweler-0.png",
+      "assets/sprites/buildings/jeweler-1.png",
+      "assets/sprites/buildings/jeweler-2.png",
+      "assets/sprites/buildings/jeweler-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/jeweler-base.png",
+      "mask": "assets/sprites/buildings/jeweler-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      3,
+      3
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/fortification": {
+    "neutral": "assets/sprites/buildings/fortification-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/fortification-0.png",
+      "assets/sprites/buildings/fortification-1.png",
+      "assets/sprites/buildings/fortification-2.png",
+      "assets/sprites/buildings/fortification-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/fortification-base.png",
+      "mask": "assets/sprites/buildings/fortification-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/industry.png",
+    "sourceCell": [
+      2,
+      1
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/exchange": {
+    "neutral": "assets/sprites/buildings/exchange-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/exchange-0.png",
+      "assets/sprites/buildings/exchange-1.png",
+      "assets/sprites/buildings/exchange-2.png",
+      "assets/sprites/buildings/exchange-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/exchange-base.png",
+      "mask": "assets/sprites/buildings/exchange-mask.png",
+      "region": "gable fascia",
+      "mode": "source-atop",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration"
+    },
+    "sourcePNG": "art/current-collection/exchange.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    }
+  },
+  "buildings/harbor": {
+    "neutral": "assets/sprites/buildings/harbor-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/harbor-0.png",
+      "assets/sprites/buildings/harbor-1.png",
+      "assets/sprites/buildings/harbor-2.png",
+      "assets/sprites/buildings/harbor-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/harbor-base.png",
+      "mask": "assets/sprites/buildings/harbor-mask.png",
+      "region": "roof fill",
+      "coverageSource": "registered spatial coverage, Landwright current collection",
+      "registration": "256px base/mask registration",
+      "mode": "source-atop"
+    },
+    "sourcePNG": "art/current-collection/extractors.png",
+    "render": {
+      "scale": 0.78,
+      "baseline": 0.88,
+      "sourceBaseline": 0.95703125
+    },
+    "sourceCell": [
+      2,
+      3
+    ]
+  },
+  "buildings/ballista": {
+    "neutral": "assets/sprites/buildings/ballista-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/ballista-0.png",
+      "assets/sprites/buildings/ballista-1.png",
+      "assets/sprites/buildings/ballista-2.png",
+      "assets/sprites/buildings/ballista-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/ballista-base.png",
+      "mask": "assets/sprites/buildings/ballista-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/hospital": {
+    "neutral": "assets/sprites/buildings/hospital-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/hospital-0.png",
+      "assets/sprites/buildings/hospital-1.png",
+      "assets/sprites/buildings/hospital-2.png",
+      "assets/sprites/buildings/hospital-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/hospital-base.png",
+      "mask": "assets/sprites/buildings/hospital-mask.png",
+      "region": "roof/awning/tent"
+    }
+  },
+  "buildings/wall": {
+    "neutral": "assets/sprites/buildings/wall-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-0.png",
+      "assets/sprites/buildings/wall-1.png",
+      "assets/sprites/buildings/wall-2.png",
+      "assets/sprites/buildings/wall-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-base.png",
+      "mask": "assets/sprites/buildings/wall-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-1": {
+    "neutral": "assets/sprites/buildings/wall-1-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-1-0.png",
+      "assets/sprites/buildings/wall-1-1.png",
+      "assets/sprites/buildings/wall-1-2.png",
+      "assets/sprites/buildings/wall-1-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-1-base.png",
+      "mask": "assets/sprites/buildings/wall-1-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-2": {
+    "neutral": "assets/sprites/buildings/wall-2-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-2-0.png",
+      "assets/sprites/buildings/wall-2-1.png",
+      "assets/sprites/buildings/wall-2-2.png",
+      "assets/sprites/buildings/wall-2-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-2-base.png",
+      "mask": "assets/sprites/buildings/wall-2-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-3": {
+    "neutral": "assets/sprites/buildings/wall-3-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-3-0.png",
+      "assets/sprites/buildings/wall-3-1.png",
+      "assets/sprites/buildings/wall-3-2.png",
+      "assets/sprites/buildings/wall-3-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-3-base.png",
+      "mask": "assets/sprites/buildings/wall-3-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-4": {
+    "neutral": "assets/sprites/buildings/wall-4-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-4-0.png",
+      "assets/sprites/buildings/wall-4-1.png",
+      "assets/sprites/buildings/wall-4-2.png",
+      "assets/sprites/buildings/wall-4-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-4-base.png",
+      "mask": "assets/sprites/buildings/wall-4-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-5": {
+    "neutral": "assets/sprites/buildings/wall-5-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-5-0.png",
+      "assets/sprites/buildings/wall-5-1.png",
+      "assets/sprites/buildings/wall-5-2.png",
+      "assets/sprites/buildings/wall-5-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-5-base.png",
+      "mask": "assets/sprites/buildings/wall-5-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-6": {
+    "neutral": "assets/sprites/buildings/wall-6-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-6-0.png",
+      "assets/sprites/buildings/wall-6-1.png",
+      "assets/sprites/buildings/wall-6-2.png",
+      "assets/sprites/buildings/wall-6-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-6-base.png",
+      "mask": "assets/sprites/buildings/wall-6-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-7": {
+    "neutral": "assets/sprites/buildings/wall-7-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-7-0.png",
+      "assets/sprites/buildings/wall-7-1.png",
+      "assets/sprites/buildings/wall-7-2.png",
+      "assets/sprites/buildings/wall-7-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-7-base.png",
+      "mask": "assets/sprites/buildings/wall-7-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-8": {
+    "neutral": "assets/sprites/buildings/wall-8-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-8-0.png",
+      "assets/sprites/buildings/wall-8-1.png",
+      "assets/sprites/buildings/wall-8-2.png",
+      "assets/sprites/buildings/wall-8-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-8-base.png",
+      "mask": "assets/sprites/buildings/wall-8-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-9": {
+    "neutral": "assets/sprites/buildings/wall-9-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-9-0.png",
+      "assets/sprites/buildings/wall-9-1.png",
+      "assets/sprites/buildings/wall-9-2.png",
+      "assets/sprites/buildings/wall-9-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-9-base.png",
+      "mask": "assets/sprites/buildings/wall-9-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-10": {
+    "neutral": "assets/sprites/buildings/wall-10-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-10-0.png",
+      "assets/sprites/buildings/wall-10-1.png",
+      "assets/sprites/buildings/wall-10-2.png",
+      "assets/sprites/buildings/wall-10-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-10-base.png",
+      "mask": "assets/sprites/buildings/wall-10-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-11": {
+    "neutral": "assets/sprites/buildings/wall-11-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-11-0.png",
+      "assets/sprites/buildings/wall-11-1.png",
+      "assets/sprites/buildings/wall-11-2.png",
+      "assets/sprites/buildings/wall-11-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-11-base.png",
+      "mask": "assets/sprites/buildings/wall-11-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-12": {
+    "neutral": "assets/sprites/buildings/wall-12-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-12-0.png",
+      "assets/sprites/buildings/wall-12-1.png",
+      "assets/sprites/buildings/wall-12-2.png",
+      "assets/sprites/buildings/wall-12-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-12-base.png",
+      "mask": "assets/sprites/buildings/wall-12-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-13": {
+    "neutral": "assets/sprites/buildings/wall-13-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-13-0.png",
+      "assets/sprites/buildings/wall-13-1.png",
+      "assets/sprites/buildings/wall-13-2.png",
+      "assets/sprites/buildings/wall-13-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-13-base.png",
+      "mask": "assets/sprites/buildings/wall-13-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-14": {
+    "neutral": "assets/sprites/buildings/wall-14-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-14-0.png",
+      "assets/sprites/buildings/wall-14-1.png",
+      "assets/sprites/buildings/wall-14-2.png",
+      "assets/sprites/buildings/wall-14-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-14-base.png",
+      "mask": "assets/sprites/buildings/wall-14-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/wall-15": {
+    "neutral": "assets/sprites/buildings/wall-15-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-15-0.png",
+      "assets/sprites/buildings/wall-15-1.png",
+      "assets/sprites/buildings/wall-15-2.png",
+      "assets/sprites/buildings/wall-15-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-15-base.png",
+      "mask": "assets/sprites/buildings/wall-15-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall": {
+    "neutral": "assets/sprites/buildings/stonewall-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-0.png",
+      "assets/sprites/buildings/stonewall-1.png",
+      "assets/sprites/buildings/stonewall-2.png",
+      "assets/sprites/buildings/stonewall-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-base.png",
+      "mask": "assets/sprites/buildings/stonewall-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-1": {
+    "neutral": "assets/sprites/buildings/stonewall-1-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-1-0.png",
+      "assets/sprites/buildings/stonewall-1-1.png",
+      "assets/sprites/buildings/stonewall-1-2.png",
+      "assets/sprites/buildings/stonewall-1-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-1-base.png",
+      "mask": "assets/sprites/buildings/stonewall-1-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-2": {
+    "neutral": "assets/sprites/buildings/stonewall-2-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-2-0.png",
+      "assets/sprites/buildings/stonewall-2-1.png",
+      "assets/sprites/buildings/stonewall-2-2.png",
+      "assets/sprites/buildings/stonewall-2-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-2-base.png",
+      "mask": "assets/sprites/buildings/stonewall-2-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-3": {
+    "neutral": "assets/sprites/buildings/stonewall-3-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-3-0.png",
+      "assets/sprites/buildings/stonewall-3-1.png",
+      "assets/sprites/buildings/stonewall-3-2.png",
+      "assets/sprites/buildings/stonewall-3-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-3-base.png",
+      "mask": "assets/sprites/buildings/stonewall-3-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-4": {
+    "neutral": "assets/sprites/buildings/stonewall-4-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-4-0.png",
+      "assets/sprites/buildings/stonewall-4-1.png",
+      "assets/sprites/buildings/stonewall-4-2.png",
+      "assets/sprites/buildings/stonewall-4-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-4-base.png",
+      "mask": "assets/sprites/buildings/stonewall-4-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-5": {
+    "neutral": "assets/sprites/buildings/stonewall-5-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-5-0.png",
+      "assets/sprites/buildings/stonewall-5-1.png",
+      "assets/sprites/buildings/stonewall-5-2.png",
+      "assets/sprites/buildings/stonewall-5-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-5-base.png",
+      "mask": "assets/sprites/buildings/stonewall-5-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-6": {
+    "neutral": "assets/sprites/buildings/stonewall-6-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-6-0.png",
+      "assets/sprites/buildings/stonewall-6-1.png",
+      "assets/sprites/buildings/stonewall-6-2.png",
+      "assets/sprites/buildings/stonewall-6-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-6-base.png",
+      "mask": "assets/sprites/buildings/stonewall-6-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-7": {
+    "neutral": "assets/sprites/buildings/stonewall-7-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-7-0.png",
+      "assets/sprites/buildings/stonewall-7-1.png",
+      "assets/sprites/buildings/stonewall-7-2.png",
+      "assets/sprites/buildings/stonewall-7-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-7-base.png",
+      "mask": "assets/sprites/buildings/stonewall-7-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-8": {
+    "neutral": "assets/sprites/buildings/stonewall-8-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-8-0.png",
+      "assets/sprites/buildings/stonewall-8-1.png",
+      "assets/sprites/buildings/stonewall-8-2.png",
+      "assets/sprites/buildings/stonewall-8-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-8-base.png",
+      "mask": "assets/sprites/buildings/stonewall-8-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-9": {
+    "neutral": "assets/sprites/buildings/stonewall-9-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-9-0.png",
+      "assets/sprites/buildings/stonewall-9-1.png",
+      "assets/sprites/buildings/stonewall-9-2.png",
+      "assets/sprites/buildings/stonewall-9-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-9-base.png",
+      "mask": "assets/sprites/buildings/stonewall-9-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-10": {
+    "neutral": "assets/sprites/buildings/stonewall-10-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-10-0.png",
+      "assets/sprites/buildings/stonewall-10-1.png",
+      "assets/sprites/buildings/stonewall-10-2.png",
+      "assets/sprites/buildings/stonewall-10-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-10-base.png",
+      "mask": "assets/sprites/buildings/stonewall-10-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-11": {
+    "neutral": "assets/sprites/buildings/stonewall-11-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-11-0.png",
+      "assets/sprites/buildings/stonewall-11-1.png",
+      "assets/sprites/buildings/stonewall-11-2.png",
+      "assets/sprites/buildings/stonewall-11-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-11-base.png",
+      "mask": "assets/sprites/buildings/stonewall-11-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-12": {
+    "neutral": "assets/sprites/buildings/stonewall-12-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-12-0.png",
+      "assets/sprites/buildings/stonewall-12-1.png",
+      "assets/sprites/buildings/stonewall-12-2.png",
+      "assets/sprites/buildings/stonewall-12-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-12-base.png",
+      "mask": "assets/sprites/buildings/stonewall-12-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-13": {
+    "neutral": "assets/sprites/buildings/stonewall-13-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-13-0.png",
+      "assets/sprites/buildings/stonewall-13-1.png",
+      "assets/sprites/buildings/stonewall-13-2.png",
+      "assets/sprites/buildings/stonewall-13-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-13-base.png",
+      "mask": "assets/sprites/buildings/stonewall-13-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-14": {
+    "neutral": "assets/sprites/buildings/stonewall-14-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-14-0.png",
+      "assets/sprites/buildings/stonewall-14-1.png",
+      "assets/sprites/buildings/stonewall-14-2.png",
+      "assets/sprites/buildings/stonewall-14-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-14-base.png",
+      "mask": "assets/sprites/buildings/stonewall-14-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/stonewall-15": {
+    "neutral": "assets/sprites/buildings/stonewall-15-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-15-0.png",
+      "assets/sprites/buildings/stonewall-15-1.png",
+      "assets/sprites/buildings/stonewall-15-2.png",
+      "assets/sprites/buildings/stonewall-15-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-15-base.png",
+      "mask": "assets/sprites/buildings/stonewall-15-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-0.png",
+      "assets/sprites/buildings/reinforcedWall-1.png",
+      "assets/sprites/buildings/reinforcedWall-2.png",
+      "assets/sprites/buildings/reinforcedWall-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-1": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-1-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-1-0.png",
+      "assets/sprites/buildings/reinforcedWall-1-1.png",
+      "assets/sprites/buildings/reinforcedWall-1-2.png",
+      "assets/sprites/buildings/reinforcedWall-1-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-1-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-1-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-2": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-2-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-2-0.png",
+      "assets/sprites/buildings/reinforcedWall-2-1.png",
+      "assets/sprites/buildings/reinforcedWall-2-2.png",
+      "assets/sprites/buildings/reinforcedWall-2-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-2-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-2-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-3": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-3-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-3-0.png",
+      "assets/sprites/buildings/reinforcedWall-3-1.png",
+      "assets/sprites/buildings/reinforcedWall-3-2.png",
+      "assets/sprites/buildings/reinforcedWall-3-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-3-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-3-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-4": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-4-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-4-0.png",
+      "assets/sprites/buildings/reinforcedWall-4-1.png",
+      "assets/sprites/buildings/reinforcedWall-4-2.png",
+      "assets/sprites/buildings/reinforcedWall-4-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-4-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-4-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-5": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-5-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-5-0.png",
+      "assets/sprites/buildings/reinforcedWall-5-1.png",
+      "assets/sprites/buildings/reinforcedWall-5-2.png",
+      "assets/sprites/buildings/reinforcedWall-5-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-5-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-5-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-6": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-6-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-6-0.png",
+      "assets/sprites/buildings/reinforcedWall-6-1.png",
+      "assets/sprites/buildings/reinforcedWall-6-2.png",
+      "assets/sprites/buildings/reinforcedWall-6-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-6-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-6-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-7": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-7-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-7-0.png",
+      "assets/sprites/buildings/reinforcedWall-7-1.png",
+      "assets/sprites/buildings/reinforcedWall-7-2.png",
+      "assets/sprites/buildings/reinforcedWall-7-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-7-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-7-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-8": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-8-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-8-0.png",
+      "assets/sprites/buildings/reinforcedWall-8-1.png",
+      "assets/sprites/buildings/reinforcedWall-8-2.png",
+      "assets/sprites/buildings/reinforcedWall-8-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-8-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-8-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-9": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-9-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-9-0.png",
+      "assets/sprites/buildings/reinforcedWall-9-1.png",
+      "assets/sprites/buildings/reinforcedWall-9-2.png",
+      "assets/sprites/buildings/reinforcedWall-9-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-9-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-9-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-10": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-10-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-10-0.png",
+      "assets/sprites/buildings/reinforcedWall-10-1.png",
+      "assets/sprites/buildings/reinforcedWall-10-2.png",
+      "assets/sprites/buildings/reinforcedWall-10-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-10-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-10-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-11": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-11-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-11-0.png",
+      "assets/sprites/buildings/reinforcedWall-11-1.png",
+      "assets/sprites/buildings/reinforcedWall-11-2.png",
+      "assets/sprites/buildings/reinforcedWall-11-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-11-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-11-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-12": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-12-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-12-0.png",
+      "assets/sprites/buildings/reinforcedWall-12-1.png",
+      "assets/sprites/buildings/reinforcedWall-12-2.png",
+      "assets/sprites/buildings/reinforcedWall-12-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-12-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-12-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-13": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-13-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-13-0.png",
+      "assets/sprites/buildings/reinforcedWall-13-1.png",
+      "assets/sprites/buildings/reinforcedWall-13-2.png",
+      "assets/sprites/buildings/reinforcedWall-13-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-13-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-13-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-14": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-14-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-14-0.png",
+      "assets/sprites/buildings/reinforcedWall-14-1.png",
+      "assets/sprites/buildings/reinforcedWall-14-2.png",
+      "assets/sprites/buildings/reinforcedWall-14-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-14-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-14-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "buildings/reinforcedWall-15": {
+    "neutral": "assets/sprites/buildings/reinforcedWall-15-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-15-0.png",
+      "assets/sprites/buildings/reinforcedWall-15-1.png",
+      "assets/sprites/buildings/reinforcedWall-15-2.png",
+      "assets/sprites/buildings/reinforcedWall-15-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-15-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-15-mask.png",
+      "region": "corner flag"
+    }
+  },
+  "terrain/grass": {
+    "neutral": "assets/sprites/terrain/grass.png",
+    "owners": []
+  },
+  "terrain/grass-1": {
+    "neutral": "assets/sprites/terrain/grass-1.png",
+    "owners": []
+  },
+  "terrain/grass-2": {
+    "neutral": "assets/sprites/terrain/grass-2.png",
+    "owners": []
+  },
+  "terrain/forest": {
+    "neutral": "assets/sprites/terrain/forest.png",
+    "owners": []
+  },
+  "terrain/mountain": {
+    "neutral": "assets/sprites/terrain/mountain.png",
+    "background": null,
+    "override": true
+  },
+  "terrain/water": {
+    "neutral": "assets/sprites/terrain/water.png",
+    "owners": []
+  },
+  "terrain/desert": {
+    "neutral": "assets/sprites/terrain/desert.png",
+    "owners": []
+  },
+  "terrain/swamp": {
+    "neutral": "assets/sprites/terrain/swamp.png",
+    "owners": []
+  },
+  "terrain/farmland": {
+    "neutral": "assets/sprites/terrain/farmland.png",
+    "owners": [],
+    "sourcePNG": "art/farm-update/farmland.png"
+  },
+  "deposits/crystals-mountain": {
+    "neutral": "assets/sprites/deposits/crystals-mountain.png",
+    "owners": []
+  },
+  "deposits/oil-grass": {
+    "neutral": "assets/sprites/deposits/oil-grass.png",
+    "owners": []
+  },
+  "deposits/oil-desert": {
+    "neutral": "assets/sprites/deposits/oil-desert.png",
+    "owners": []
+  },
+  "deposits/spices-grass": {
+    "neutral": "assets/sprites/deposits/spices-grass.png",
+    "owners": []
+  },
+  "deposits/tungsten-mountain": {
+    "neutral": "assets/sprites/deposits/tungsten-mountain.png",
+    "owners": []
+  },
+  "deposits/herbs-forest": {
+    "neutral": "assets/sprites/deposits/herbs-forest.png",
+    "owners": []
+  },
+  "deposits/herbs-swamp": {
+    "neutral": "assets/sprites/deposits/herbs-swamp.png",
+    "owners": []
+  },
+  "deposits/pearls-water": {
+    "neutral": "assets/sprites/deposits/pearls-water.png",
+    "owners": []
+  },
+  "landmarks/granary": {
+    "neutral": "assets/sprites/landmarks/granary.png",
+    "owners": [],
+    "sourcePNG": "art/map-source/sprites/map_objects/ruins_keystone.png"
+  },
+  "landmarks/quarry": {
+    "neutral": "assets/sprites/landmarks/quarry.png",
+    "owners": [],
+    "sourcePNG": "art/map-source/sprites/map_objects/ruins_monoliths.png"
+  },
+  "landmarks/trading": {
+    "neutral": "assets/sprites/landmarks/trading.png",
+    "owners": [],
+    "sourcePNG": "art/map-source/sprites/map_objects/ruins_temple.png"
+  },
+  "landmarks/grove": {
+    "neutral": "assets/sprites/landmarks/grove.png",
+    "owners": [],
+    "sourcePNG": "art/map-source/sprites/map_objects/ruins_bust.png"
+  },
+  "landmarks/tower": {
+    "neutral": "assets/sprites/landmarks/tower.png",
+    "owners": [],
+    "sourcePNG": "art/map-source/sprites/map_objects/ruins_keep.png"
+  },
+  "landmarks/generic": {
+    "neutral": "assets/sprites/landmarks/generic.png",
+    "owners": []
+  },
+  "improvements/bridge": {
+    "neutral": "assets/sprites/improvements/bridge.png",
+    "owners": []
+  },
+  "improvements/bridge-1": {
+    "neutral": "assets/sprites/improvements/bridge-1.png",
+    "owners": []
+  },
+  "improvements/bridge-2": {
+    "neutral": "assets/sprites/improvements/bridge-2.png",
+    "owners": []
+  },
+  "improvements/bridge-3": {
+    "neutral": "assets/sprites/improvements/bridge-3.png",
+    "owners": []
+  },
+  "improvements/bridge-4": {
+    "neutral": "assets/sprites/improvements/bridge-4.png",
+    "owners": []
+  },
+  "improvements/bridge-5": {
+    "neutral": "assets/sprites/improvements/bridge-5.png",
+    "owners": []
+  },
+  "improvements/bridge-6": {
+    "neutral": "assets/sprites/improvements/bridge-6.png",
+    "owners": []
+  },
+  "improvements/bridge-7": {
+    "neutral": "assets/sprites/improvements/bridge-7.png",
+    "owners": []
+  },
+  "improvements/bridge-8": {
+    "neutral": "assets/sprites/improvements/bridge-8.png",
+    "owners": []
+  },
+  "improvements/bridge-9": {
+    "neutral": "assets/sprites/improvements/bridge-9.png",
+    "owners": []
+  },
+  "improvements/bridge-10": {
+    "neutral": "assets/sprites/improvements/bridge-10.png",
+    "owners": []
+  },
+  "improvements/bridge-11": {
+    "neutral": "assets/sprites/improvements/bridge-11.png",
+    "owners": []
+  },
+  "improvements/bridge-12": {
+    "neutral": "assets/sprites/improvements/bridge-12.png",
+    "owners": []
+  },
+  "improvements/bridge-13": {
+    "neutral": "assets/sprites/improvements/bridge-13.png",
+    "owners": []
+  },
+  "improvements/bridge-14": {
+    "neutral": "assets/sprites/improvements/bridge-14.png",
+    "owners": []
+  },
+  "improvements/bridge-15": {
+    "neutral": "assets/sprites/improvements/bridge-15.png",
+    "owners": []
+  },
+  "improvements/barricade": {
+    "neutral": "assets/sprites/improvements/barricade.png",
+    "owners": []
+  },
+  "improvements/barricade-pending": {
+    "neutral": "assets/sprites/improvements/barricade-pending.png",
+    "owners": []
+  },
+  "improvements/trap": {
+    "neutral": "assets/sprites/improvements/trap.png",
+    "owners": []
+  },
+  "improvements/trap-pending": {
+    "neutral": "assets/sprites/improvements/trap-pending.png",
+    "owners": []
+  },
+  "improvements/bomb": {
+    "neutral": "assets/sprites/improvements/bomb.png",
+    "owners": []
+  },
+  "improvements/bomb-pending": {
+    "neutral": "assets/sprites/improvements/bomb-pending.png",
+    "owners": []
+  },
+  "actions/move": {
+    "neutral": "assets/sprites/actions/move.png",
+    "owners": []
+  },
+  "actions/attack": {
+    "neutral": "assets/sprites/actions/attack.png",
+    "owners": []
+  },
+  "actions/siegeAttack": {
+    "neutral": "assets/sprites/actions/siegeAttack.png",
+    "owners": []
+  },
+  "actions/bombard": {
+    "neutral": "assets/sprites/actions/bombard.png",
+    "owners": []
+  },
+  "actions/sentinelFire": {
+    "neutral": "assets/sprites/actions/sentinelFire.png",
+    "owners": []
+  },
+  "actions/deploy": {
+    "neutral": "assets/sprites/actions/deploy.png",
+    "owners": []
+  },
+  "actions/undeploy": {
+    "neutral": "assets/sprites/actions/undeploy.png",
+    "owners": []
+  },
+  "actions/north": {
+    "neutral": "assets/sprites/actions/north.png",
+    "owners": []
+  },
+  "actions/east": {
+    "neutral": "assets/sprites/actions/east.png",
+    "owners": []
+  },
+  "actions/south": {
+    "neutral": "assets/sprites/actions/south.png",
+    "owners": []
+  },
+  "actions/west": {
+    "neutral": "assets/sprites/actions/west.png",
+    "owners": []
+  },
+  "actions/protect": {
+    "neutral": "assets/sprites/actions/protect.png",
+    "owners": []
+  },
+  "actions/immobilize": {
+    "neutral": "assets/sprites/actions/immobilize.png",
+    "owners": []
+  },
+  "actions/disable": {
+    "neutral": "assets/sprites/actions/disable.png",
+    "owners": []
+  },
+  "actions/heal": {
+    "neutral": "assets/sprites/actions/heal.png",
+    "owners": []
+  },
+  "actions/makeGrass": {
+    "neutral": "assets/sprites/actions/makeGrass.png",
+    "owners": []
+  },
+  "actions/makeFarmland": {
+    "neutral": "assets/sprites/actions/makeFarmland.png",
+    "owners": []
+  },
+  "actions/plantForest": {
+    "neutral": "assets/sprites/actions/plantForest.png",
+    "owners": []
+  },
+  "actions/clearForest": {
+    "neutral": "assets/sprites/actions/clearForest.png",
+    "owners": []
+  },
+  "actions/removeFarmland": {
+    "neutral": "assets/sprites/actions/removeFarmland.png",
+    "owners": []
+  },
+  "actions/bridge": {
+    "neutral": "assets/sprites/actions/bridge.png",
+    "owners": []
+  },
+  "actions/buildBarricade": {
+    "neutral": "assets/sprites/actions/buildBarricade.png",
+    "owners": []
+  },
+  "actions/dismantleBarricade": {
+    "neutral": "assets/sprites/actions/dismantleBarricade.png",
+    "owners": []
+  },
+  "actions/cancelWork": {
+    "neutral": "assets/sprites/actions/cancelWork.png",
+    "owners": []
+  },
+  "actions/placeTrap": {
+    "neutral": "assets/sprites/actions/placeTrap.png",
+    "owners": []
+  },
+  "actions/placeBomb": {
+    "neutral": "assets/sprites/actions/placeBomb.png",
+    "owners": []
+  },
+  "actions/disarmTrap": {
+    "neutral": "assets/sprites/actions/disarmTrap.png",
+    "owners": []
+  },
+  "actions/disarmBomb": {
+    "neutral": "assets/sprites/actions/disarmBomb.png",
+    "owners": []
+  },
+  "actions/warning": {
+    "neutral": "assets/sprites/actions/warning.png",
+    "owners": []
+  },
+  "actions/timer": {
+    "neutral": "assets/sprites/actions/timer.png",
+    "owners": []
+  },
+  "actions/board": {
+    "neutral": "assets/sprites/actions/board.png",
+    "owners": []
+  },
+  "actions/unload": {
+    "neutral": "assets/sprites/actions/unload.png",
+    "owners": []
+  },
+  "actions/passengers": {
+    "neutral": "assets/sprites/actions/passengers.png",
+    "owners": []
+  },
+  "actions/capacity": {
+    "neutral": "assets/sprites/actions/capacity.png",
+    "owners": []
+  },
+  "actions/selectPassenger": {
+    "neutral": "assets/sprites/actions/selectPassenger.png",
+    "owners": []
+  },
+  "actions/construct": {
+    "neutral": "assets/sprites/actions/construct.png",
+    "owners": []
+  },
+  "actions/recruit": {
+    "neutral": "assets/sprites/actions/recruit.png",
+    "owners": []
+  },
+  "actions/demolish": {
+    "neutral": "assets/sprites/actions/demolish.png",
+    "owners": []
+  },
+  "actions/productionOn": {
+    "neutral": "assets/sprites/actions/productionOn.png",
+    "owners": []
+  },
+  "actions/productionOff": {
+    "neutral": "assets/sprites/actions/productionOff.png",
+    "owners": []
+  },
+  "actions/starved": {
+    "neutral": "assets/sprites/actions/starved.png",
+    "owners": []
+  },
+  "actions/buy": {
+    "neutral": "assets/sprites/actions/buy.png",
+    "owners": []
+  },
+  "actions/sell": {
+    "neutral": "assets/sprites/actions/sell.png",
+    "owners": []
+  },
+  "actions/license": {
+    "neutral": "assets/sprites/actions/license.png",
+    "owners": []
+  },
+  "actions/locked": {
+    "neutral": "assets/sprites/actions/locked.png",
+    "owners": []
+  },
+  "actions/unlocked": {
+    "neutral": "assets/sprites/actions/unlocked.png",
+    "owners": []
+  },
+  "actions/input": {
+    "neutral": "assets/sprites/actions/input.png",
+    "owners": []
+  },
+  "actions/output": {
+    "neutral": "assets/sprites/actions/output.png",
+    "owners": []
+  },
+  "actions/capture": {
+    "neutral": "assets/sprites/actions/capture.png",
+    "owners": []
+  },
+  "actions/visibility": {
+    "neutral": "assets/sprites/actions/visibility.png",
+    "owners": []
+  },
+  "actions/detection": {
+    "neutral": "assets/sprites/actions/detection.png",
+    "owners": []
+  },
+  "actions/mountain": {
+    "neutral": "assets/sprites/actions/mountain.png",
+    "owners": []
+  },
+  "actions/end": {
+    "neutral": "assets/sprites/actions/end.png",
+    "owners": []
+  },
+  "actions/next": {
+    "neutral": "assets/sprites/actions/next.png",
+    "owners": []
+  },
+  "actions/undo": {
+    "neutral": "assets/sprites/actions/undo.png",
+    "owners": []
+  },
+  "actions/fit": {
+    "neutral": "assets/sprites/actions/fit.png",
+    "owners": []
+  },
+  "actions/menu": {
+    "neutral": "assets/sprites/actions/menu.png",
+    "owners": []
+  },
+  "actions/close": {
+    "neutral": "assets/sprites/actions/close.png",
+    "owners": []
+  },
+  "actions/cancel": {
+    "neutral": "assets/sprites/actions/cancel.png",
+    "owners": []
+  },
+  "actions/confirm": {
+    "neutral": "assets/sprites/actions/confirm.png",
+    "owners": []
+  },
+  "actions/expand": {
+    "neutral": "assets/sprites/actions/expand.png",
+    "owners": []
+  },
+  "actions/collapse": {
+    "neutral": "assets/sprites/actions/collapse.png",
+    "owners": []
+  },
+  "actions/settings": {
+    "neutral": "assets/sprites/actions/settings.png",
+    "owners": []
+  },
+  "actions/save": {
+    "neutral": "assets/sprites/actions/save.png",
+    "owners": []
+  },
+  "actions/load": {
+    "neutral": "assets/sprites/actions/load.png",
+    "owners": []
+  },
+  "actions/info": {
+    "neutral": "assets/sprites/actions/info.png",
+    "owners": []
+  },
+  "actions/wait": {
+    "neutral": "assets/sprites/actions/wait.png",
+    "owners": []
+  },
+  "actions/skip": {
+    "neutral": "assets/sprites/actions/skip.png",
+    "owners": []
+  },
+  "actions/speedNormal": {
+    "neutral": "assets/sprites/actions/speedNormal.png",
+    "owners": []
+  },
+  "actions/speedFast": {
+    "neutral": "assets/sprites/actions/speedFast.png",
+    "owners": []
+  },
+  "actions/speedInstant": {
+    "neutral": "assets/sprites/actions/speedInstant.png",
+    "owners": []
+  },
+  "actions/hp": {
+    "neutral": "assets/sprites/actions/hp.png",
+    "owners": []
+  },
+  "actions/movement": {
+    "neutral": "assets/sprites/actions/movement.png",
+    "owners": []
+  },
+  "actions/damage": {
+    "neutral": "assets/sprites/actions/damage.png",
+    "owners": []
+  },
+  "actions/defense": {
+    "neutral": "assets/sprites/actions/defense.png",
+    "owners": []
+  },
+  "actions/action": {
+    "neutral": "assets/sprites/actions/action.png",
+    "owners": []
+  },
+  "actions/round": {
+    "neutral": "assets/sprites/actions/round.png",
+    "owners": []
+  },
+  "actions/monument": {
+    "neutral": "assets/sprites/actions/monument.png",
+    "owners": []
+  },
+  "actions/faction": {
+    "neutral": "assets/sprites/actions/faction.png",
+    "owners": []
+  },
+  "status/immobilized": {
+    "neutral": "assets/sprites/status/immobilized.png",
+    "owners": []
+  },
+  "status/disabled": {
+    "neutral": "assets/sprites/status/disabled.png",
+    "owners": []
+  },
+  "status/protected": {
+    "neutral": "assets/sprites/status/protected.png",
+    "owners": []
+  },
+  "status/deployed": {
+    "neutral": "assets/sprites/status/deployed.png",
+    "owners": []
+  },
+  "status/carrying": {
+    "neutral": "assets/sprites/status/carrying.png",
+    "owners": []
+  },
+  "status/exhausted": {
+    "neutral": "assets/sprites/status/exhausted.png",
+    "owners": []
+  },
+  "status/healing": {
+    "neutral": "assets/sprites/status/healing.png",
+    "owners": []
+  },
+  "status/charged": {
+    "neutral": "assets/sprites/status/charged.png",
+    "owners": []
+  },
+  "status/spent": {
+    "neutral": "assets/sprites/status/spent.png",
+    "owners": []
+  },
+  "status/construction": {
+    "neutral": "assets/sprites/status/construction.png",
+    "owners": []
+  },
+  "status/paused": {
+    "neutral": "assets/sprites/status/paused.png",
+    "owners": []
+  },
+  "status/starved": {
+    "neutral": "assets/sprites/status/starved.png",
+    "owners": []
+  },
+  "status/selected": {
+    "neutral": "assets/sprites/status/selected.png",
+    "owners": []
+  },
+  "status/reach": {
+    "neutral": "assets/sprites/status/reach.png",
+    "owners": []
+  },
+  "status/target": {
+    "neutral": "assets/sprites/status/target.png",
+    "owners": []
+  },
+  "status/invalid": {
+    "neutral": "assets/sprites/status/invalid.png",
+    "owners": []
+  },
+  "status/supply": {
+    "neutral": "assets/sprites/status/supply.png",
+    "owners": []
+  },
+  "status/capture": {
+    "neutral": "assets/sprites/status/capture.png",
+    "owners": []
+  },
+  "status/recruitment": {
+    "neutral": "assets/sprites/status/recruitment.png",
+    "owners": []
+  },
+  "status/warning": {
+    "neutral": "assets/sprites/status/warning.png",
+    "owners": []
+  },
+  "status/timer": {
+    "neutral": "assets/sprites/status/timer.png",
+    "owners": []
+  },
+  "status/stale": {
+    "neutral": "assets/sprites/status/stale.png",
+    "owners": []
+  },
+  "status/organic": {
+    "neutral": "assets/sprites/status/organic.png",
+    "owners": []
+  },
+  "status/mechanical": {
+    "neutral": "assets/sprites/status/mechanical.png",
+    "owners": []
+  },
+  "status/north": {
+    "neutral": "assets/sprites/status/north.png",
+    "owners": []
+  },
+  "status/east": {
+    "neutral": "assets/sprites/status/east.png",
+    "owners": []
+  },
+  "status/south": {
+    "neutral": "assets/sprites/status/south.png",
+    "owners": []
+  },
+  "status/west": {
+    "neutral": "assets/sprites/status/west.png",
+    "owners": []
+  },
+  "terrain/hills": {
+    "neutral": "assets/sprites/map-tiles/hills_overlay.png",
+    "background": null,
+    "override": true
+  },
+  "deposit-tiles/crystals": {
+    "neutral": "assets/sprites/map-tiles/crystal_deposit_overlay.png",
+    "background": null,
+    "override": true
+  },
+  "deposit-tiles/oil": {
+    "neutral": "assets/sprites/map-tiles/oil_seep_overlay.png",
+    "background": null,
+    "override": true
+  },
+  "deposit-tiles/spices": {
+    "neutral": "assets/sprites/map-tiles/saffron_field_overlay.png",
+    "background": null,
+    "override": true
+  },
+  "deposit-tiles/gold": {
+    "neutral": "assets/sprites/map-tiles/gold_deposit_overlay.png",
+    "background": null,
+    "override": true
+  },
+  "deposit-tiles/herbs": {
+    "neutral": "assets/sprites/map-tiles/dye_herb_patch_overlay.png",
+    "background": null,
+    "override": true
+  },
+  "deposit-tiles/pearls": {
+    "neutral": "assets/sprites/map-tiles/pearl_bed_overlay.png",
+    "background": null,
+    "override": true
+  },
+  "terrain/grassland-0": {
+    "neutral": "assets/sprites/map-tiles/grassland_0.png",
+    "background": null,
+    "override": true
+  },
+  "terrain/grassland-1": {
+    "neutral": "assets/sprites/map-tiles/grassland_1.png",
+    "background": null,
+    "override": true
+  },
+  "terrain/grassland-2": {
+    "neutral": "assets/sprites/map-tiles/grassland_2.png",
+    "background": null,
+    "override": true
+  },
+  "terrain/grassland-3": {
+    "neutral": "assets/sprites/map-tiles/grassland_3.png",
+    "background": null,
+    "override": true
+  }
+}

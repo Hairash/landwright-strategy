@@ -1,0 +1,188 @@
+{
+  "baseline": "6cb8d6bc79b43e8173b2663c2e13945401112e25",
+  "replaced": [
+    {
+      "key": "buildings/sawmill",
+      "source": "art/current-collection/workshops.png",
+      "row": 1,
+      "column": 1
+    },
+    {
+      "key": "buildings/weaver",
+      "source": "art/current-collection/workshops.png",
+      "row": 1,
+      "column": 2
+    },
+    {
+      "key": "buildings/masonry",
+      "source": "art/current-collection/workshops.png",
+      "row": 1,
+      "column": 3
+    },
+    {
+      "key": "buildings/toolmaker",
+      "source": "art/current-collection/workshops.png",
+      "row": 2,
+      "column": 1
+    },
+    {
+      "key": "buildings/armory",
+      "source": "art/current-collection/workshops.png",
+      "row": 2,
+      "column": 2
+    },
+    {
+      "key": "buildings/engineering",
+      "source": "art/current-collection/workshops.png",
+      "row": 2,
+      "column": 3
+    },
+    {
+      "key": "buildings/training",
+      "source": "art/current-collection/workshops.png",
+      "row": 3,
+      "column": 1
+    },
+    {
+      "key": "buildings/explorers",
+      "source": "art/current-collection/roof-revisions.png",
+      "row": 1,
+      "column": 2
+    },
+    {
+      "key": "buildings/jeweler",
+      "source": "art/current-collection/workshops.png",
+      "row": 3,
+      "column": 3
+    },
+    {
+      "key": "buildings/merchants",
+      "source": "art/current-collection/roof-revisions.png",
+      "row": 1,
+      "column": 1
+    },
+    {
+      "key": "buildings/luxury",
+      "source": "art/current-collection/industry.png",
+      "row": 1,
+      "column": 2
+    },
+    {
+      "key": "buildings/barracks",
+      "source": "art/current-collection/industry.png",
+      "row": 1,
+      "column": 3
+    },
+    {
+      "key": "buildings/fortification",
+      "source": "art/current-collection/industry.png",
+      "row": 2,
+      "column": 1
+    },
+    {
+      "key": "buildings/oilWell",
+      "source": "art/current-collection/ownership-revisions.png",
+      "row": 1,
+      "column": 1
+    },
+    {
+      "key": "buildings/refinery",
+      "source": "art/current-collection/ownership-revisions.png",
+      "row": 1,
+      "column": 2
+    },
+    {
+      "key": "buildings/alloyForge",
+      "source": "art/current-collection/industry.png",
+      "row": 3,
+      "column": 1
+    },
+    {
+      "key": "buildings/precision",
+      "source": "art/current-collection/roof-revisions.png",
+      "row": 1,
+      "column": 3
+    },
+    {
+      "key": "buildings/fishery",
+      "source": "art/current-collection/industry.png",
+      "row": 3,
+      "column": 3
+    },
+    {
+      "key": "buildings/crystalMine",
+      "source": "art/current-collection/extractors.png",
+      "row": 1,
+      "column": 1
+    },
+    {
+      "key": "buildings/tungstenMine",
+      "source": "art/current-collection/extractors.png",
+      "row": 1,
+      "column": 2
+    },
+    {
+      "key": "buildings/spiceGarden",
+      "source": "art/current-collection/ownership-revisions.png",
+      "row": 2,
+      "column": 1
+    },
+    {
+      "key": "buildings/herbGarden",
+      "source": "art/current-collection/ownership-revisions.png",
+      "row": 2,
+      "column": 2
+    },
+    {
+      "key": "buildings/pearlCollector",
+      "source": "art/current-collection/extractors.png",
+      "row": 2,
+      "column": 2
+    },
+    {
+      "key": "buildings/harbor",
+      "source": "art/current-collection/extractors.png",
+      "row": 2,
+      "column": 3
+    },
+    {
+      "key": "units/guardian",
+      "source": "art/current-collection/extractors.png",
+      "row": 3,
+      "column": 1
+    },
+    {
+      "key": "resources/tungsten",
+      "source": "art/current-collection/extractors.png",
+      "row": 3,
+      "column": 2
+    },
+    {
+      "key": "resources/alloy",
+      "source": "art/current-collection/extractors.png",
+      "row": 3,
+      "column": 3
+    },
+    {
+      "key": "buildings/agriculture",
+      "source": "art/current-collection/agriculture.png",
+      "row": 1,
+      "column": 1
+    },
+    {
+      "key": "buildings/exchange",
+      "source": "art/current-collection/exchange.png",
+      "row": 1,
+      "column": 1
+    }
+  ],
+  "revision2": [
+    "buildings/merchants",
+    "buildings/explorers",
+    "buildings/precision",
+    "buildings/oilWell",
+    "buildings/refinery",
+    "buildings/spiceGarden",
+    "buildings/herbGarden"
+  ]
+}

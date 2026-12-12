@@ -10,6 +10,7 @@ import {MapView} from '../dist/rendering/map.js';
 import {seedHash,grassVariant,shoreEdges,snappedEdge,terrainBase,terrainArt} from '../dist/rendering/terrain.js';
 import {artGeometry,artMarkup} from '../dist/assets/art/index.js';
 const registry=JSON.parse(await fs.readFile('assets/sprites/manifest.json','utf8')),byKey=new Map(registry.items.map(a=>[a.key,a]));
+const requireIndex=await fs.readFile('art/current-collection/ART-INDEX.json','utf8');
 const hash=b=>createHash('sha256').update(b).digest('hex');
 function fixture(){const s=newGame({size:12,seed:'visual-fairness',fog:false,controllers:[false,false,false],victory:{military:true,economic:true,territorial:true}});s.terrain.fill('grass');s.units=[];s.buildings=[];s.landmarks=[];s.deposits=[];s.bridges=[];s.deployables=[];return s}
 function harness(state){const win=new Window(),drawn=[],fills=[];globalThis.document=win.document;globalThis.devicePixelRatio=2;globalThis.requestAnimationFrame=()=>1;globalThis.ResizeObserver=class{observe(){}disconnect(){}};const create=win.document.createElement.bind(win.document);win.document.createElement=(tag,...args)=>{const e=create(tag,...args);if(tag==='img'){Object.defineProperty(e,'complete',{value:true});Object.defineProperty(e,'naturalWidth',{value:256})}return e};const ctx=new Proxy({drawImage(img,x,y,w,h){drawn.push({key:img.dataset.artKey,x,y,w,h})},fillRect(...box){fills.push({color:this.fillStyle,box})}},{get:(o,k)=>o[k]||(()=>{}),set:(o,k,v)=>(o[k]=v,true)}),canvas=create('canvas');canvas.getContext=()=>ctx;const view=new MapView(canvas,state,()=>{});return {view,drawn,fills,async close(){view.destroy();await win.happyDOM.abort()}}}
@@ -30,11 +31,11 @@ test('blue and rose tints affect only registered coverage; shipyard timber and b
   assert.ok(artMarkup('buildings/'+id,1).includes(a.owners[1]));
  }
 });
-test('HQ body is wider/taller than sawmill body, full flag fits, and ground baselines match',()=>{
- const h=artGeometry('buildings/hq'),s=artGeometry('buildings/sawmill');
- // Source main house bounds: x21..235, y95..248 (flag excluded).
- assert.ok(214*h.scale>237*s.scale);assert.ok(153*h.scale>197*s.scale);
- assert.equal(h.baseline,s.baseline);assert.ok(h.baseline-(248-9)/256*h.scale>=0);assert.ok(h.baseline<.92);
+test('HQ and new Sawmill retain their collection registration and fit inside their cells',async()=>{
+ const index=JSON.parse(requireIndex),h=artGeometry('buildings/hq'),s=artGeometry('buildings/sawmill');
+ assert.deepEqual(h,index['buildings/hq'].render);assert.deepEqual(s,index['buildings/sawmill'].render);
+ for(const [id,g]of [['hq',h],['sawmill',s]]){assert.ok(g.scale>0&&g.scale<=1);const image=decodePNG(await fs.readFile(byKey.get('buildings/'+id).paint.base));let top=256,bottom=0;for(let y=0;y<256;y++)for(let x=0;x<256;x++)if(image.pixels[(y*256+x)*4+3]>100){top=Math.min(top,y);bottom=Math.max(bottom,y+1)}assert.ok(g.baseline+(top/256-g.sourceBaseline)*g.scale>=0);assert.ok(g.baseline+(bottom/256-g.sourceBaseline)*g.scale<=1)}
+ assert.equal(h.baseline,s.baseline);
 });
 test('grass choices are world/seed stable, approximately one quarter plain, and do not read turns/camera',()=>{
  const seed=seedHash('visual-seed'),counts=[0,0,0,0];for(let y=0;y<32;y++)for(let x=0;x<32;x++){const v=grassVariant(seed,x,y);counts[v]++;assert.equal(v,grassVariant(seed,x,y))}

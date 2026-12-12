@@ -128,14 +128,14 @@ export function unlockGraph(s: State, owner: number): FlowGraph {
             edges.push({ from: 'l:' + license, to: 'trade:' + r, label: 'enables' });
         }
     }
-    for (const [id, cap, art, help] of [['farmland', 'agriculture', 'makeFarmland', 'Workers turn grassland into farmland.'], ['forest', 'engineering', 'plantForest', 'Workers plant forests.'], ['bridge', 'engineering', 'bridge', 'Workers build bridges.'], ['barricade', 'engineering', 'buildBarricade', 'Workers construct barricades and disarm adjacent hazards.'], ['capture', 'explorers', 'scout', 'Scouts cross mountains and capture landmarks.'], ['counterattack', 'training', 'fighter', 'Fighters counterattack direct hostile strikes.']] as [
+    for (const [id, cap, art, help] of [['farmland', 'agriculture', 'makeFarmland', 'Workers turn grassland into farmland.'], ['forest', 'engineering', 'plantForest', 'Workers plant forests.'], ['bridge', 'engineering', 'bridge', 'Workers build bridges.'], ['barricade', 'engineering', 'buildBarricade', 'Workers construct adjacent barricades.'], ['disarm','engineering','disarmTrap','Workers disarm adjacent known traps and bombs.'], ['capture', 'explorers', 'scout', 'Scouts capture landmarks by staying until next owner turn.'], ['mountainTraversal','explorers','scout','Scouts cross mountains at movement cost 1.'], ['counterattack', 'training', 'fighter', 'Fighters counterattack direct hostile strikes.']] as [
         string,
         Capability,
         string,
         string
     ][]) {
         const missing = requirement(s, owner, cap);
-        add('a:' + id, id, art, help + ' ' + missing, !!missing, missing || '✓ Learned');
+        const names:Record<string,string>={farmland:'Create Farmland',forest:'Plant Forest',bridge:'Build Bridge',barricade:'Place Barricade',capture:'Capture Landmark',counterattack:'Counterattack',mountainTraversal:'Mountain Traversal',disarm:'Disarm Hazards'};add('a:' + id, names[id]||id, art, help + ' ' + missing, !!missing, missing || '✓ Learned');
         edges.push({ from: 'c:' + cap, to: 'a:' + id, label: 'enables' });
     }
     return { nodes, edges };

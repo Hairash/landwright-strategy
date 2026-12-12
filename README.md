@@ -2,7 +2,7 @@
 
 Offline Android strategy game with a seeded square map, deterministic combat, fog, human/bot configurations, hot seat, nine short tutorials, autosave, JSON import/export and an offline PWA.
 
-Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.9.0 (17)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
+Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.9.1 (18)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
 
 ## Source repository
 
@@ -73,6 +73,11 @@ See [AI implementation, measurements and reproduction](docs/ai-report.md). The f
 
 The supplied visual-fixes pack replaces framed map tiles, adds seeded grass variation and continuous water, and confines building ownership tint to explicit surfaces. Small production badges are drawn separately from buildings. See [the audit and verification report](docs/visual-fixes-report.md). Tests run serially to limit memory use on Android. `npm run visual:review` creates offscreen captures using the actual map renderer; these are not device/WebView screenshots.
 
-## 3.9.0 supplied Farm and farmland images
+## 3.8.1 supplied Farm and farmland images
 
 The supplied shed-and-plow PNG replaces the Farm building, with a registered gray-roof ownership mask. The supplied wheat PNG replaces farmland terrain without additional color grading. Recent AI planning, borderless terrain, production badges, registered building geometry, fog and saved games remain supported. See [integration notes](docs/farm-images-update.md).
+
+
+## 3.9.1 current art collection and Unlock Map icons
+
+The revision-2 collection replaces 29 mapped sprites and adds dedicated capability, permit, ability and trade pictures. Board ownership masks and geometry use the supplied registrations; menus and graphs resolve the same artwork by explicit category. Capture/Mountain Traversal and Barricade/Disarm are separate presentation nodes with their existing prerequisites. Gameplay and saves are unchanged. See [integration, checks and captures](docs/current-art-v2.md). Normal builds consume the supplied PNGs; historical `sprites:bake` would overwrite these revisions.
