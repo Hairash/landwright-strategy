@@ -1,0 +1,483 @@
+{
+  "version": "3.8.0",
+  "versionCode": 15,
+  "package": "app.verdant.frontiers",
+  "APKsha256": "cbf175431e699af8fe4d087a2f8a0ff340fcded2b97182991f183ef31ed1bd1d",
+  "certificateSHA256": "282d739862527e453f6259839e7a03594d15acb12d2b6c05cf428eb5bbd83da7",
+  "mappings": [
+    {
+      "key": "buildings/hq",
+      "source": "art/visual-fixes/sprites/buildings/headquarters.png",
+      "paint": {
+        "base": "assets/sprites/buildings/hq-base.png",
+        "mask": "assets/sprites/buildings/hq-mask.png",
+        "region": "supplied flag coverage only",
+        "coverageSource": "art/visual-fixes/masks/headquarters.png",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
+      },
+      "render": {
+        "scale": 0.94,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96875
+      },
+      "runtime": "owner PNG, registered alpha-preserving mask baked at authoring time",
+      "files": [
+        {
+          "path": "assets/sprites/buildings/hq-neutral.png",
+          "sha256": "9a149d4299d37cc51cd8af4f62665bcb393348c2d811532688684dbd12956e2d",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-0.png",
+          "sha256": "596075228c9c8de857ae22bdfaed28abc070f4e4f53b894431bbbfb648129f66",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-1.png",
+          "sha256": "91096076835fe5a66714d4dcfd2b1d7e2c70ca20fdcf923a1a9b8c85f86c3677",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-2.png",
+          "sha256": "f344ccc5840dc89224b37523a9a1574d278061e840680b9e60e9c07767a260bf",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-3.png",
+          "sha256": "0878ab62967256350f35e15c64e4e8c828631d57d045e4526a5f0475c8691434",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-base.png",
+          "sha256": "9478b75be725b2d08dcb9ff5d8bb28f4830ed5e4c2951f88f7fd4fd6a67809b3",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-mask.png",
+          "sha256": "7c87107eb4b59af7ce9aee9e622bc22675bcd3b867a00360b8cf809e2d2c85bd",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "buildings/lumber",
+      "source": "art/visual-fixes/sprites/buildings/sawmill.png",
+      "paint": {
+        "base": "assets/sprites/buildings/lumber-base.png",
+        "mask": "assets/sprites/buildings/lumber-mask.png",
+        "region": "gray roof only",
+        "coverageSource": "spatial neutral-material region in integrate-visual-fixes.py",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
+      },
+      "render": {
+        "scale": 0.68,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      },
+      "runtime": "owner PNG, registered alpha-preserving mask baked at authoring time",
+      "files": [
+        {
+          "path": "assets/sprites/buildings/lumber-neutral.png",
+          "sha256": "77fd0dd43905b528d66115cf764e7fe563cd97f794009a1c49f18a4839a407f1",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-0.png",
+          "sha256": "7ceb5ea18346b46b3629f7eb65f50ee7fb00dc572cb85a77c2bee694b150157a",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-1.png",
+          "sha256": "5228d07dfa77970cfeffa67ba185ef429bac6e015acba07d48b4220c891f7f99",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-2.png",
+          "sha256": "dd1d1cc6cc37207d31adb18f283e29a673d252bea218bc258cb1e44299a4c341",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-3.png",
+          "sha256": "045e729c7145dc51bbb3a8db8e1de7dea232ea586417c85f8c19ea72e9460e76",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-base.png",
+          "sha256": "98145c5f8899a355a4f0a058e7f063bed7457eb3e0c3b858d235e21b00a7c6fb",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-mask.png",
+          "sha256": "741c75bbe3dc26b306fc0425beac5b7c798e1c39e1c85412fe598b1c2ce9277c",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "buildings/fishery",
+      "source": "art/visual-fixes/sprites/buildings/harbor.png",
+      "paint": {
+        "base": "assets/sprites/buildings/fishery-base.png",
+        "mask": "assets/sprites/buildings/fishery-mask.png",
+        "region": "supplied roof coverage only",
+        "coverageSource": "art/visual-fixes/masks/harbor.png",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
+      },
+      "render": {
+        "scale": 0.9,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      },
+      "runtime": "owner PNG, registered alpha-preserving mask baked at authoring time",
+      "files": [
+        {
+          "path": "assets/sprites/buildings/fishery-neutral.png",
+          "sha256": "2266ce2c408405801ce3b7e8724d47316872c1b18dcb568c57a5255641f29b9a",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-0.png",
+          "sha256": "9347f93e275d7d7098eabd00402ddc2467dd2ff94d1e3c0d28987c85c1bb7ba0",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-1.png",
+          "sha256": "0560e1b1a01ee37360604fc00f271f63ed6f88b8a091f27dad56a075d9a69844",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-2.png",
+          "sha256": "20e4ce09d4f2d753c94e7fd2ad62b07964944f57112203fe836969c9a941c8dd",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-3.png",
+          "sha256": "0ae7b1ebf62d402d0a8ad5bb83b2d2436d5dbd078f85a73082dd58fba70e0e5f",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-base.png",
+          "sha256": "3c2d1233a1eaea2142022861e185395033a96f5c57ea79639675af83cc2cf000",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-mask.png",
+          "sha256": "1446d9dbb1ffb4d1e45ddfabfb25c6c2f6f5c02552eb5673edb0eea4b1bbc6ad",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "buildings/sawmill",
+      "source": "art/visual-fixes/sprites/buildings/sawmill.png",
+      "paint": {
+        "base": "assets/sprites/buildings/sawmill-base.png",
+        "mask": "assets/sprites/buildings/sawmill-mask.png",
+        "region": "gray roof only",
+        "coverageSource": "spatial neutral-material region in integrate-visual-fixes.py",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
+      },
+      "render": {
+        "scale": 0.68,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      },
+      "runtime": "owner PNG, registered alpha-preserving mask baked at authoring time",
+      "files": [
+        {
+          "path": "assets/sprites/buildings/sawmill-neutral.png",
+          "sha256": "77fd0dd43905b528d66115cf764e7fe563cd97f794009a1c49f18a4839a407f1",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-0.png",
+          "sha256": "7ceb5ea18346b46b3629f7eb65f50ee7fb00dc572cb85a77c2bee694b150157a",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-1.png",
+          "sha256": "5228d07dfa77970cfeffa67ba185ef429bac6e015acba07d48b4220c891f7f99",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-2.png",
+          "sha256": "dd1d1cc6cc37207d31adb18f283e29a673d252bea218bc258cb1e44299a4c341",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-3.png",
+          "sha256": "045e729c7145dc51bbb3a8db8e1de7dea232ea586417c85f8c19ea72e9460e76",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-base.png",
+          "sha256": "98145c5f8899a355a4f0a058e7f063bed7457eb3e0c3b858d235e21b00a7c6fb",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-mask.png",
+          "sha256": "741c75bbe3dc26b306fc0425beac5b7c798e1c39e1c85412fe598b1c2ce9277c",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "buildings/shipyard",
+      "source": "art/visual-fixes/sprites/buildings/shipyard.png",
+      "paint": {
+        "base": "assets/sprites/buildings/shipyard-base.png",
+        "mask": "assets/sprites/buildings/shipyard-mask.png",
+        "region": "gray boat only; crane and supports preserved",
+        "coverageSource": "spatial neutral-material region in integrate-visual-fixes.py",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
+      },
+      "render": {
+        "scale": 0.9,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      },
+      "runtime": "owner PNG, registered alpha-preserving mask baked at authoring time",
+      "files": [
+        {
+          "path": "assets/sprites/buildings/shipyard-neutral.png",
+          "sha256": "55258ba4e3e8302a9e17034e5e631e7596da69d9ef63346ab2ef79afbd6a9f37",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-0.png",
+          "sha256": "80ed07134febfe04fdb1fe4fdecc3c773302aa2a334e9a3a4ca6b114cf7c50f9",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-1.png",
+          "sha256": "821872881d70744aa7d0cc4b91954e87dcbdf8d257129331ef722bd9e8265437",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-2.png",
+          "sha256": "7e7f454d4198e4861dcc01e884b96df07cea5f2bb1d9be64f358eb6b31b1fb20",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-3.png",
+          "sha256": "8decf2058666539857c4b97c394dda883f72fa0e99fc0f75cfb92dd639e4b238",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-base.png",
+          "sha256": "a8aca8d877167cbf09de0d2edadf57f10c6532eb3329d9b357de7b6acc411016",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-mask.png",
+          "sha256": "1a29a7c8d5d5ca208e9d1724805fb87bb06e5b64cb621a475e574b3aabb7ef14",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "buildings/harbor",
+      "source": "art/visual-fixes/sprites/buildings/harbor.png",
+      "paint": {
+        "base": "assets/sprites/buildings/harbor-base.png",
+        "mask": "assets/sprites/buildings/harbor-mask.png",
+        "region": "supplied roof coverage only",
+        "coverageSource": "art/visual-fixes/masks/harbor.png",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
+      },
+      "render": {
+        "scale": 0.9,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      },
+      "runtime": "owner PNG, registered alpha-preserving mask baked at authoring time",
+      "files": [
+        {
+          "path": "assets/sprites/buildings/harbor-neutral.png",
+          "sha256": "2266ce2c408405801ce3b7e8724d47316872c1b18dcb568c57a5255641f29b9a",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-0.png",
+          "sha256": "9347f93e275d7d7098eabd00402ddc2467dd2ff94d1e3c0d28987c85c1bb7ba0",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-1.png",
+          "sha256": "0560e1b1a01ee37360604fc00f271f63ed6f88b8a091f27dad56a075d9a69844",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-2.png",
+          "sha256": "20e4ce09d4f2d753c94e7fd2ad62b07964944f57112203fe836969c9a941c8dd",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-3.png",
+          "sha256": "0ae7b1ebf62d402d0a8ad5bb83b2d2436d5dbd078f85a73082dd58fba70e0e5f",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-base.png",
+          "sha256": "3c2d1233a1eaea2142022861e185395033a96f5c57ea79639675af83cc2cf000",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-mask.png",
+          "sha256": "1446d9dbb1ffb4d1e45ddfabfb25c6c2f6f5c02552eb5673edb0eea4b1bbc6ad",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "terrain/mountain",
+      "source": "art/visual-fixes/terrain/mountains_overlay.png",
+      "composition": "transparent-overlay",
+      "files": [
+        {
+          "path": "assets/sprites/terrain/mountain.png",
+          "sha256": "baa1a75071b2d1f83029361e8a13834abeaa2b7b0891d9f31ab10f66b4e8ec60",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "terrain/hills",
+      "source": "art/visual-fixes/terrain/hills_overlay.png",
+      "composition": "transparent-overlay",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/hills_overlay.png",
+          "sha256": "326d36e6760ed06097cf99be9a1de179b9d2d55d9d0eeda520248bf49bafc210",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/crystals",
+      "source": "art/visual-fixes/terrain/crystal_deposit_overlay.png",
+      "composition": "transparent-overlay",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/crystal_deposit_overlay.png",
+          "sha256": "5b27c55813c84db9a5031aa4860ee9fab4aa3f5402789dd41397c20dd1b18943",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/oil",
+      "source": "art/visual-fixes/terrain/oil_seep_overlay.png",
+      "composition": "transparent-overlay",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/oil_seep_overlay.png",
+          "sha256": "5964de6d3799837ce49fee1e4c8d3c830b0395747a9c663e53f5c946730caffa",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/spices",
+      "source": "art/visual-fixes/terrain/saffron_field_overlay.png",
+      "composition": "transparent-overlay",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/saffron_field_overlay.png",
+          "sha256": "ca74af783df297cb4bc80c482a6baa25b8a811d75a131df69e4f9973257ea232",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/gold",
+      "source": "art/visual-fixes/terrain/gold_deposit_overlay.png",
+      "composition": "transparent-overlay",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/gold_deposit_overlay.png",
+          "sha256": "b56685d8ed29d1b687f451c16ede2d86148abbb5a5d49502e56a3e36919eb75a",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/herbs",
+      "source": "art/visual-fixes/terrain/dye_herb_patch_overlay.png",
+      "composition": "transparent-overlay",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/dye_herb_patch_overlay.png",
+          "sha256": "d2f6cd53398f4aefa1c170314c5651fb2a1981a883a82fc66000b46be3f3cf0d",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/pearls",
+      "source": "art/visual-fixes/terrain/pearl_bed_overlay.png",
+      "composition": "transparent-overlay",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/pearl_bed_overlay.png",
+          "sha256": "061c0b38135332f3150fad537f8265af63ca4ae3aa7e3c47199ade1569929aa2",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "terrain/grassland-0",
+      "source": "art/visual-fixes/terrain/grassland_0.png",
+      "composition": "opaque-grassland",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/grassland_0.png",
+          "sha256": "a14d6da9119c6c6c06f6d2b3833c398c3436fc8482ee558f07c54bf9b81158b5",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "terrain/grassland-1",
+      "source": "art/visual-fixes/terrain/grassland_1.png",
+      "composition": "opaque-grassland",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/grassland_1.png",
+          "sha256": "c3f029c4bd9ec5c5745b5e5474c3f04669e7b0e9a98e88a9a9b06426f410105e",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "terrain/grassland-2",
+      "source": "art/visual-fixes/terrain/grassland_2.png",
+      "composition": "opaque-grassland",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/grassland_2.png",
+          "sha256": "f88c1a25713ee1841bdbb240d8432eb269767f6c564bba88a03962c5185cfe1d",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "terrain/grassland-3",
+      "source": "art/visual-fixes/terrain/grassland_3.png",
+      "composition": "opaque-grassland",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/grassland_3.png",
+          "sha256": "bab0518aa2a30e44303f077ca64c38841a35378c7c8ca3325c7f4efb3c908497",
+          "packagedIdentical": true
+        }
+      ]
+    }
+  ]
+}

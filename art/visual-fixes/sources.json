@@ -1,0 +1,78 @@
+[
+  {
+    "path": "CODEX-INTEGRATION.md",
+    "sha256": "fa07e0cf66f84b9272d8b51bb98f9f9c8726944132af18a0d851ee8c0e73e770"
+  },
+  {
+    "path": "masks/harbor.png",
+    "sha256": "0aa61661a68665d21cab484c96257633e82e2963d77f0fc44712b8680d3e9282"
+  },
+  {
+    "path": "masks/headquarters.png",
+    "sha256": "89dd20521ff3318caec18bdb4e3207c5e248e2f10058f9864ca39c95a19a3ada"
+  },
+  {
+    "path": "sprites/buildings/harbor.png",
+    "sha256": "4d62acd0163dae446be2bffc75c8be9ac6dc62fcdf7265faa3df98a72f68f489"
+  },
+  {
+    "path": "sprites/buildings/headquarters.png",
+    "sha256": "74f63bd0237b20bb2bc5d8e7cfbdc7ab207d2eb58dec5ee8cf599d9f74c920f7"
+  },
+  {
+    "path": "sprites/buildings/sawmill.png",
+    "sha256": "bd21dbc7099ad0afca49c064eb57f66fdc85ed850eab5f94944798b7be3282db"
+  },
+  {
+    "path": "sprites/buildings/shipyard.png",
+    "sha256": "a8aca8d877167cbf09de0d2edadf57f10c6532eb3329d9b357de7b6acc411016"
+  },
+  {
+    "path": "terrain/crystal_deposit_overlay.png",
+    "sha256": "5b27c55813c84db9a5031aa4860ee9fab4aa3f5402789dd41397c20dd1b18943"
+  },
+  {
+    "path": "terrain/dye_herb_patch_overlay.png",
+    "sha256": "d2f6cd53398f4aefa1c170314c5651fb2a1981a883a82fc66000b46be3f3cf0d"
+  },
+  {
+    "path": "terrain/gold_deposit_overlay.png",
+    "sha256": "b56685d8ed29d1b687f451c16ede2d86148abbb5a5d49502e56a3e36919eb75a"
+  },
+  {
+    "path": "terrain/grassland_0.png",
+    "sha256": "a14d6da9119c6c6c06f6d2b3833c398c3436fc8482ee558f07c54bf9b81158b5"
+  },
+  {
+    "path": "terrain/grassland_1.png",
+    "sha256": "c3f029c4bd9ec5c5745b5e5474c3f04669e7b0e9a98e88a9a9b06426f410105e"
+  },
+  {
+    "path": "terrain/grassland_2.png",
+    "sha256": "f88c1a25713ee1841bdbb240d8432eb269767f6c564bba88a03962c5185cfe1d"
+  },
+  {
+    "path": "terrain/grassland_3.png",
+    "sha256": "bab0518aa2a30e44303f077ca64c38841a35378c7c8ca3325c7f4efb3c908497"
+  },
+  {
+    "path": "terrain/hills_overlay.png",
+    "sha256": "326d36e6760ed06097cf99be9a1de179b9d2d55d9d0eeda520248bf49bafc210"
+  },
+  {
+    "path": "terrain/mountains_overlay.png",
+    "sha256": "baa1a75071b2d1f83029361e8a13834abeaa2b7b0891d9f31ab10f66b4e8ec60"
+  },
+  {
+    "path": "terrain/oil_seep_overlay.png",
+    "sha256": "5964de6d3799837ce49fee1e4c8d3c830b0395747a9c663e53f5c946730caffa"
+  },
+  {
+    "path": "terrain/pearl_bed_overlay.png",
+    "sha256": "061c0b38135332f3150fad537f8265af63ca4ae3aa7e3c47199ade1569929aa2"
+  },
+  {
+    "path": "terrain/saffron_field_overlay.png",
+    "sha256": "ca74af783df297cb4bc80c482a6baa25b8a811d75a131df69e4f9973257ea232"
+  }
+]

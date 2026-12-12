@@ -1,0 +1,63 @@
+{
+  "backend": "@napi-rs/canvas Skia; actual MapView, offscreen, no WebView",
+  "stateSHA256": "54740add19dda3d6ef23b9605f43babda8837c06732b2f763d56cf32ac71fd16",
+  "matchingCameras": true,
+  "views": [
+    {
+      "view": "fit",
+      "changedPixels": 579418,
+      "totalPixels": 1123200,
+      "adjacentMountainSeamRGBDifferences": [
+        0,
+        0
+      ]
+    },
+    {
+      "view": "close",
+      "changedPixels": 941190,
+      "totalPixels": 1123200,
+      "adjacentMountainSeamRGBDifferences": [
+        0,
+        0
+      ]
+    },
+    {
+      "view": "terrain",
+      "changedPixels": 711815,
+      "totalPixels": 1123200,
+      "adjacentMountainSeamRGBDifferences": [
+        0,
+        0
+      ]
+    },
+    {
+      "view": "coast",
+      "changedPixels": 1024025,
+      "totalPixels": 1123200
+    },
+    {
+      "view": "badges",
+      "changedPixels": 824798,
+      "totalPixels": 1123200
+    },
+    {
+      "view": "fog",
+      "changedPixels": 474488,
+      "totalPixels": 1123200
+    },
+    {
+      "view": "fractional",
+      "changedPixels": 706581,
+      "totalPixels": 1123200,
+      "adjacentMountainSeamRGBDifferences": [
+        0,
+        0
+      ]
+    },
+    {
+      "view": "unused-art",
+      "changedPixels": 92410,
+      "totalPixels": 1123200
+    }
+  ]
+}

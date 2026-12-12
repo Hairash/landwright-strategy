@@ -10,3 +10,6 @@ export function drawArt(ctx:CanvasRenderingContext2D,key:string,x:number,y:numbe
 export function artExists(key:string){return !!catalog[key]}
 
 export function artBackground(key:string){return catalog[key]?.background}
+
+/** Full-source geometry: keeps baseline/scale stable when other sprites are repacked. */
+export function artGeometry(key:string){return catalog[key]?.render}

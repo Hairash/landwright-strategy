@@ -1,0 +1,419 @@
+{
+  "installedPackage": "app.verdant.frontiers",
+  "version": "3.7.0",
+  "versionCode": 14,
+  "variant": "single native WebView wrapper, locally signed",
+  "installedAPKsha256": "7d89ff086ea0889d69c36788259c8f950a4e44f128816f3014d19d62057d4cb5",
+  "allDistributionFilesIdentical": true,
+  "runtime": "MapView -> drawArt -> compiled catalog -> dynamic embedded base/mask SVG for buildings; direct PNG for map tiles",
+  "notes": [
+    "hills is an unused art key; Terrain has no hills ID",
+    "gold deposit display is supported, but gold is not generated as a natural deposit",
+    "water has one terrain ID, no saved depth field",
+    "production role badges are baked into many building composites",
+    "five landmark subtype badges already baked; no duplicate runtime subtype badge"
+  ],
+  "mappings": [
+    {
+      "key": "buildings/hq",
+      "recipe": "explicit-pack-mask",
+      "source": "art/map-source/sprites/buildings/headquarters.png",
+      "files": [
+        {
+          "path": "assets/sprites/buildings/hq-neutral.png",
+          "sha256": "48e03ceba7545a4b3b5d37debe89be07f9756fa5195725007ea428daba1c0210",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-0.png",
+          "sha256": "70bd8bdaa681e525c93d6febb5fb0b6d0b5c53860dbcf1d87356cc8292a7ebf3",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-1.png",
+          "sha256": "6f4aa10028119df1bc848765a81d76a2e4cd68d15fa21f42634b381f260aad07",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-2.png",
+          "sha256": "868c4de7679ef3b044910c7d849c81032f7233c714d62f18d6b062d3ba328e9c",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-3.png",
+          "sha256": "d23eb1891eff28a57d0c0e13a32644a4fc0c9872ec10c54032380dcda41bfdfc",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-base.png",
+          "sha256": "a403fde06983ee569ba615cf517844a49a3098fae2db3df965218c8e0c8ca4b2",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/hq-mask.png",
+          "sha256": "d7b569e1fc71e15a4df3770e57e449e2593fd6ac69544940d1036c0c874f68b9",
+          "packagedIdentical": true
+        }
+      ],
+      "decodedTransform": {
+        "recipe": "alpha>100 trim; fit within 225x220; center x=127.5, baseline225; paired mask same transform",
+        "matches": true,
+        "decodedSHA256": "605236d893fa34d8c67401112bc0f21dd3e09fec0cfc54580cf565db5aab0af5"
+      }
+    },
+    {
+      "key": "buildings/lumber",
+      "recipe": "artist-masked-direct",
+      "source": [
+        {
+          "sheet": "buildings",
+          "index": 3,
+          "box": [
+            0.06,
+            0.02,
+            0.88,
+            0.86
+          ],
+          "dye": "roof"
+        }
+      ],
+      "files": [
+        {
+          "path": "assets/sprites/buildings/lumber-neutral.png",
+          "sha256": "ea5a7144c182ddd3fe9fd0af1b54f726349e0f1124b7e2648453edd4ea1b5148",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-0.png",
+          "sha256": "80b11e862160d88b3d81901ee532a6ddfa9e8c60ed1e202aac6b2ea66ca38c36",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-1.png",
+          "sha256": "3c00de4fc07e211942433e01e41cebdbea584d2891372a0b1a195c8bfcc76093",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-2.png",
+          "sha256": "742390f2e998a864b9722de02490c6bd211993b1dec8a8df9a3dd46ce5b997de",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-3.png",
+          "sha256": "b1cc665847a877248584e6ca5174839b35bd042bd9f3820c7b32b983dd292740",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-base.png",
+          "sha256": "f6533225d9fb6b929d3da5bfe103efd3a61b3bf0ee369f0e1728ab921427befc",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/lumber-mask.png",
+          "sha256": "804250115fe7b152836bd45eae78a2d7f17ff20faf84c69468fd877ad5eb2c8a",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "buildings/fishery",
+      "recipe": "explicit-pack-mask",
+      "source": "art/map-source/sprites/buildings/harbor.png",
+      "files": [
+        {
+          "path": "assets/sprites/buildings/fishery-neutral.png",
+          "sha256": "ba27de0e835cf9fa6912044f93b7f92323b7f189f2a880b9b25e9e0e06f4a625",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-0.png",
+          "sha256": "1801ef269c9490e15d1e45c6cab8d8663f7241714b671aa74d45d68c3b1dd360",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-1.png",
+          "sha256": "dbc74cb0c5999936606f12c16634617bbb06725f6bdf716be67d9d57894e899e",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-2.png",
+          "sha256": "ecc8fe08863fc896321bd67cbf224e8ff407dd9fed79ad0720164dad236035a4",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-3.png",
+          "sha256": "0cde97fdb08466d695693168a60e79265b68fb5b41ab23d5e458992414ca9cb1",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-base.png",
+          "sha256": "d284aad8ecb3ab1cabec3a631a5b5e5f0ec76cce54ffbadc965f84701f2c0ded",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/fishery-mask.png",
+          "sha256": "e1446f375414a1409b370a614566742ea2b7bb4ff781b3f2700c553a2320f1ae",
+          "packagedIdentical": true
+        }
+      ],
+      "decodedTransform": {
+        "recipe": "alpha>100 trim; fit within 225x220; center x=127.5, baseline225; paired mask same transform",
+        "matches": true,
+        "decodedSHA256": "c89c6e2ebb45130ca4a74121b16003af56a75ca0b946c82869e955a93b6d581c"
+      }
+    },
+    {
+      "key": "buildings/sawmill",
+      "recipe": "artist-masked-role-composite",
+      "source": [
+        {
+          "sheet": "buildings",
+          "index": 3,
+          "box": [
+            0.06,
+            0.02,
+            0.88,
+            0.86
+          ],
+          "dye": "roof"
+        },
+        {
+          "sheet": "resources",
+          "index": 17,
+          "box": [
+            0.46,
+            0.43,
+            0.48,
+            0.43
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "assets/sprites/buildings/sawmill-neutral.png",
+          "sha256": "ea5a7144c182ddd3fe9fd0af1b54f726349e0f1124b7e2648453edd4ea1b5148",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-0.png",
+          "sha256": "80b11e862160d88b3d81901ee532a6ddfa9e8c60ed1e202aac6b2ea66ca38c36",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-1.png",
+          "sha256": "3c00de4fc07e211942433e01e41cebdbea584d2891372a0b1a195c8bfcc76093",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-2.png",
+          "sha256": "742390f2e998a864b9722de02490c6bd211993b1dec8a8df9a3dd46ce5b997de",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-3.png",
+          "sha256": "b1cc665847a877248584e6ca5174839b35bd042bd9f3820c7b32b983dd292740",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-base.png",
+          "sha256": "f6533225d9fb6b929d3da5bfe103efd3a61b3bf0ee369f0e1728ab921427befc",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/sawmill-mask.png",
+          "sha256": "804250115fe7b152836bd45eae78a2d7f17ff20faf84c69468fd877ad5eb2c8a",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "buildings/shipyard",
+      "recipe": "artist-masked-direct",
+      "source": [
+        {
+          "sheet": "buildings",
+          "index": 12,
+          "box": [
+            0.06,
+            0.02,
+            0.88,
+            0.86
+          ],
+          "dye": "roof"
+        }
+      ],
+      "files": [
+        {
+          "path": "assets/sprites/buildings/shipyard-neutral.png",
+          "sha256": "1d8bff5476ecec8afe8225000215b5a70e890e0ae10c743fbf8e5f0ae318a6f0",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-0.png",
+          "sha256": "7a398f4eada5dd3106e4a8f171cf1f58b9169d8b89d1926fd78b0d7469a33615",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-1.png",
+          "sha256": "984deef297b63c10f3e593e30193a8277c19ee7c3d1b9f4ee0877c3fe376bd30",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-2.png",
+          "sha256": "c58f11f30cc6a02c2e4b01dab36bee0327759eea1cfe3b1d4d37980d390004b6",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-3.png",
+          "sha256": "e4e57e271c7492323bbdb7816f992fb5c0857b1248f097d256ceebdf73a885cd",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-base.png",
+          "sha256": "e92102f4336b5864db3157258ae216db19f3b4a40af8ead2e2995843e32109e6",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/shipyard-mask.png",
+          "sha256": "8387997a61661520b7428ce61cdbd4b5e168d61ca8ad3029b91048f5454b8007",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "buildings/harbor",
+      "recipe": "explicit-pack-mask",
+      "source": "art/map-source/sprites/buildings/harbor.png",
+      "files": [
+        {
+          "path": "assets/sprites/buildings/harbor-neutral.png",
+          "sha256": "ba27de0e835cf9fa6912044f93b7f92323b7f189f2a880b9b25e9e0e06f4a625",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-0.png",
+          "sha256": "1801ef269c9490e15d1e45c6cab8d8663f7241714b671aa74d45d68c3b1dd360",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-1.png",
+          "sha256": "dbc74cb0c5999936606f12c16634617bbb06725f6bdf716be67d9d57894e899e",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-2.png",
+          "sha256": "ecc8fe08863fc896321bd67cbf224e8ff407dd9fed79ad0720164dad236035a4",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-3.png",
+          "sha256": "0cde97fdb08466d695693168a60e79265b68fb5b41ab23d5e458992414ca9cb1",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-base.png",
+          "sha256": "d284aad8ecb3ab1cabec3a631a5b5e5f0ec76cce54ffbadc965f84701f2c0ded",
+          "packagedIdentical": true
+        },
+        {
+          "path": "assets/sprites/buildings/harbor-mask.png",
+          "sha256": "e1446f375414a1409b370a614566742ea2b7bb4ff781b3f2700c553a2320f1ae",
+          "packagedIdentical": true
+        }
+      ],
+      "decodedTransform": {
+        "recipe": "alpha>100 trim; fit within 225x220; center x=127.5, baseline225; paired mask same transform",
+        "matches": true,
+        "decodedSHA256": "c89c6e2ebb45130ca4a74121b16003af56a75ca0b946c82869e955a93b6d581c"
+      }
+    },
+    {
+      "key": "terrain/mountain",
+      "source": "art/map-source/sprites/terrain/mountains.png",
+      "files": [
+        {
+          "path": "assets/sprites/terrain/mountain.png",
+          "sha256": "58291cad173bf3805210497d29b2990ca5ed91ced003d1b1b46c8ea6d5294d27",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "terrain/hills",
+      "source": "art/map-source/sprites/terrain/hills.png",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/hills.png",
+          "sha256": "04be648cc3ce4dd644a77ce1265e6dc2f3ce1429e37bd8e1323824bdc7b36ad1",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/crystals",
+      "source": "art/map-source/sprites/terrain/crystal_deposit.png",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/crystal_deposit.png",
+          "sha256": "8faffd6656daa704dfeb540ccf471a58f0eb2611a4e36a098d6c96fd1dfab938",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/oil",
+      "source": "art/map-source/sprites/terrain/oil_seep.png",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/oil_seep.png",
+          "sha256": "a1c78caea2d626d47887fbc9647ee18caf9d893efe6baead7269e4025db51d47",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/spices",
+      "source": "art/map-source/sprites/terrain/saffron_field.png",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/saffron_field.png",
+          "sha256": "3a5b5993612a7ef4e8759d67306fbccde862a0d52f6d542a466273d9dd307632",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/gold",
+      "source": "art/map-source/sprites/terrain/gold_deposit.png",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/gold_deposit.png",
+          "sha256": "be057cd44ad6af8e0973e47d9fafc3ab64a8c1f0a6747723459c265e6c1df24d",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/herbs",
+      "source": "art/map-source/sprites/terrain/dye_herb_patch.png",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/dye_herb_patch.png",
+          "sha256": "09232417626114f0366220820f422e0788efde5aa7d8e2a63ea9abf3a4b26744",
+          "packagedIdentical": true
+        }
+      ]
+    },
+    {
+      "key": "deposit-tiles/pearls",
+      "source": "art/map-source/sprites/terrain/pearl_bed.png",
+      "files": [
+        {
+          "path": "assets/sprites/map-tiles/pearl_bed.png",
+          "sha256": "9dad8178e81d6b3d964d1a5fcb6f5abd3c67a96be739a60671ae53a9414148aa",
+          "packagedIdentical": true
+        }
+      ]
+    }
+  ]
+}

@@ -1119,10 +1119,13 @@
       "paint": {
         "base": "assets/sprites/buildings/hq-base.png",
         "mask": "assets/sprites/buildings/hq-mask.png",
-        "region": "flag interior only"
+        "region": "supplied flag coverage only",
+        "coverageSource": "art/visual-fixes/masks/headquarters.png",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
       },
-      "recipe": "explicit-pack-mask",
-      "note": "flag interior only",
+      "recipe": "registered-visual-fix-mask",
+      "note": "supplied flag coverage only",
       "layers": [
         {
           "sheet": "buildings",
@@ -1136,7 +1139,12 @@
           "dye": "roof"
         }
       ],
-      "sourcePNG": "art/map-source/sprites/buildings/headquarters.png"
+      "sourcePNG": "art/visual-fixes/sprites/buildings/headquarters.png",
+      "render": {
+        "scale": 0.94,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96875
+      }
     },
     {
       "key": "buildings/lumber",
@@ -1152,10 +1160,13 @@
       "paint": {
         "base": "assets/sprites/buildings/lumber-base.png",
         "mask": "assets/sprites/buildings/lumber-mask.png",
-        "region": "roof/awning/tent"
+        "region": "gray roof only",
+        "coverageSource": "spatial neutral-material region in integrate-visual-fixes.py",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
       },
-      "recipe": "artist-masked-direct",
-      "note": "",
+      "recipe": "registered-visual-fix-mask",
+      "note": "gray roof only",
       "layers": [
         {
           "sheet": "buildings",
@@ -1168,7 +1179,13 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "sourcePNG": "art/visual-fixes/sprites/buildings/sawmill.png",
+      "render": {
+        "scale": 0.68,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
     },
     {
       "key": "buildings/farm",
@@ -1259,10 +1276,13 @@
       "paint": {
         "base": "assets/sprites/buildings/fishery-base.png",
         "mask": "assets/sprites/buildings/fishery-mask.png",
-        "region": "harbor roof; no waves or pearl emblem"
+        "region": "supplied roof coverage only",
+        "coverageSource": "art/visual-fixes/masks/harbor.png",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
       },
-      "recipe": "explicit-pack-mask",
-      "note": "harbor roof; no waves or pearl emblem",
+      "recipe": "registered-visual-fix-mask",
+      "note": "supplied roof coverage only",
       "layers": [
         {
           "sheet": "buildings",
@@ -1286,7 +1306,12 @@
           ]
         }
       ],
-      "sourcePNG": "art/map-source/sprites/buildings/harbor.png"
+      "sourcePNG": "art/visual-fixes/sprites/buildings/harbor.png",
+      "render": {
+        "scale": 0.9,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
     },
     {
       "key": "buildings/weaver",
@@ -1304,8 +1329,8 @@
         "mask": "assets/sprites/buildings/weaver-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color textile identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -1317,16 +1342,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 16,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -1344,10 +1359,13 @@
       "paint": {
         "base": "assets/sprites/buildings/sawmill-base.png",
         "mask": "assets/sprites/buildings/sawmill-mask.png",
-        "region": "roof/awning/tent"
+        "region": "gray roof only",
+        "coverageSource": "spatial neutral-material region in integrate-visual-fixes.py",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color tools identity.",
+      "recipe": "registered-visual-fix-mask",
+      "note": "gray roof only",
       "layers": [
         {
           "sheet": "buildings",
@@ -1370,7 +1388,13 @@
             0.43
           ]
         }
-      ]
+      ],
+      "sourcePNG": "art/visual-fixes/sprites/buildings/sawmill.png",
+      "render": {
+        "scale": 0.68,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
     },
     {
       "key": "buildings/watermill",
@@ -1420,8 +1444,8 @@
         "mask": "assets/sprites/buildings/masonry-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color bricks identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -1433,16 +1457,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 7,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -1494,8 +1508,8 @@
         "mask": "assets/sprites/buildings/toolmaker-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color tools identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -1507,16 +1521,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 17,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -1536,8 +1540,8 @@
         "mask": "assets/sprites/buildings/armory-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color equipment identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -1549,16 +1553,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 20,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -1578,8 +1572,8 @@
         "mask": "assets/sprites/buildings/agriculture-mask.png",
         "region": "corner flag"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color herbs identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -1591,16 +1585,6 @@
             0.86
           ],
           "dye": "base"
-        },
-        {
-          "sheet": "resources",
-          "index": 13,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -1620,8 +1604,8 @@
         "mask": "assets/sprites/buildings/engineering-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color instruments identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -1633,16 +1617,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "actions",
-          "index": 5,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -1662,8 +1636,8 @@
         "mask": "assets/sprites/buildings/training-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color equipment identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -1675,16 +1649,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 20,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -1704,8 +1668,8 @@
         "mask": "assets/sprites/buildings/explorers-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color instruments identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -1717,16 +1681,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "actions",
-          "index": 5,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -1746,8 +1700,8 @@
         "mask": "assets/sprites/buildings/merchants-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color gold identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -1759,16 +1713,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 5,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -1820,8 +1764,8 @@
         "mask": "assets/sprites/buildings/barracks-mask.png",
         "region": "corner flag"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color equipment identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -1833,16 +1777,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 20,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -1956,10 +1890,13 @@
       "paint": {
         "base": "assets/sprites/buildings/shipyard-base.png",
         "mask": "assets/sprites/buildings/shipyard-mask.png",
-        "region": "corner flag"
+        "region": "gray boat only; crane and supports preserved",
+        "coverageSource": "spatial neutral-material region in integrate-visual-fixes.py",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
       },
-      "recipe": "artist-masked-direct",
-      "note": "",
+      "recipe": "registered-visual-fix-mask",
+      "note": "gray boat only; crane and supports preserved",
       "layers": [
         {
           "sheet": "buildings",
@@ -1972,7 +1909,13 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "sourcePNG": "art/visual-fixes/sprites/buildings/shipyard.png",
+      "render": {
+        "scale": 0.9,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
     },
     {
       "key": "buildings/lighthouse",
@@ -2054,8 +1997,8 @@
         "mask": "assets/sprites/buildings/crystalMine-mask.png",
         "region": "corner flag"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color crystals identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2067,16 +2010,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 10,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2096,8 +2029,8 @@
         "mask": "assets/sprites/buildings/oilWell-mask.png",
         "region": "corner flag"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color oil identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2109,16 +2042,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 11,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2138,8 +2061,8 @@
         "mask": "assets/sprites/buildings/spiceGarden-mask.png",
         "region": "corner flag"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color spices identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2151,16 +2074,6 @@
             0.86
           ],
           "dye": "base"
-        },
-        {
-          "sheet": "resources",
-          "index": 12,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2180,8 +2093,8 @@
         "mask": "assets/sprites/buildings/tungstenMine-mask.png",
         "region": "corner flag"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color tungsten identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2193,16 +2106,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 3,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2222,8 +2125,8 @@
         "mask": "assets/sprites/buildings/herbGarden-mask.png",
         "region": "corner flag"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color herbs identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2235,16 +2138,6 @@
             0.86
           ],
           "dye": "base"
-        },
-        {
-          "sheet": "resources",
-          "index": 13,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2264,8 +2157,8 @@
         "mask": "assets/sprites/buildings/pearlCollector-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color pearls identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2277,16 +2170,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 14,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2306,8 +2189,8 @@
         "mask": "assets/sprites/buildings/precision-mask.png",
         "region": "corner flag"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color instruments identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2319,16 +2202,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "actions",
-          "index": 5,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2348,8 +2221,8 @@
         "mask": "assets/sprites/buildings/refinery-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color oil identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2361,16 +2234,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 11,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2390,8 +2253,8 @@
         "mask": "assets/sprites/buildings/luxury-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color luxuries identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2403,16 +2266,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "objects",
-          "index": 5,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2432,8 +2285,8 @@
         "mask": "assets/sprites/buildings/alloyForge-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color alloy identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2445,26 +2298,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 4,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
-        },
-        {
-          "sheet": "resources",
-          "index": 4,
-          "box": [
-            0.48000000000000004,
-            0.56,
-            0.44,
-            0.4
-          ]
         }
       ]
     },
@@ -2516,8 +2349,8 @@
         "mask": "assets/sprites/buildings/jeweler-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color jewelry identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2529,16 +2362,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 22,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2558,8 +2381,8 @@
         "mask": "assets/sprites/buildings/fortification-mask.png",
         "region": "corner flag"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color alloy identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2571,26 +2394,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "resources",
-          "index": 4,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
-        },
-        {
-          "sheet": "resources",
-          "index": 4,
-          "box": [
-            0.48000000000000004,
-            0.56,
-            0.44,
-            0.4
-          ]
         }
       ]
     },
@@ -2610,8 +2413,8 @@
         "mask": "assets/sprites/buildings/exchange-mask.png",
         "region": "roof/awning/tent"
       },
-      "recipe": "artist-masked-role-composite",
-      "note": "Supplied building plus large fixed-color instruments identity.",
+      "recipe": "artist-masked-production-body",
+      "note": "Role badge drawn separately in the map renderer",
       "layers": [
         {
           "sheet": "buildings",
@@ -2623,16 +2426,6 @@
             0.86
           ],
           "dye": "roof"
-        },
-        {
-          "sheet": "actions",
-          "index": 5,
-          "box": [
-            0.46,
-            0.43,
-            0.48,
-            0.43
-          ]
         }
       ]
     },
@@ -2650,10 +2443,13 @@
       "paint": {
         "base": "assets/sprites/buildings/harbor-base.png",
         "mask": "assets/sprites/buildings/harbor-mask.png",
-        "region": "harbor roof"
+        "region": "supplied roof coverage only",
+        "coverageSource": "art/visual-fixes/masks/harbor.png",
+        "registration": "full 256 x 256 source, no trimming",
+        "mode": "source-atop"
       },
-      "recipe": "explicit-pack-mask",
-      "note": "harbor roof",
+      "recipe": "registered-visual-fix-mask",
+      "note": "supplied roof coverage only",
       "layers": [
         {
           "sheet": "buildings",
@@ -2667,7 +2463,12 @@
           "dye": "roof"
         }
       ],
-      "sourcePNG": "art/map-source/sprites/buildings/harbor.png"
+      "sourcePNG": "art/visual-fixes/sprites/buildings/harbor.png",
+      "render": {
+        "scale": 0.9,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
     },
     {
       "key": "buildings/ballista",
@@ -5835,7 +5636,7 @@
       "surface": "transparent-tile",
       "neutral": "assets/sprites/terrain/mountain.png",
       "owners": [],
-      "recipe": "full-pack-tile-no-crop",
+      "recipe": "full-cell-borderless-overlay",
       "note": "",
       "layers": [
         {
@@ -5850,7 +5651,7 @@
           "stretch": true
         }
       ],
-      "sourcePNG": "art/map-source/sprites/terrain/mountains.png"
+      "sourcePNG": "art/visual-fixes/terrain/mountains_overlay.png"
     },
     {
       "key": "terrain/water",

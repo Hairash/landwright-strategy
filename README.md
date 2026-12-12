@@ -2,7 +2,7 @@
 
 Offline Android strategy game with a seeded square map, deterministic combat, fog, human/bot configurations, hot seat, nine short tutorials, autosave, JSON import/export and an offline PWA.
 
-Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.7.0 (14)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
+Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.8.0 (15)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
 
 ## Source repository
 
@@ -68,3 +68,7 @@ Version **3.6.0 (13)** uses a flag-only HQ mask, the wave-free harbor for Fisher
 Bots share an observation-only goal planner, bottleneck-driven production, scored construction sites, real-rules tactical previews and bounded turn execution. Choose Aggressive, Defender, Industrial, Trader or Explorer in each faction’s controller selector. Saved campaigns without a choice receive a deterministic personality. Match rules and costs are unchanged.
 
 See [AI implementation, measurements and reproduction](docs/ai-report.md). The frozen old AI lives only under `scripts/bench-baseline/`; normal games import the new planner. Run `npm run benchmark:ai -- --mode=mixed --seeds=eval-cedar,eval-dune --maps=continental,highlands,archipelago,river --rounds=100` for the evaluation matrix. `npm run benchmark:ai:performance` runs the separate large-map stress scenarios.
+
+## 3.8 borderless terrain and registered building masks
+
+The supplied visual-fixes pack replaces framed map tiles, adds seeded grass variation and continuous water, and confines building ownership tint to explicit surfaces. Small production badges are drawn separately from buildings. See [the audit and verification report](docs/visual-fixes-report.md). Tests run serially to limit memory use on Android. `npm run visual:review` creates offscreen captures using the actual map renderer; these are not device/WebView screenshots.

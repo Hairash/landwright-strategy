@@ -1,69 +1,101 @@
 {
-  "version": 1,
+  "version": 2,
   "items": [
     {
       "key": "terrain/mountain",
       "path": "assets/sprites/terrain/mountain.png",
       "size": 64,
-      "background": "#928b8c",
-      "source": "art/map-source/sprites/terrain/mountains.png",
-      "sha256": "58291cad173bf3805210497d29b2990ca5ed91ced003d1b1b46c8ea6d5294d27"
+      "source": "art/visual-fixes/terrain/mountains_overlay.png",
+      "sha256": "baa1a75071b2d1f83029361e8a13834abeaa2b7b0891d9f31ab10f66b4e8ec60",
+      "composition": "transparent-overlay"
     },
     {
       "key": "terrain/hills",
-      "path": "assets/sprites/map-tiles/hills.png",
+      "path": "assets/sprites/map-tiles/hills_overlay.png",
       "size": 64,
-      "background": "#9b9571",
-      "source": "art/map-source/sprites/terrain/hills.png",
-      "sha256": "04be648cc3ce4dd644a77ce1265e6dc2f3ce1429e37bd8e1323824bdc7b36ad1"
+      "source": "art/visual-fixes/terrain/hills_overlay.png",
+      "sha256": "326d36e6760ed06097cf99be9a1de179b9d2d55d9d0eeda520248bf49bafc210",
+      "composition": "transparent-overlay"
     },
     {
       "key": "deposit-tiles/crystals",
-      "path": "assets/sprites/map-tiles/crystal_deposit.png",
+      "path": "assets/sprites/map-tiles/crystal_deposit_overlay.png",
       "size": 64,
-      "background": "#8e8888",
-      "source": "art/map-source/sprites/terrain/crystal_deposit.png",
-      "sha256": "8faffd6656daa704dfeb540ccf471a58f0eb2611a4e36a098d6c96fd1dfab938"
+      "source": "art/visual-fixes/terrain/crystal_deposit_overlay.png",
+      "sha256": "5b27c55813c84db9a5031aa4860ee9fab4aa3f5402789dd41397c20dd1b18943",
+      "composition": "transparent-overlay"
     },
     {
       "key": "deposit-tiles/oil",
-      "path": "assets/sprites/map-tiles/oil_seep.png",
+      "path": "assets/sprites/map-tiles/oil_seep_overlay.png",
       "size": 64,
-      "background": "#a28770",
-      "source": "art/map-source/sprites/terrain/oil_seep.png",
-      "sha256": "a1c78caea2d626d47887fbc9647ee18caf9d893efe6baead7269e4025db51d47"
+      "source": "art/visual-fixes/terrain/oil_seep_overlay.png",
+      "sha256": "5964de6d3799837ce49fee1e4c8d3c830b0395747a9c663e53f5c946730caffa",
+      "composition": "transparent-overlay"
     },
     {
       "key": "deposit-tiles/spices",
-      "path": "assets/sprites/map-tiles/saffron_field.png",
+      "path": "assets/sprites/map-tiles/saffron_field_overlay.png",
       "size": 64,
-      "background": "#bd9e7b",
-      "source": "art/map-source/sprites/terrain/saffron_field.png",
-      "sha256": "3a5b5993612a7ef4e8759d67306fbccde862a0d52f6d542a466273d9dd307632"
+      "source": "art/visual-fixes/terrain/saffron_field_overlay.png",
+      "sha256": "ca74af783df297cb4bc80c482a6baa25b8a811d75a131df69e4f9973257ea232",
+      "composition": "transparent-overlay"
     },
     {
       "key": "deposit-tiles/gold",
-      "path": "assets/sprites/map-tiles/gold_deposit.png",
+      "path": "assets/sprites/map-tiles/gold_deposit_overlay.png",
       "size": 64,
-      "background": "#8d7f75",
-      "source": "art/map-source/sprites/terrain/gold_deposit.png",
-      "sha256": "be057cd44ad6af8e0973e47d9fafc3ab64a8c1f0a6747723459c265e6c1df24d"
+      "source": "art/visual-fixes/terrain/gold_deposit_overlay.png",
+      "sha256": "b56685d8ed29d1b687f451c16ede2d86148abbb5a5d49502e56a3e36919eb75a",
+      "composition": "transparent-overlay"
     },
     {
       "key": "deposit-tiles/herbs",
-      "path": "assets/sprites/map-tiles/dye_herb_patch.png",
+      "path": "assets/sprites/map-tiles/dye_herb_patch_overlay.png",
       "size": 64,
-      "background": "#999369",
-      "source": "art/map-source/sprites/terrain/dye_herb_patch.png",
-      "sha256": "09232417626114f0366220820f422e0788efde5aa7d8e2a63ea9abf3a4b26744"
+      "source": "art/visual-fixes/terrain/dye_herb_patch_overlay.png",
+      "sha256": "d2f6cd53398f4aefa1c170314c5651fb2a1981a883a82fc66000b46be3f3cf0d",
+      "composition": "transparent-overlay"
     },
     {
       "key": "deposit-tiles/pearls",
-      "path": "assets/sprites/map-tiles/pearl_bed.png",
+      "path": "assets/sprites/map-tiles/pearl_bed_overlay.png",
       "size": 64,
-      "background": "#8a9891",
-      "source": "art/map-source/sprites/terrain/pearl_bed.png",
-      "sha256": "9dad8178e81d6b3d964d1a5fcb6f5abd3c67a96be739a60671ae53a9414148aa"
+      "source": "art/visual-fixes/terrain/pearl_bed_overlay.png",
+      "sha256": "061c0b38135332f3150fad537f8265af63ca4ae3aa7e3c47199ade1569929aa2",
+      "composition": "transparent-overlay"
+    },
+    {
+      "key": "terrain/grassland-0",
+      "path": "assets/sprites/map-tiles/grassland_0.png",
+      "size": 64,
+      "source": "art/visual-fixes/terrain/grassland_0.png",
+      "sha256": "a14d6da9119c6c6c06f6d2b3833c398c3436fc8482ee558f07c54bf9b81158b5",
+      "composition": "opaque-grassland"
+    },
+    {
+      "key": "terrain/grassland-1",
+      "path": "assets/sprites/map-tiles/grassland_1.png",
+      "size": 64,
+      "source": "art/visual-fixes/terrain/grassland_1.png",
+      "sha256": "c3f029c4bd9ec5c5745b5e5474c3f04669e7b0e9a98e88a9a9b06426f410105e",
+      "composition": "opaque-grassland"
+    },
+    {
+      "key": "terrain/grassland-2",
+      "path": "assets/sprites/map-tiles/grassland_2.png",
+      "size": 64,
+      "source": "art/visual-fixes/terrain/grassland_2.png",
+      "sha256": "f88c1a25713ee1841bdbb240d8432eb269767f6c564bba88a03962c5185cfe1d",
+      "composition": "opaque-grassland"
+    },
+    {
+      "key": "terrain/grassland-3",
+      "path": "assets/sprites/map-tiles/grassland_3.png",
+      "size": 64,
+      "source": "art/visual-fixes/terrain/grassland_3.png",
+      "sha256": "bab0518aa2a30e44303f077ca64c38841a35378c7c8ca3325c7f4efb3c908497",
+      "composition": "opaque-grassland"
     }
   ]
 }

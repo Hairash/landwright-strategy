@@ -1,0 +1,145 @@
+{
+  "backend": "Skia Canvas, runtime-selected masked PNGs; not WebView",
+  "stateSHA256": "54740add19dda3d6ef23b9605f43babda8837c06732b2f763d56cf32ac71fd16",
+  "camerasMatch": true,
+  "grassCounts32": [
+    249,
+    243,
+    254,
+    278
+  ],
+  "tint": [
+    {
+      "id": "hq",
+      "colors": [
+        "#62b9e8",
+        "#e97b88"
+      ],
+      "changedPixels": 1868,
+      "changedBounds": [
+        150,
+        30,
+        208,
+        73
+      ],
+      "uncoveredChanges": 0,
+      "darkOutlineChanges": 0,
+      "transparentChanges": 0,
+      "geometry": {
+        "scale": 0.94,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96875
+      }
+    },
+    {
+      "id": "fishery",
+      "colors": [
+        "#62b9e8",
+        "#e97b88"
+      ],
+      "changedPixels": 3972,
+      "changedBounds": [
+        20,
+        53,
+        140,
+        108
+      ],
+      "uncoveredChanges": 0,
+      "darkOutlineChanges": 0,
+      "transparentChanges": 0,
+      "geometry": {
+        "scale": 0.9,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
+    },
+    {
+      "id": "harbor",
+      "colors": [
+        "#62b9e8",
+        "#e97b88"
+      ],
+      "changedPixels": 3972,
+      "changedBounds": [
+        20,
+        53,
+        140,
+        108
+      ],
+      "uncoveredChanges": 0,
+      "darkOutlineChanges": 0,
+      "transparentChanges": 0,
+      "geometry": {
+        "scale": 0.9,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
+    },
+    {
+      "id": "sawmill",
+      "colors": [
+        "#62b9e8",
+        "#e97b88"
+      ],
+      "changedPixels": 9413,
+      "changedBounds": [
+        15,
+        51,
+        247,
+        136
+      ],
+      "uncoveredChanges": 0,
+      "darkOutlineChanges": 0,
+      "transparentChanges": 0,
+      "geometry": {
+        "scale": 0.68,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
+    },
+    {
+      "id": "lumber",
+      "colors": [
+        "#62b9e8",
+        "#e97b88"
+      ],
+      "changedPixels": 9413,
+      "changedBounds": [
+        15,
+        51,
+        247,
+        136
+      ],
+      "uncoveredChanges": 0,
+      "darkOutlineChanges": 0,
+      "transparentChanges": 0,
+      "geometry": {
+        "scale": 0.68,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
+    },
+    {
+      "id": "shipyard",
+      "colors": [
+        "#62b9e8",
+        "#e97b88"
+      ],
+      "changedPixels": 4750,
+      "changedBounds": [
+        83,
+        137,
+        244,
+        217
+      ],
+      "uncoveredChanges": 0,
+      "darkOutlineChanges": 0,
+      "transparentChanges": 0,
+      "geometry": {
+        "scale": 0.9,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
+    }
+  ]
+}

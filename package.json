@@ -1,21 +1,24 @@
 {
   "name": "verdant-frontiers",
-  "version": "3.7.0",
+  "version": "3.8.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "build": "node scripts/build.mjs",
-    "test": "npm run build && node --test tests/*.test.mjs",
+    "test": "npm run build && node --test --test-concurrency=1 tests/*.test.mjs",
     "android": "sh scripts/build-android.sh",
     "simulate": "npm run build && node scripts/simulate-v3.mjs",
     "art:validate": "npm run build && node scripts/validate-art.mjs",
     "art:gallery": "node scripts/gallery-art.mjs",
     "sprites:bake": "node scripts/bake-sprites.mjs",
     "benchmark:ai": "npm run build && node scripts/benchmark-ai.mjs",
-    "benchmark:ai:performance": "npm run build && node scripts/ai-performance.mjs"
+    "benchmark:ai:performance": "npm run build && node scripts/ai-performance.mjs",
+    "visual:review": "npm run build && node scripts/review-visuals.mjs dist after",
+    "visual:pixels": "node scripts/check-visual-pixels.mjs"
   },
   "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
     "fake-indexeddb": "6.2.5",
     "happy-dom": "21.0.4",
     "typescript": "5.9.3"
