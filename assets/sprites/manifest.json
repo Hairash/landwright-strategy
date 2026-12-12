@@ -1201,10 +1201,13 @@
       "paint": {
         "base": "assets/sprites/buildings/farm-base.png",
         "mask": "assets/sprites/buildings/farm-mask.png",
-        "region": "small gray outbuilding only"
+        "region": "gray shed roof only; plow metal stays neutral",
+        "mode": "source-atop",
+        "coverageSource": "explicit roof region in scripts/integrate-farm-images.py",
+        "registration": "source crop [235,565,1072,1102], proportional fit, shared base/mask registration"
       },
-      "recipe": "explicit-pack-mask",
-      "note": "small gray outbuilding only",
+      "recipe": "registered-visual-fix-mask",
+      "note": "Supplied shed and plow; gray roof is the owner region",
       "layers": [
         {
           "sheet": "buildings",
@@ -1228,7 +1231,12 @@
           ]
         }
       ],
-      "sourcePNG": "art/map-source/sprites/buildings/farm.png"
+      "sourcePNG": "art/farm-update/farm.png",
+      "render": {
+        "scale": 0.82,
+        "baseline": 0.88,
+        "sourceBaseline": 0.96484375
+      }
     },
     {
       "key": "buildings/mine",
@@ -5725,8 +5733,8 @@
       "surface": "opaque",
       "neutral": "assets/sprites/terrain/farmland.png",
       "owners": [],
-      "recipe": "cultivated-field-crop",
-      "note": "",
+      "recipe": "supplied-farmland-resize",
+      "note": "Whole supplied wheat terrain; no crop or color grading",
       "layers": [
         {
           "sheet": "buildings",
@@ -5745,7 +5753,8 @@
           ],
           "stretch": true
         }
-      ]
+      ],
+      "sourcePNG": "art/farm-update/farmland.png"
     },
     {
       "key": "deposits/crystals-mountain",
