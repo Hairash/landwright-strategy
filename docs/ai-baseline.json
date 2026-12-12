@@ -1,0 +1,3361 @@
+[
+  {
+    "mode": "baseline",
+    "size": 12,
+    "mapType": "continental",
+    "seed": "tune-ash",
+    "swap": 0,
+    "bots": [
+      "baseline",
+      "baseline"
+    ],
+    "personalities": [
+      "aggressive",
+      "defender"
+    ],
+    "winner": null,
+    "reason": "Turn limit",
+    "round": 81,
+    "elapsedMs": 3582,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 23,
+          "RecruitUnit": 10,
+          "MoveUnit": 29,
+          "EndTurn": 80,
+          "ToggleProduction": 30,
+          "TransformTerrain": 2,
+          "SelectRecruitmentSpawn": 1,
+          "AttackUnit": 2,
+          "TradeResource": 134,
+          "AttackBuilding": 54,
+          "PurchaseTradeLicense": 1
+        },
+        "invalid": 59,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "lumber": 3,
+          "fishery": 2,
+          "mine": 2,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "smelter": 1,
+          "masonry": 1,
+          "toolmaker": 1,
+          "armory": 1,
+          "training": 1,
+          "watermill": 1,
+          "barracks": 1,
+          "workshop": 1,
+          "explorers": 1,
+          "market": 1,
+          "shipyard": 1,
+          "engineering": 1,
+          "merchants": 1
+        },
+        "recruited": {
+          "scout": 3,
+          "fighter": 3,
+          "siege": 2,
+          "transportShip": 1,
+          "warship": 1
+        },
+        "explored": 144,
+        "landmarks": 0,
+        "meanMs": 34,
+        "p95Ms": 53,
+        "maxMs": 58,
+        "stock": {
+          "wood": 299,
+          "food": 55,
+          "ore": 16,
+          "planks": 28,
+          "bricks": 34,
+          "metal": 24,
+          "textile": 18,
+          "tools": 18,
+          "equipment": 13,
+          "gold": 122,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 74,
+          "RecruitUnit": 4,
+          "MoveUnit": 22,
+          "EndTurn": 80,
+          "ToggleProduction": 13
+        },
+        "invalid": 0,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "fishery": 2,
+          "lumber": 3,
+          "mine": 56,
+          "agriculture": 1,
+          "weaver": 1,
+          "smelter": 1,
+          "sawmill": 1,
+          "masonry": 1,
+          "toolmaker": 1,
+          "armory": 1,
+          "watermill": 1,
+          "oilWell": 1,
+          "training": 1,
+          "refinery": 1,
+          "barracks": 1,
+          "engineering": 1
+        },
+        "recruited": {
+          "scout": 2,
+          "fighter": 2
+        },
+        "explored": 140,
+        "landmarks": 0,
+        "meanMs": 11,
+        "p95Ms": 18,
+        "maxMs": 31,
+        "stock": {
+          "wood": 5,
+          "food": 210,
+          "ore": 19,
+          "planks": 4,
+          "bricks": 34,
+          "metal": 24,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 46,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 12,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 26,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 27,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 28,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 29,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 30,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 31,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 32,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 33,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 34,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 35,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 36,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 37,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 38,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 39,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 40,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 41,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 42,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 43,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 44,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 45,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 46,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 47,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 48,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 49,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 50,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 51,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 52,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 53,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 54,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 55,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 56,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 57,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 58,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 59,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 60,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 61,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 62,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 63,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 64,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 65,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 66,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 67,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 68,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 69,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 70,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 71,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 72,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 73,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 74,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 75,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 76,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 77,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 78,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 79,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 80,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 7,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  },
+  {
+    "mode": "baseline",
+    "size": 12,
+    "mapType": "continental",
+    "seed": "tune-birch",
+    "swap": 0,
+    "bots": [
+      "baseline",
+      "baseline"
+    ],
+    "personalities": [
+      "defender",
+      "industrial"
+    ],
+    "winner": null,
+    "reason": "Turn limit",
+    "round": 81,
+    "elapsedMs": 2172,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 22,
+          "RecruitUnit": 3,
+          "MoveUnit": 14,
+          "EndTurn": 80,
+          "ToggleProduction": 10,
+          "TradeResource": 146
+        },
+        "invalid": 1,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "lumber": 3,
+          "fishery": 2,
+          "mine": 2,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "smelter": 1,
+          "masonry": 1,
+          "toolmaker": 1,
+          "armory": 1,
+          "oilWell": 1,
+          "training": 1,
+          "refinery": 1,
+          "barracks": 1,
+          "market": 1,
+          "workshop": 1,
+          "merchants": 1,
+          "engineering": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 2
+        },
+        "explored": 131,
+        "landmarks": 0,
+        "meanMs": 13,
+        "p95Ms": 19,
+        "maxMs": 25,
+        "stock": {
+          "wood": 265,
+          "food": 39,
+          "ore": 16,
+          "planks": 28,
+          "bricks": 34,
+          "metal": 24,
+          "textile": 0,
+          "tools": 18,
+          "equipment": 0,
+          "gold": 140,
+          "crystals": 0,
+          "oil": 51,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 12,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 21,
+          "RecruitUnit": 1,
+          "MoveUnit": 19,
+          "EndTurn": 80,
+          "ToggleProduction": 8,
+          "TradeResource": 158
+        },
+        "invalid": 0,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "fishery": 2,
+          "lumber": 3,
+          "mine": 2,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "smelter": 1,
+          "masonry": 1,
+          "workshop": 1,
+          "armory": 1,
+          "training": 1,
+          "barracks": 1,
+          "market": 1,
+          "watermill": 1,
+          "toolmaker": 1,
+          "merchants": 1,
+          "engineering": 1
+        },
+        "recruited": {
+          "scout": 1
+        },
+        "explored": 130,
+        "landmarks": 0,
+        "meanMs": 14,
+        "p95Ms": 20,
+        "maxMs": 24,
+        "stock": {
+          "wood": 226,
+          "food": 36,
+          "ore": 11,
+          "planks": 30,
+          "bricks": 34,
+          "metal": 24,
+          "textile": 0,
+          "tools": 18,
+          "equipment": 0,
+          "gold": 152,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 4,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 4,
+            "y": 8
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  },
+  {
+    "mode": "baseline",
+    "size": 12,
+    "mapType": "highlands",
+    "seed": "tune-ash",
+    "swap": 0,
+    "bots": [
+      "baseline",
+      "baseline"
+    ],
+    "personalities": [
+      "defender",
+      "industrial"
+    ],
+    "winner": null,
+    "reason": "Turn limit",
+    "round": 81,
+    "elapsedMs": 6713,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 9,
+          "RecruitUnit": 1,
+          "MoveUnit": 11,
+          "EndTurn": 80,
+          "ToggleProduction": 1
+        },
+        "invalid": 575,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "lumber": 3,
+          "fishery": 2,
+          "mine": 1,
+          "agriculture": 1,
+          "watermill": 1,
+          "spiceGarden": 1
+        },
+        "recruited": {
+          "scout": 1
+        },
+        "explored": 137,
+        "landmarks": 0,
+        "meanMs": 62,
+        "p95Ms": 74,
+        "maxMs": 85,
+        "stock": {
+          "wood": 557,
+          "food": 239,
+          "ore": 299,
+          "planks": 28,
+          "bricks": 0,
+          "metal": 0,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 72,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 25,
+          "RecruitUnit": 3,
+          "MoveUnit": 132,
+          "EndTurn": 80,
+          "ToggleProduction": 17,
+          "TransformTerrain": 2,
+          "TradeResource": 144,
+          "PurchaseTradeLicense": 1
+        },
+        "invalid": 0,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "fishery": 2,
+          "lumber": 3,
+          "mine": 2,
+          "agriculture": 1,
+          "weaver": 1,
+          "smelter": 1,
+          "sawmill": 1,
+          "masonry": 1,
+          "watermill": 1,
+          "toolmaker": 1,
+          "armory": 1,
+          "oilWell": 1,
+          "training": 1,
+          "refinery": 1,
+          "barracks": 1,
+          "market": 1,
+          "workshop": 1,
+          "explorers": 1,
+          "merchants": 1,
+          "shipyard": 1,
+          "engineering": 1
+        },
+        "recruited": {
+          "scout": 2,
+          "transportShip": 1
+        },
+        "explored": 140,
+        "landmarks": 0,
+        "meanMs": 22,
+        "p95Ms": 31,
+        "maxMs": 37,
+        "stock": {
+          "wood": 300,
+          "food": 48,
+          "ore": 11,
+          "planks": 28,
+          "bricks": 34,
+          "metal": 24,
+          "textile": 17,
+          "tools": 18,
+          "equipment": 13,
+          "gold": 132,
+          "crystals": 0,
+          "oil": 46,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 12,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 7,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 7,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "sawmill",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 7,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 8,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 8,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 9,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 9,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 9,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 2,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 2,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 2,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 2,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 2,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 2,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 2,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 2,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "luxury",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 4,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  },
+  {
+    "mode": "baseline",
+    "size": 12,
+    "mapType": "highlands",
+    "seed": "tune-birch",
+    "swap": 0,
+    "bots": [
+      "baseline",
+      "baseline"
+    ],
+    "personalities": [
+      "industrial",
+      "trader"
+    ],
+    "winner": null,
+    "reason": "Turn limit",
+    "round": 81,
+    "elapsedMs": 2719,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 23,
+          "RecruitUnit": 5,
+          "MoveUnit": 30,
+          "EndTurn": 80,
+          "ToggleProduction": 19,
+          "AttackUnit": 28,
+          "TradeResource": 134
+        },
+        "invalid": 1,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "lumber": 3,
+          "fishery": 2,
+          "mine": 2,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "smelter": 1,
+          "masonry": 1,
+          "toolmaker": 1,
+          "armory": 1,
+          "oilWell": 1,
+          "training": 1,
+          "refinery": 1,
+          "barracks": 1,
+          "watermill": 1,
+          "workshop": 1,
+          "market": 1,
+          "engineering": 1,
+          "merchants": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 3,
+          "bombardier": 1
+        },
+        "explored": 142,
+        "landmarks": 0,
+        "meanMs": 19,
+        "p95Ms": 29,
+        "maxMs": 31,
+        "stock": {
+          "wood": 264,
+          "food": 41,
+          "ore": 18,
+          "planks": 28,
+          "bricks": 34,
+          "metal": 24,
+          "textile": 0,
+          "tools": 18,
+          "equipment": 0,
+          "gold": 128,
+          "crystals": 0,
+          "oil": 49,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 12,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 23,
+          "RecruitUnit": 18,
+          "MoveUnit": 24,
+          "EndTurn": 80,
+          "ToggleProduction": 15,
+          "TransformTerrain": 1,
+          "TradeResource": 106,
+          "PurchaseTradeLicense": 2
+        },
+        "invalid": 10,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "fishery": 2,
+          "lumber": 3,
+          "mine": 2,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "masonry": 1,
+          "smelter": 1,
+          "armory": 1,
+          "workshop": 1,
+          "training": 1,
+          "barracks": 1,
+          "market": 1,
+          "watermill": 1,
+          "toolmaker": 1,
+          "explorers": 1,
+          "merchants": 1,
+          "shipyard": 1,
+          "engineering": 1
+        },
+        "recruited": {
+          "scout": 2,
+          "transportShip": 1,
+          "siege": 14,
+          "trapper": 1
+        },
+        "explored": 133,
+        "landmarks": 0,
+        "meanMs": 15,
+        "p95Ms": 25,
+        "maxMs": 33,
+        "stock": {
+          "wood": 45,
+          "food": 37,
+          "ore": 4,
+          "planks": 30,
+          "bricks": 34,
+          "metal": 18,
+          "textile": 16,
+          "tools": 18,
+          "equipment": 13,
+          "gold": 54,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 4,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 4,
+            "y": 8
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Cannot terraform deposits or deployables"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Cannot terraform deposits or deployables"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Cannot terraform deposits or deployables"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Cannot terraform deposits or deployables"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Cannot terraform deposits or deployables"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Cannot terraform deposits or deployables"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Cannot terraform deposits or deployables"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Cannot terraform deposits or deployables"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Cannot terraform deposits or deployables"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Cannot terraform deposits or deployables"
+      }
+    ]
+  },
+  {
+    "mode": "baseline",
+    "size": 12,
+    "mapType": "archipelago",
+    "seed": "tune-ash",
+    "swap": 0,
+    "bots": [
+      "baseline",
+      "baseline"
+    ],
+    "personalities": [
+      "industrial",
+      "trader"
+    ],
+    "winner": null,
+    "reason": "Turn limit",
+    "round": 81,
+    "elapsedMs": 981,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 15,
+          "RecruitUnit": 2,
+          "MoveUnit": 20,
+          "EndTurn": 80,
+          "ToggleProduction": 5,
+          "TradeResource": 120
+        },
+        "invalid": 0,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "fishery": 2,
+          "lumber": 2,
+          "mine": 1,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "smelter": 1,
+          "pearlCollector": 1,
+          "training": 1,
+          "barracks": 1,
+          "watermill": 1,
+          "market": 1,
+          "workshop": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "siege": 1
+        },
+        "explored": 51,
+        "landmarks": 0,
+        "meanMs": 6,
+        "p95Ms": 9,
+        "maxMs": 10,
+        "stock": {
+          "wood": 99,
+          "food": 38,
+          "ore": 12,
+          "planks": 28,
+          "bricks": 0,
+          "metal": 24,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 120,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 66,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 14,
+          "RecruitUnit": 1,
+          "MoveUnit": 10,
+          "EndTurn": 80,
+          "TransformTerrain": 1,
+          "ToggleProduction": 5,
+          "TradeResource": 126,
+          "PurchaseTradeLicense": 1
+        },
+        "invalid": 0,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "fishery": 2,
+          "lumber": 2,
+          "mine": 1,
+          "agriculture": 1,
+          "weaver": 1,
+          "smelter": 1,
+          "sawmill": 1,
+          "training": 1,
+          "barracks": 1,
+          "watermill": 1,
+          "market": 1,
+          "workshop": 1
+        },
+        "recruited": {
+          "scout": 1
+        },
+        "explored": 65,
+        "landmarks": 0,
+        "meanMs": 6,
+        "p95Ms": 9,
+        "maxMs": 10,
+        "stock": {
+          "wood": 215,
+          "food": 36,
+          "ore": 11,
+          "planks": 28,
+          "bricks": 0,
+          "metal": 24,
+          "textile": 16,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 120,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": []
+  },
+  {
+    "mode": "baseline",
+    "size": 12,
+    "mapType": "archipelago",
+    "seed": "tune-birch",
+    "swap": 0,
+    "bots": [
+      "baseline",
+      "baseline"
+    ],
+    "personalities": [
+      "trader",
+      "explorer"
+    ],
+    "winner": null,
+    "reason": "Turn limit",
+    "round": 81,
+    "elapsedMs": 704,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 14,
+          "RecruitUnit": 2,
+          "MoveUnit": 20,
+          "EndTurn": 80,
+          "ToggleProduction": 7,
+          "TradeResource": 132
+        },
+        "invalid": 0,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "fishery": 2,
+          "lumber": 2,
+          "mine": 1,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "smelter": 1,
+          "training": 1,
+          "watermill": 1,
+          "barracks": 1,
+          "market": 1,
+          "workshop": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "siege": 1
+        },
+        "explored": 51,
+        "landmarks": 0,
+        "meanMs": 6,
+        "p95Ms": 8,
+        "maxMs": 10,
+        "stock": {
+          "wood": 56,
+          "food": 38,
+          "ore": 14,
+          "planks": 30,
+          "bricks": 0,
+          "metal": 24,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 132,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 12,
+          "RecruitUnit": 2,
+          "MoveUnit": 11,
+          "EndTurn": 80,
+          "ToggleProduction": 4
+        },
+        "invalid": 0,
+        "turns": 80,
+        "goals": {},
+        "built": {
+          "fishery": 2,
+          "lumber": 2,
+          "mine": 1,
+          "agriculture": 1,
+          "workshop": 1,
+          "weaver": 1,
+          "smelter": 1,
+          "sawmill": 1,
+          "spiceGarden": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "siege": 1
+        },
+        "explored": 64,
+        "landmarks": 0,
+        "meanMs": 3,
+        "p95Ms": 5,
+        "maxMs": 8,
+        "stock": {
+          "wood": 323,
+          "food": 230,
+          "ore": 81,
+          "planks": 28,
+          "bricks": 0,
+          "metal": 24,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 63,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": []
+  }
+]

@@ -17,7 +17,7 @@ PY
 javac -source 8 -target 8 -classpath "$platform_jar" -d native/build/classes native/src/app/verdant/frontiers/MainActivity.java
 jar cf native/build/classes.jar -C native/build/classes .
 java -cp "$r8_jar" com.android.tools.r8.D8 --lib "$platform_jar" --min-api 24 --output native/build native/build/classes.jar
-aapt package -f --min-sdk-version 24 --target-sdk-version 35 --version-code 13 --version-name 3.6.0 -M native/AndroidManifest.xml -S native/res -A native/build/assets -I "$platform_jar" -F native/build/unsigned.apk
+aapt package -f --min-sdk-version 24 --target-sdk-version 35 --version-code 14 --version-name 3.7.0 -M native/AndroidManifest.xml -S native/res -A native/build/assets -I "$platform_jar" -F native/build/unsigned.apk
 python - <<'PY'
 from zipfile import ZipFile,ZIP_DEFLATED
 from pathlib import Path

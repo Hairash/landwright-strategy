@@ -1,3 +1,4 @@
+import type {Personality,BotMemory} from '../ai/personality.js';
 import {generateMap} from './world.js';
 import {refreshVision} from './vision.js';
 import {B,U,Stock,Terrain,BuildingType,UnitType,emptyStock,Capability,License,LandmarkType,MapType,Resource,Direction} from '../config/balance.js';
@@ -7,11 +8,11 @@ export interface Deployable{id:number;owner:number;kind:'barricade'|'trap'|'bomb
 export interface Effect{kind:string;tiles:Pos[];damage?:number;recipient?:number;units:Unit[];buildings:Building[];seen:Record<number,Pos[]>}
 export interface Unit{ id:number;owner:number;type:UnitType;hp:number;pos:Pos|null;carrier:number|null;move:number;attacked:boolean;immobilizedUntil?:number;disabledUntil?:number;immuneUntil?:number;reaction?:boolean;facing?:Direction;work?:{terrain:Terrain;remaining:number;target?:Pos;barricade?:number};passengers:number[] }
 export interface Building{id:number;owner:number;type:BuildingType;hp:number;pos:Pos;ready:boolean;enabled:boolean;remembered?:boolean;trade:number;recruited:boolean;reaction?:boolean;healed?:boolean;pending?:{type:UnitType;pos:Pos;blocked:boolean;paidCost?:Partial<Stock>}}
-export interface Config{size:number;seed:string;fog?:boolean;mapType?:MapType;legacy?:boolean;controllers:boolean[];victory:{military:boolean;economic:boolean;territorial:boolean}}
+export interface Config{personalities?:Personality[];size:number;seed:string;fog?:boolean;mapType?:MapType;legacy?:boolean;controllers:boolean[];victory:{military:boolean;economic:boolean;territorial:boolean}}
 export interface CellMemory{deposit?:Resource;deployable?:Deployable;terrain:Terrain;bridge:boolean;building?:Building;landmark?:{pos:Pos;owner:number|null;type?:LandmarkType}}
 export interface Knowledge{visible:boolean[];cells:(CellMemory|null)[];seenUnits:Record<number,string>;knownCaps?:Record<number,Capability[]>;epoch:number;secretEpoch?:number;detected?:number[]}
 export interface CameraView{x:number;y:number;scale:number}
-export interface State{cameraViews?:Record<number,CameraView>;version:1|2|3;deposits?:{pos:Pos;resource:Resource}[];deployables?:Deployable[];turns?:number[];effects?:Effect[];config:Config;terrain:Terrain[];players:Player[];units:Unit[];buildings:Building[];landmarks:{pos:Pos;owner:number|null;type?:LandmarkType;capture?:{unit:number;owner:number}}[];current:number;round:number;roundDone:number[];roundQualified:{economic:number[];territorial:number[]};nextId:number;winner:number|null;reason:string;log:string[];revision:number;bridges:string[];knowledge:Knowledge[];territorialThreshold:number;undo?:{owner:number;before:State};undoReason?:string;lastAction?:{type:string;owner:number;tiles:Pos[];path?:Pos[]};projection?:boolean;observer?:number;metrics?:Record<string,number>}
+export interface State{botMemory?:Record<number,BotMemory>;cameraViews?:Record<number,CameraView>;version:1|2|3;deposits?:{pos:Pos;resource:Resource}[];deployables?:Deployable[];turns?:number[];effects?:Effect[];config:Config;terrain:Terrain[];players:Player[];units:Unit[];buildings:Building[];landmarks:{pos:Pos;owner:number|null;type?:LandmarkType;capture?:{unit:number;owner:number}}[];current:number;round:number;roundDone:number[];roundQualified:{economic:number[];territorial:number[]};nextId:number;winner:number|null;reason:string;log:string[];revision:number;bridges:string[];knowledge:Knowledge[];territorialThreshold:number;undo?:{owner:number;before:State};undoReason?:string;lastAction?:{type:string;owner:number;tiles:Pos[];path?:Pos[]};projection?:boolean;observer?:number;metrics?:Record<string,number>}
 export const same=(a:Pos,b:Pos)=>a.x===b.x&&a.y===b.y;
 export const distance=(a:Pos,b:Pos)=>Math.abs(a.x-b.x)+Math.abs(a.y-b.y);
 export const key=(p:Pos)=>`${p.x},${p.y}`;

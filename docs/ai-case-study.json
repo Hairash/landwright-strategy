@@ -1,0 +1,6619 @@
+[
+  {
+    "mode": "mixed",
+    "size": 12,
+    "mapType": "river",
+    "seed": "holdout-spruce",
+    "swap": 0,
+    "bots": [
+      "new",
+      "baseline"
+    ],
+    "personalities": [
+      "trader",
+      "trader"
+    ],
+    "winner": 0,
+    "reason": "Territorial victory",
+    "round": 30,
+    "elapsedMs": 2308,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 21,
+          "MoveUnit": 96,
+          "EndTurn": 29,
+          "RecruitUnit": 9,
+          "TradeResource": 49,
+          "TransformTerrain": 1,
+          "ToggleProduction": 10,
+          "PurchaseTradeLicense": 2
+        },
+        "invalid": 0,
+        "turns": 29,
+        "goals": {
+          "territory": 216,
+          "monument": 1
+        },
+        "built": {
+          "lumber": 4,
+          "mine": 3,
+          "fishery": 2,
+          "agriculture": 1,
+          "sawmill": 1,
+          "market": 1,
+          "weaver": 1,
+          "toolmaker": 1,
+          "smelter": 1,
+          "explorers": 1,
+          "barracks": 1,
+          "shipyard": 1,
+          "training": 1,
+          "masonry": 1,
+          "armory": 1
+        },
+        "recruited": {
+          "scout": 3,
+          "fighter": 4,
+          "transportShip": 1,
+          "warship": 1
+        },
+        "explored": 133,
+        "landmarks": 2,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 8
+          },
+          {
+            "cap": "explorers",
+            "round": 17
+          },
+          {
+            "cap": "walls",
+            "round": 17
+          },
+          {
+            "cap": "naval",
+            "round": 20
+          },
+          {
+            "cap": "training",
+            "round": 22
+          }
+        ],
+        "lateP95Ms": 0,
+        "meanMs": 60,
+        "p95Ms": 128,
+        "maxMs": 161,
+        "stock": {
+          "wood": 35,
+          "food": 18,
+          "ore": 28,
+          "planks": 2,
+          "bricks": 6,
+          "metal": 4,
+          "textile": 3,
+          "tools": 4,
+          "equipment": 1,
+          "gold": 24,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 14,
+          "RecruitUnit": 4,
+          "MoveUnit": 17,
+          "EndTurn": 29,
+          "TransformTerrain": 2,
+          "ToggleProduction": 10
+        },
+        "invalid": 18,
+        "turns": 29,
+        "goals": {},
+        "built": {
+          "fishery": 2,
+          "lumber": 2,
+          "mine": 1,
+          "agriculture": 1,
+          "weaver": 1,
+          "smelter": 1,
+          "sawmill": 1,
+          "watermill": 1,
+          "training": 1,
+          "barracks": 1,
+          "shipyard": 1,
+          "toolmaker": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 2,
+          "transportShip": 1
+        },
+        "explored": 54,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 9
+          },
+          {
+            "cap": "training",
+            "round": 18
+          },
+          {
+            "cap": "walls",
+            "round": 20
+          },
+          {
+            "cap": "naval",
+            "round": 23
+          }
+        ],
+        "lateP95Ms": 0,
+        "meanMs": 19,
+        "p95Ms": 42,
+        "maxMs": 44,
+        "stock": {
+          "wood": 17,
+          "food": 61,
+          "ore": 1,
+          "planks": 8,
+          "bricks": 0,
+          "metal": 9,
+          "textile": 24,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 1,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 1,
+            "y": 2
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "since": 1,
+          "progress": 27,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable lumber for territory"
+      },
+      {
+        "round": 1,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "since": 1,
+          "progress": 30,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable mine for territory"
+      },
+      {
+        "round": 1,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 10,
+            "y": 8
+          }
+        }
+      },
+      {
+        "round": 1,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 8,
+            "y": 8
+          }
+        }
+      },
+      {
+        "round": 3,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 1,
+            "y": 1
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "since": 1,
+          "progress": 53,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable lumber for territory"
+      },
+      {
+        "round": 3,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 7,
+            "y": 7
+          }
+        }
+      },
+      {
+        "round": 4,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 7,
+            "y": 0
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 1,
+          "progress": 68,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable fishery for territory"
+      },
+      {
+        "round": 5,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 5,
+            "y": 1
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 1,
+          "progress": 76,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable fishery for territory"
+      },
+      {
+        "round": 5,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 7,
+            "y": 11
+          }
+        }
+      },
+      {
+        "round": 6,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 8,
+            "y": 3
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 1,
+          "progress": 86,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable lumber for territory"
+      },
+      {
+        "round": 6,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        }
+      },
+      {
+        "round": 7,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "agriculture",
+          "pos": {
+            "x": 2,
+            "y": 4
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 1,
+          "progress": 100,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable agriculture for territory"
+      },
+      {
+        "round": 8,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "sawmill",
+          "pos": {
+            "x": 1,
+            "y": 4
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 1,
+          "progress": 108,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable sawmill for territory"
+      },
+      {
+        "round": 8,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "agriculture",
+          "pos": {
+            "x": 10,
+            "y": 10
+          }
+        }
+      },
+      {
+        "round": 9,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 1,
+            "y": 7
+          }
+        },
+        "goal": {
+          "kind": "monument",
+          "since": 9,
+          "progress": 113,
+          "stalled": 0,
+          "reason": "Stalled territorial/attack route; diversify into a monument"
+        },
+        "reason": "Enable market for monument"
+      },
+      {
+        "round": 9,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 9,
+            "y": 11
+          }
+        }
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 118,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 118,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 118,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 2,
+            "y": 7
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 118,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable weaver for territory"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 123,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 123,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 8,
+            "y": 1
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 123,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable lumber for territory"
+      },
+      {
+        "round": 11,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        }
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 129,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 1,
+            "y": 9
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 129,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable toolmaker for territory"
+      },
+      {
+        "round": 12,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "sawmill",
+          "pos": {
+            "x": 10,
+            "y": 6
+          }
+        }
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 136,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 136,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 1,
+            "y": 5
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 136,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable smelter for territory"
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "textile",
+          "direction": "buy"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 139,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Buy concrete shortfall: textile"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 150,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 4,
+            "y": 4
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 156,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable mine for territory"
+      },
+      {
+        "round": 14,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 159,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 159,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 159,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 15,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "watermill",
+          "pos": {
+            "x": 11,
+            "y": 8
+          }
+        }
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 160,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 160,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 160,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "explorers",
+          "pos": {
+            "x": 3,
+            "y": 8
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 160,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable explorers for territory"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 3,
+            "y": 0
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 166,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable barracks for territory"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 169,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 169,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "metal",
+          "direction": "buy"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 169,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Buy concrete shortfall: metal"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 11,
+            "y": 7
+          }
+        }
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 171,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "metal",
+          "direction": "buy"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 9,
+          "progress": 171,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Buy concrete shortfall: metal"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 272,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 272,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "shipyard",
+          "pos": {
+            "x": 6,
+            "y": 4
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 272,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable shipyard for territory"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 11,
+            "y": 11
+          }
+        }
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 276,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 276,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "metal",
+          "direction": "buy"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 276,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Buy concrete shortfall: metal"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 276,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 276,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 276,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 4,
+            "y": 6
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 276,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable training for territory"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 279,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 279,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "shipyard",
+          "pos": {
+            "x": 7,
+            "y": 10
+          }
+        }
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 280,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 280,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 280,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 10,
+            "y": 3
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 281,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable masonry for territory"
+      },
+      {
+        "round": 23,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 3,
+            "y": 4
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 284,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable mine for territory"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 8,
+            "y": 7
+          }
+        }
+      },
+      {
+        "round": 24,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 392,
+          "stalled": 0,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 24,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 392,
+          "stalled": 0,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 25,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 392,
+          "stalled": 1,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 25,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 2,
+            "y": 5
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 393,
+          "stalled": 1,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Enable armory for territory"
+      },
+      {
+        "round": 25,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "textile",
+          "direction": "buy"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 396,
+          "stalled": 1,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Buy concrete shortfall: textile"
+      },
+      {
+        "round": 25,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 26,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 399,
+          "stalled": 0,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 26,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 399,
+          "stalled": 0,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 26,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 27,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 408,
+          "stalled": 1,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 27,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 408,
+          "stalled": 1,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 27,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 408,
+          "stalled": 1,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 28,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 408,
+          "stalled": 2,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 28,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 408,
+          "stalled": 2,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 28,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 408,
+          "stalled": 2,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 28,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 28,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "explorers",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 29,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "textile",
+          "direction": "buy"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 409,
+          "stalled": 0,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Buy concrete shortfall: textile"
+      },
+      {
+        "round": 29,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "textile",
+          "direction": "buy"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 409,
+          "stalled": 0,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Buy concrete shortfall: textile"
+      },
+      {
+        "round": 29,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 21,
+          "resource": "textile",
+          "direction": "buy"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 10,
+            "y": 1
+          },
+          "since": 9,
+          "progress": 409,
+          "stalled": 0,
+          "reason": "Hold landmark majority through the victory timer"
+        },
+        "reason": "Buy concrete shortfall: textile"
+      },
+      {
+        "round": 29,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 29,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "explorers",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  },
+  {
+    "mode": "mixed",
+    "size": 12,
+    "mapType": "river",
+    "seed": "holdout-spruce",
+    "swap": 1,
+    "bots": [
+      "baseline",
+      "new"
+    ],
+    "personalities": [
+      "trader",
+      "trader"
+    ],
+    "winner": null,
+    "reason": "Turn limit",
+    "round": 101,
+    "elapsedMs": 4344,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 19,
+          "RecruitUnit": 4,
+          "MoveUnit": 15,
+          "EndTurn": 100,
+          "ToggleProduction": 8,
+          "TradeResource": 221
+        },
+        "invalid": 0,
+        "turns": 100,
+        "goals": {},
+        "built": {
+          "fishery": 2,
+          "lumber": 3,
+          "mine": 2,
+          "agriculture": 1,
+          "farm": 1,
+          "weaver": 1,
+          "smelter": 1,
+          "sawmill": 1,
+          "oilWell": 1,
+          "training": 1,
+          "refinery": 1,
+          "watermill": 1,
+          "barracks": 1,
+          "workshop": 1,
+          "market": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "bombardier": 1,
+          "fighter": 1,
+          "siege": 1
+        },
+        "explored": 101,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 8
+          },
+          {
+            "cap": "training",
+            "round": 16
+          },
+          {
+            "cap": "demolition",
+            "round": 17
+          },
+          {
+            "cap": "walls",
+            "round": 19
+          }
+        ],
+        "lateP95Ms": 33,
+        "meanMs": 22,
+        "p95Ms": 33,
+        "maxMs": 42,
+        "stock": {
+          "wood": 586,
+          "food": 40,
+          "ore": 17,
+          "planks": 30,
+          "bricks": 0,
+          "metal": 24,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 221,
+          "crystals": 0,
+          "oil": 71,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 12,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 15,
+          "RecruitUnit": 6,
+          "MoveUnit": 35,
+          "EndTurn": 100,
+          "ToggleProduction": 24,
+          "TransformTerrain": 2,
+          "TradeResource": 80
+        },
+        "invalid": 18,
+        "turns": 100,
+        "goals": {
+          "territory": 259,
+          "monument": 3
+        },
+        "built": {
+          "mine": 1,
+          "lumber": 2,
+          "agriculture": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "spiceGarden": 1,
+          "toolmaker": 1,
+          "smelter": 1,
+          "explorers": 1,
+          "market": 1,
+          "fishery": 1,
+          "barracks": 1,
+          "training": 1,
+          "masonry": 1
+        },
+        "recruited": {
+          "scout": 3,
+          "fighter": 3
+        },
+        "explored": 111,
+        "landmarks": 1,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 5
+          },
+          {
+            "cap": "explorers",
+            "round": 20
+          },
+          {
+            "cap": "walls",
+            "round": 26
+          },
+          {
+            "cap": "training",
+            "round": 30
+          }
+        ],
+        "lateP95Ms": 33,
+        "meanMs": 21,
+        "p95Ms": 34,
+        "maxMs": 314,
+        "stock": {
+          "wood": 266,
+          "food": 185,
+          "ore": 104,
+          "planks": 10,
+          "bricks": 6,
+          "metal": 8,
+          "textile": 168,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 80,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 89,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 1,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 3,
+            "y": 2
+          }
+        }
+      },
+      {
+        "round": 1,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 4,
+            "y": 1
+          }
+        }
+      },
+      {
+        "round": 1,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 8,
+            "y": 7
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "since": 1,
+          "progress": 27,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable mine for territory"
+      },
+      {
+        "round": 2,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 7,
+            "y": 7
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "since": 1,
+          "progress": 45,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable lumber for territory"
+      },
+      {
+        "round": 4,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 8,
+            "y": 3
+          }
+        }
+      },
+      {
+        "round": 4,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "agriculture",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "since": 1,
+          "progress": 67,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable agriculture for territory"
+      },
+      {
+        "round": 5,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 1,
+            "y": 1
+          }
+        }
+      },
+      {
+        "round": 5,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 9,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 5,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 10,
+            "y": 3
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 6,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 4,
+            "y": 4
+          }
+        }
+      },
+      {
+        "round": 6,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "sawmill",
+          "pos": {
+            "x": 10,
+            "y": 6
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 1,
+          "progress": 83,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable sawmill for territory"
+      },
+      {
+        "round": 7,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "agriculture",
+          "pos": {
+            "x": 1,
+            "y": 3
+          }
+        }
+      },
+      {
+        "round": 8,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "farm",
+          "pos": {
+            "x": 2,
+            "y": 4
+          }
+        }
+      },
+      {
+        "round": 8,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 10,
+            "y": 10
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 1,
+          "progress": 103,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable weaver for territory"
+      },
+      {
+        "round": 9,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 3,
+            "y": 3
+          }
+        }
+      },
+      {
+        "round": 10,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 3,
+            "y": 1
+          }
+        }
+      },
+      {
+        "round": 10,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 11,
+            "y": 3
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 1,
+          "progress": 109,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable lumber for territory"
+      },
+      {
+        "round": 11,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 2,
+            "y": 5
+          }
+        }
+      },
+      {
+        "round": 11,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "spiceGarden",
+          "pos": {
+            "x": 10,
+            "y": 5
+          }
+        },
+        "goal": {
+          "kind": "monument",
+          "since": 11,
+          "progress": 117,
+          "stalled": 0,
+          "reason": "Stalled territorial/attack route; diversify into a monument"
+        },
+        "reason": "Enable spiceGarden for monument"
+      },
+      {
+        "round": 12,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "sawmill",
+          "pos": {
+            "x": 1,
+            "y": 4
+          }
+        }
+      },
+      {
+        "round": 13,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 1,
+            "y": 2
+          }
+        }
+      },
+      {
+        "round": 13,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 8,
+            "y": 11
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 11,
+          "progress": 122,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable toolmaker for territory"
+      },
+      {
+        "round": 14,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "oilWell",
+          "pos": {
+            "x": 5,
+            "y": 3
+          }
+        }
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 2,
+            "y": 1
+          }
+        }
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "refinery",
+          "pos": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 10,
+            "y": 7
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 11,
+          "progress": 125,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable smelter for territory"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "watermill",
+          "pos": {
+            "x": 5,
+            "y": 0
+          }
+        }
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 3,
+            "y": 0
+          }
+        }
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 0,
+            "y": 3
+          }
+        }
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "explorers",
+          "pos": {
+            "x": 5,
+            "y": 7
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 128,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable explorers for territory"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 0,
+            "y": 5
+          }
+        }
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 22,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "market",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 233,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable market for territory"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 236,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 236,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 236,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 11,
+            "y": 10
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 236,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable fishery for territory"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 239,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 25,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 25,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 239,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 25,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 11,
+            "y": 11
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 239,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable barracks for territory"
+      },
+      {
+        "round": 26,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 26,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 242,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 28,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 29,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 29,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 3,
+            "y": 7
+          }
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 244,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Enable training for territory"
+      },
+      {
+        "round": 30,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 30,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 2,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 31,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 31,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 31,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 32,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 32,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 32,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 33,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 33,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 33,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 33,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 33,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 34,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 34,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 34,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 34,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 35,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 35,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 35,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 35,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 35,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 35,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 35,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 2,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 36,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 36,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 36,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 36,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 36,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 37,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 37,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 37,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 37,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 37,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 37,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 17,
+          "progress": 255,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 38,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 38,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 38,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 38,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "masonry",
+          "pos": {
+            "x": 1,
+            "y": 7
+          }
+        },
+        "goal": {
+          "kind": "monument",
+          "since": 38,
+          "progress": 255,
+          "stalled": 0,
+          "reason": "Stalled territorial/attack route; diversify into a monument"
+        },
+        "reason": "Enable masonry for monument"
+      },
+      {
+        "round": 38,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 258,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 38,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 258,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 39,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 39,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 39,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 39,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 39,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 40,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 40,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 40,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 40,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 40,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 40,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 2,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 41,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 41,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 41,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 41,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 41,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 41,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 42,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 42,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 42,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 42,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 42,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 43,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 43,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 43,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 43,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 43,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 43,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 44,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 44,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 44,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 44,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 44,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 44,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 38,
+          "progress": 265,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 45,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 45,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 45,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 45,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 45,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 45,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 46,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 46,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 46,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 46,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 46,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 46,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 47,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 47,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 47,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 47,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 47,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 47,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 48,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 48,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 48,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 48,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 48,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 48,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 49,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 49,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 49,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 49,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 49,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 49,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 50,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 50,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 50,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 50,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 50,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 50,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 45,
+          "progress": 265,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 51,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 51,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 51,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 51,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 51,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 51,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 52,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 52,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 52,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 52,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 52,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 52,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 53,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 53,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 53,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 53,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 53,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 53,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 54,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 54,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 54,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 54,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 54,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 54,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 55,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 55,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 55,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 55,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 55,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 55,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 4,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 56,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 56,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 56,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 56,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 56,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 56,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 51,
+          "progress": 265,
+          "stalled": 5,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 57,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 57,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 57,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 57,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 57,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 57,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 57,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 57,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 57,
+          "progress": 265,
+          "stalled": 0,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 58,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 58,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 58,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 58,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 57,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 58,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 57,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 58,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "ore"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 57,
+          "progress": 265,
+          "stalled": 1,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus ore"
+      },
+      {
+        "round": 59,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 59,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 59,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 59,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 57,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 59,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 57,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 59,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "food"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 57,
+          "progress": 265,
+          "stalled": 2,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus food"
+      },
+      {
+        "round": 60,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 60,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 60,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 60,
+        "owner": 1,
+        "command": {
+          "type": "TradeResource",
+          "id": 39,
+          "resource": "wood"
+        },
+        "goal": {
+          "kind": "territory",
+          "target": {
+            "x": 5,
+            "y": 5
+          },
+          "since": 57,
+          "progress": 265,
+          "stalled": 3,
+          "reason": "Secure a landmark majority with guild scouts"
+        },
+        "reason": "Sell surplus wood"
+      },
+      {
+        "round": 61,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 61,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 61,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 62,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 62,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 62,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 63,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 63,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 63,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 64,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 64,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 64,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 65,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 65,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 65,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 66,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 66,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 66,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 67,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 67,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 67,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 68,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 68,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 68,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 69,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 69,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 69,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 70,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 70,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 70,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 71,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 71,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 71,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 72,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 72,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 72,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 73,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 73,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 73,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 74,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 74,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 74,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 75,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 75,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 75,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 76,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 76,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 76,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 77,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 77,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 77,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 78,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 78,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 78,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 79,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 79,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 79,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 80,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 80,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 80,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 81,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 81,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 81,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 82,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 82,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 82,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 83,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 83,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 83,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 84,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 84,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 84,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 85,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 85,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 85,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 86,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 86,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 86,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 87,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 87,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 87,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 88,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 88,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 88,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 89,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 89,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 89,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 90,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 90,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 90,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 91,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 91,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 91,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 92,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 92,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 92,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 93,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 93,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 93,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 94,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 94,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 94,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 95,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 95,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 95,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 96,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 96,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 96,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 97,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 97,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 97,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 98,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 98,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 98,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      },
+      {
+        "round": 99,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 99,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 99,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "food"
+        }
+      },
+      {
+        "round": 100,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 100,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "ore"
+        }
+      },
+      {
+        "round": 100,
+        "owner": 0,
+        "command": {
+          "type": "TradeResource",
+          "id": 35,
+          "resource": "wood"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,1909 @@
+[
+  {
+    "mode": "self",
+    "size": 12,
+    "mapType": "continental",
+    "seed": "league-elm",
+    "swap": 0,
+    "bots": [
+      "new",
+      "new"
+    ],
+    "personalities": [
+      "aggressive",
+      "defender"
+    ],
+    "winner": 1,
+    "reason": "Territorial victory",
+    "round": 57,
+    "elapsedMs": 5023,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 15,
+          "MoveUnit": 289,
+          "EndTurn": 56,
+          "RecruitUnit": 17,
+          "TransformTerrain": 3,
+          "ToggleProduction": 9,
+          "AttackUnit": 26,
+          "TradeResource": 53,
+          "PurchaseTradeLicense": 1,
+          "AttackBuilding": 1
+        },
+        "invalid": 1,
+        "turns": 56,
+        "goals": {
+          "territory": 212,
+          "monument": 1,
+          "survive": 257
+        },
+        "built": {
+          "mine": 1,
+          "lumber": 2,
+          "fishery": 2,
+          "farm": 1,
+          "workshop": 1,
+          "agriculture": 1,
+          "barracks": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "market": 1,
+          "smelter": 1,
+          "training": 1,
+          "toolmaker": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 13,
+          "worker": 1,
+          "siege": 2
+        },
+        "explored": 120,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 12
+          },
+          {
+            "cap": "walls",
+            "round": 16
+          },
+          {
+            "cap": "training",
+            "round": 29
+          }
+        ],
+        "lateP95Ms": 95,
+        "meanMs": 48,
+        "p95Ms": 93,
+        "maxMs": 117,
+        "stock": {
+          "wood": 24,
+          "food": 23,
+          "ore": 24,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 18,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 44,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 16,
+          "RecruitUnit": 23,
+          "MoveUnit": 292,
+          "EndTurn": 56,
+          "TransformTerrain": 1,
+          "ToggleProduction": 7,
+          "AttackUnit": 9
+        },
+        "invalid": 0,
+        "turns": 56,
+        "goals": {
+          "territory": 337,
+          "monument": 3,
+          "survive": 64
+        },
+        "built": {
+          "mine": 2,
+          "lumber": 3,
+          "agriculture": 1,
+          "sawmill": 1,
+          "fishery": 3,
+          "weaver": 1,
+          "smelter": 1,
+          "toolmaker": 1,
+          "explorers": 1,
+          "barracks": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 11,
+          "fighter": 11,
+          "worker": 1
+        },
+        "explored": 142,
+        "landmarks": 2,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 5
+          },
+          {
+            "cap": "explorers",
+            "round": 16
+          },
+          {
+            "cap": "walls",
+            "round": 17
+          },
+          {
+            "cap": "training",
+            "round": 19
+          }
+        ],
+        "lateP95Ms": 79,
+        "meanMs": 41,
+        "p95Ms": 79,
+        "maxMs": 94,
+        "stock": {
+          "wood": 346,
+          "food": 82,
+          "ore": 170,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 41,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 35,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 3,
+            "y": 7
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  },
+  {
+    "mode": "self",
+    "size": 12,
+    "mapType": "continental",
+    "seed": "league-elm",
+    "swap": 1,
+    "bots": [
+      "new",
+      "new"
+    ],
+    "personalities": [
+      "defender",
+      "aggressive"
+    ],
+    "winner": 0,
+    "reason": "Territorial victory",
+    "round": 46,
+    "elapsedMs": 3872,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 18,
+          "MoveUnit": 206,
+          "EndTurn": 45,
+          "RecruitUnit": 15,
+          "TransformTerrain": 3,
+          "ToggleProduction": 15,
+          "AttackUnit": 32,
+          "SelectRecruitmentSpawn": 1
+        },
+        "invalid": 0,
+        "turns": 45,
+        "goals": {
+          "territory": 186,
+          "monument": 1,
+          "survive": 148
+        },
+        "built": {
+          "lumber": 5,
+          "mine": 1,
+          "farm": 1,
+          "fishery": 3,
+          "barracks": 1,
+          "agriculture": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "smelter": 1,
+          "toolmaker": 1,
+          "training": 1,
+          "explorers": 1
+        },
+        "recruited": {
+          "scout": 5,
+          "fighter": 9,
+          "worker": 1
+        },
+        "explored": 135,
+        "landmarks": 2,
+        "unlocks": [
+          {
+            "cap": "walls",
+            "round": 8
+          },
+          {
+            "cap": "agriculture",
+            "round": 9
+          },
+          {
+            "cap": "training",
+            "round": 24
+          },
+          {
+            "cap": "explorers",
+            "round": 27
+          }
+        ],
+        "lateP95Ms": 108,
+        "meanMs": 40,
+        "p95Ms": 97,
+        "maxMs": 108,
+        "stock": {
+          "wood": 76,
+          "food": 22,
+          "ore": 62,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 22,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 14,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 20,
+          "RecruitUnit": 25,
+          "MoveUnit": 230,
+          "EndTurn": 45,
+          "ToggleProduction": 7,
+          "AttackUnit": 14,
+          "TransformTerrain": 2,
+          "TradeResource": 43,
+          "AttackBuilding": 12
+        },
+        "invalid": 0,
+        "turns": 45,
+        "goals": {
+          "territory": 41,
+          "monument": 1,
+          "attack": 333,
+          "survive": 23
+        },
+        "built": {
+          "mine": 3,
+          "lumber": 4,
+          "agriculture": 1,
+          "sawmill": 1,
+          "barracks": 1,
+          "fishery": 3,
+          "workshop": 1,
+          "smelter": 1,
+          "weaver": 1,
+          "market": 1,
+          "toolmaker": 1,
+          "training": 1,
+          "explorers": 1
+        },
+        "recruited": {
+          "scout": 9,
+          "fighter": 5,
+          "siege": 11
+        },
+        "explored": 143,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 5
+          },
+          {
+            "cap": "walls",
+            "round": 9
+          },
+          {
+            "cap": "training",
+            "round": 27
+          },
+          {
+            "cap": "explorers",
+            "round": 28
+          }
+        ],
+        "lateP95Ms": 101,
+        "meanMs": 46,
+        "p95Ms": 80,
+        "maxMs": 101,
+        "stock": {
+          "wood": 24,
+          "food": 4,
+          "ore": 42,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 32,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 43,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": []
+  },
+  {
+    "mode": "self",
+    "size": 12,
+    "mapType": "highlands",
+    "seed": "league-elm",
+    "swap": 0,
+    "bots": [
+      "new",
+      "new"
+    ],
+    "personalities": [
+      "defender",
+      "industrial"
+    ],
+    "winner": 1,
+    "reason": "Territorial victory",
+    "round": 40,
+    "elapsedMs": 2831,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 15,
+          "MoveUnit": 134,
+          "EndTurn": 39,
+          "RecruitUnit": 12,
+          "TransformTerrain": 1,
+          "ToggleProduction": 11,
+          "AttackUnit": 20,
+          "TradeResource": 30,
+          "PurchaseTradeLicense": 1
+        },
+        "invalid": 1,
+        "turns": 39,
+        "goals": {
+          "territory": 189,
+          "monument": 1,
+          "survive": 73
+        },
+        "built": {
+          "lumber": 2,
+          "mine": 2,
+          "farm": 1,
+          "fishery": 2,
+          "barracks": 1,
+          "agriculture": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "toolmaker": 1,
+          "smelter": 1,
+          "market": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 2,
+          "fighter": 10
+        },
+        "explored": 109,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "walls",
+            "round": 8
+          },
+          {
+            "cap": "agriculture",
+            "round": 9
+          },
+          {
+            "cap": "training",
+            "round": 25
+          }
+        ],
+        "lateP95Ms": 88,
+        "meanMs": 33,
+        "p95Ms": 74,
+        "maxMs": 88,
+        "stock": {
+          "wood": 26,
+          "food": 6,
+          "ore": 16,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 4,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 12,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 17,
+          "RecruitUnit": 16,
+          "MoveUnit": 196,
+          "EndTurn": 39,
+          "ToggleProduction": 7,
+          "TransformTerrain": 2,
+          "AttackUnit": 9
+        },
+        "invalid": 0,
+        "turns": 39,
+        "goals": {
+          "territory": 255,
+          "monument": 1,
+          "survive": 30
+        },
+        "built": {
+          "mine": 2,
+          "lumber": 4,
+          "agriculture": 1,
+          "sawmill": 1,
+          "smelter": 1,
+          "weaver": 1,
+          "toolmaker": 1,
+          "fishery": 3,
+          "barracks": 1,
+          "explorers": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 8,
+          "fighter": 8
+        },
+        "explored": 144,
+        "landmarks": 2,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 5
+          },
+          {
+            "cap": "walls",
+            "round": 16
+          },
+          {
+            "cap": "explorers",
+            "round": 17
+          },
+          {
+            "cap": "training",
+            "round": 22
+          }
+        ],
+        "lateP95Ms": 99,
+        "meanMs": 39,
+        "p95Ms": 91,
+        "maxMs": 99,
+        "stock": {
+          "wood": 242,
+          "food": 26,
+          "ore": 148,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 46,
+          "tools": 5,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 35,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "explorers",
+          "pos": {
+            "x": 2,
+            "y": 8
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  },
+  {
+    "mode": "self",
+    "size": 12,
+    "mapType": "highlands",
+    "seed": "league-elm",
+    "swap": 1,
+    "bots": [
+      "new",
+      "new"
+    ],
+    "personalities": [
+      "industrial",
+      "defender"
+    ],
+    "winner": 0,
+    "reason": "Territorial victory",
+    "round": 46,
+    "elapsedMs": 2799,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 16,
+          "MoveUnit": 157,
+          "EndTurn": 45,
+          "RecruitUnit": 9,
+          "TransformTerrain": 1,
+          "AttackUnit": 11,
+          "ToggleProduction": 21,
+          "TradeResource": 46,
+          "PurchaseTradeLicense": 1
+        },
+        "invalid": 0,
+        "turns": 45,
+        "goals": {
+          "territory": 131,
+          "monument": 1,
+          "survive": 175
+        },
+        "built": {
+          "lumber": 2,
+          "mine": 1,
+          "farm": 1,
+          "fishery": 2,
+          "barracks": 1,
+          "agriculture": 1,
+          "spiceGarden": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "toolmaker": 1,
+          "smelter": 1,
+          "market": 1,
+          "training": 1,
+          "explorers": 1
+        },
+        "recruited": {
+          "scout": 3,
+          "fighter": 6
+        },
+        "explored": 128,
+        "landmarks": 2,
+        "unlocks": [
+          {
+            "cap": "walls",
+            "round": 8
+          },
+          {
+            "cap": "agriculture",
+            "round": 9
+          },
+          {
+            "cap": "training",
+            "round": 27
+          },
+          {
+            "cap": "explorers",
+            "round": 37
+          }
+        ],
+        "lateP95Ms": 63,
+        "meanMs": 34,
+        "p95Ms": 65,
+        "maxMs": 67,
+        "stock": {
+          "wood": 24,
+          "food": 22,
+          "ore": 31,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 4,
+          "tools": 5,
+          "equipment": 0,
+          "gold": 23,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 36,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 17,
+          "RecruitUnit": 16,
+          "MoveUnit": 164,
+          "EndTurn": 45,
+          "ToggleProduction": 7,
+          "TransformTerrain": 2,
+          "AttackUnit": 2
+        },
+        "invalid": 0,
+        "turns": 45,
+        "goals": {
+          "territory": 252,
+          "monument": 1
+        },
+        "built": {
+          "mine": 2,
+          "lumber": 4,
+          "agriculture": 1,
+          "sawmill": 1,
+          "smelter": 1,
+          "weaver": 1,
+          "toolmaker": 1,
+          "fishery": 3,
+          "barracks": 1,
+          "explorers": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 11,
+          "fighter": 5
+        },
+        "explored": 142,
+        "landmarks": 1,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 5
+          },
+          {
+            "cap": "walls",
+            "round": 16
+          },
+          {
+            "cap": "explorers",
+            "round": 17
+          },
+          {
+            "cap": "training",
+            "round": 20
+          }
+        ],
+        "lateP95Ms": 56,
+        "meanMs": 28,
+        "p95Ms": 53,
+        "maxMs": 60,
+        "stock": {
+          "wood": 316,
+          "food": 68,
+          "ore": 174,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 58,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": []
+  },
+  {
+    "mode": "self",
+    "size": 12,
+    "mapType": "lakes",
+    "seed": "league-elm",
+    "swap": 0,
+    "bots": [
+      "new",
+      "new"
+    ],
+    "personalities": [
+      "industrial",
+      "trader"
+    ],
+    "winner": 1,
+    "reason": "Territorial victory",
+    "round": 35,
+    "elapsedMs": 2207,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 15,
+          "MoveUnit": 126,
+          "EndTurn": 34,
+          "RecruitUnit": 9,
+          "ToggleProduction": 15,
+          "TransformTerrain": 2,
+          "AttackUnit": 9,
+          "SelectRecruitmentSpawn": 1
+        },
+        "invalid": 0,
+        "turns": 34,
+        "goals": {
+          "territory": 182,
+          "monument": 1,
+          "survive": 28
+        },
+        "built": {
+          "lumber": 3,
+          "mine": 1,
+          "agriculture": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "barracks": 1,
+          "smelter": 1,
+          "fishery": 3,
+          "toolmaker": 1,
+          "explorers": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 3,
+          "fighter": 6
+        },
+        "explored": 132,
+        "landmarks": 1,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 5
+          },
+          {
+            "cap": "walls",
+            "round": 14
+          },
+          {
+            "cap": "explorers",
+            "round": 25
+          },
+          {
+            "cap": "training",
+            "round": 32
+          }
+        ],
+        "lateP95Ms": 71,
+        "meanMs": 28,
+        "p95Ms": 61,
+        "maxMs": 71,
+        "stock": {
+          "wood": 50,
+          "food": 8,
+          "ore": 38,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 34,
+          "tools": 5,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 17,
+          "RecruitUnit": 13,
+          "MoveUnit": 129,
+          "EndTurn": 34,
+          "TransformTerrain": 2,
+          "ToggleProduction": 7,
+          "TradeResource": 52,
+          "SelectRecruitmentSpawn": 4,
+          "AttackUnit": 3
+        },
+        "invalid": 0,
+        "turns": 34,
+        "goals": {
+          "territory": 259,
+          "monument": 2
+        },
+        "built": {
+          "mine": 2,
+          "lumber": 4,
+          "agriculture": 1,
+          "sawmill": 1,
+          "fishery": 2,
+          "weaver": 1,
+          "smelter": 1,
+          "toolmaker": 1,
+          "market": 1,
+          "barracks": 1,
+          "explorers": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 6,
+          "fighter": 7
+        },
+        "explored": 144,
+        "landmarks": 2,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 6
+          },
+          {
+            "cap": "walls",
+            "round": 17
+          },
+          {
+            "cap": "explorers",
+            "round": 18
+          },
+          {
+            "cap": "training",
+            "round": 22
+          }
+        ],
+        "lateP95Ms": 85,
+        "meanMs": 36,
+        "p95Ms": 83,
+        "maxMs": 85,
+        "stock": {
+          "wood": 24,
+          "food": 10,
+          "ore": 44,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 36,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 58,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": []
+  },
+  {
+    "mode": "self",
+    "size": 12,
+    "mapType": "lakes",
+    "seed": "league-elm",
+    "swap": 1,
+    "bots": [
+      "new",
+      "new"
+    ],
+    "personalities": [
+      "trader",
+      "industrial"
+    ],
+    "winner": 1,
+    "reason": "Territorial victory",
+    "round": 31,
+    "elapsedMs": 1472,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 15,
+          "MoveUnit": 82,
+          "EndTurn": 30,
+          "RecruitUnit": 6,
+          "ToggleProduction": 12,
+          "TransformTerrain": 2,
+          "AttackUnit": 1,
+          "TradeResource": 3
+        },
+        "invalid": 0,
+        "turns": 30,
+        "goals": {
+          "territory": 120,
+          "monument": 1,
+          "survive": 30
+        },
+        "built": {
+          "lumber": 3,
+          "mine": 1,
+          "agriculture": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "barracks": 1,
+          "smelter": 1,
+          "toolmaker": 1,
+          "explorers": 1,
+          "market": 1,
+          "fishery": 2,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 4,
+          "fighter": 2
+        },
+        "explored": 125,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 5
+          },
+          {
+            "cap": "walls",
+            "round": 14
+          },
+          {
+            "cap": "explorers",
+            "round": 22
+          },
+          {
+            "cap": "training",
+            "round": 29
+          }
+        ],
+        "lateP95Ms": 0,
+        "meanMs": 20,
+        "p95Ms": 44,
+        "maxMs": 47,
+        "stock": {
+          "wood": 20,
+          "food": 2,
+          "ore": 13,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 6,
+          "textile": 26,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 3,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 16,
+          "RecruitUnit": 9,
+          "MoveUnit": 125,
+          "EndTurn": 30,
+          "TransformTerrain": 2,
+          "ToggleProduction": 5,
+          "SelectRecruitmentSpawn": 3,
+          "AttackUnit": 6
+        },
+        "invalid": 0,
+        "turns": 30,
+        "goals": {
+          "territory": 194,
+          "monument": 2
+        },
+        "built": {
+          "mine": 2,
+          "lumber": 4,
+          "agriculture": 1,
+          "sawmill": 1,
+          "fishery": 2,
+          "weaver": 1,
+          "smelter": 1,
+          "toolmaker": 1,
+          "barracks": 1,
+          "explorers": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 4,
+          "fighter": 5
+        },
+        "explored": 144,
+        "landmarks": 2,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 6
+          },
+          {
+            "cap": "walls",
+            "round": 16
+          },
+          {
+            "cap": "explorers",
+            "round": 17
+          },
+          {
+            "cap": "training",
+            "round": 23
+          }
+        ],
+        "lateP95Ms": 57,
+        "meanMs": 29,
+        "p95Ms": 66,
+        "maxMs": 68,
+        "stock": {
+          "wood": 104,
+          "food": 39,
+          "ore": 86,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 28,
+          "tools": 5,
+          "equipment": 0,
+          "gold": 6,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": []
+  },
+  {
+    "mode": "self",
+    "size": 12,
+    "mapType": "river",
+    "seed": "league-elm",
+    "swap": 0,
+    "bots": [
+      "new",
+      "new"
+    ],
+    "personalities": [
+      "trader",
+      "explorer"
+    ],
+    "winner": 0,
+    "reason": "Territorial victory",
+    "round": 30,
+    "elapsedMs": 803,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 17,
+          "MoveUnit": 66,
+          "EndTurn": 29,
+          "RecruitUnit": 6,
+          "ToggleProduction": 6,
+          "TransformTerrain": 2,
+          "TradeResource": 23
+        },
+        "invalid": 0,
+        "turns": 29,
+        "goals": {
+          "territory": 147,
+          "monument": 2
+        },
+        "built": {
+          "lumber": 4,
+          "mine": 1,
+          "fishery": 2,
+          "agriculture": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "smelter": 1,
+          "toolmaker": 1,
+          "masonry": 1,
+          "explorers": 1,
+          "market": 1,
+          "barracks": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 3,
+          "fighter": 3
+        },
+        "explored": 118,
+        "landmarks": 2,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 8
+          },
+          {
+            "cap": "explorers",
+            "round": 18
+          },
+          {
+            "cap": "walls",
+            "round": 21
+          },
+          {
+            "cap": "training",
+            "round": 23
+          }
+        ],
+        "lateP95Ms": 0,
+        "meanMs": 16,
+        "p95Ms": 32,
+        "maxMs": 43,
+        "stock": {
+          "wood": 26,
+          "food": 22,
+          "ore": 13,
+          "planks": 10,
+          "bricks": 6,
+          "metal": 8,
+          "textile": 23,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 34,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "RecruitUnit": 2,
+          "BuildBuilding": 12,
+          "MoveUnit": 27,
+          "EndTurn": 29,
+          "ToggleProduction": 19,
+          "TradeResource": 22,
+          "PurchaseTradeLicense": 1
+        },
+        "invalid": 0,
+        "turns": 29,
+        "goals": {
+          "territory": 110,
+          "monument": 2
+        },
+        "built": {
+          "mine": 1,
+          "lumber": 2,
+          "agriculture": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "smelter": 1,
+          "toolmaker": 1,
+          "fishery": 2,
+          "market": 1,
+          "barracks": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 1
+        },
+        "explored": 98,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 5
+          },
+          {
+            "cap": "walls",
+            "round": 24
+          }
+        ],
+        "lateP95Ms": 0,
+        "meanMs": 12,
+        "p95Ms": 18,
+        "maxMs": 22,
+        "stock": {
+          "wood": 26,
+          "food": 25,
+          "ore": 18,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 4,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 4,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": []
+  },
+  {
+    "mode": "self",
+    "size": 12,
+    "mapType": "river",
+    "seed": "league-elm",
+    "swap": 1,
+    "bots": [
+      "new",
+      "new"
+    ],
+    "personalities": [
+      "explorer",
+      "trader"
+    ],
+    "winner": 0,
+    "reason": "Territorial victory",
+    "round": 39,
+    "elapsedMs": 1387,
+    "stats": [
+      {
+        "actions": {
+          "RecruitUnit": 7,
+          "BuildBuilding": 18,
+          "MoveUnit": 87,
+          "EndTurn": 38,
+          "TransformTerrain": 3,
+          "ToggleProduction": 9,
+          "TradeResource": 56
+        },
+        "invalid": 0,
+        "turns": 38,
+        "goals": {
+          "territory": 214,
+          "monument": 4
+        },
+        "built": {
+          "lumber": 4,
+          "mine": 2,
+          "fishery": 2,
+          "farm": 1,
+          "agriculture": 1,
+          "sawmill": 1,
+          "smelter": 1,
+          "weaver": 1,
+          "toolmaker": 1,
+          "market": 1,
+          "barracks": 1,
+          "training": 1,
+          "explorers": 1
+        },
+        "recruited": {
+          "scout": 3,
+          "fighter": 4
+        },
+        "explored": 115,
+        "landmarks": 2,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 9
+          },
+          {
+            "cap": "walls",
+            "round": 21
+          },
+          {
+            "cap": "training",
+            "round": 23
+          },
+          {
+            "cap": "explorers",
+            "round": 24
+          }
+        ],
+        "lateP95Ms": 43,
+        "meanMs": 20,
+        "p95Ms": 43,
+        "maxMs": 45,
+        "stock": {
+          "wood": 24,
+          "food": 65,
+          "ore": 62,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 15,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 69,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 13,
+          "RecruitUnit": 4,
+          "MoveUnit": 55,
+          "EndTurn": 38,
+          "ToggleProduction": 23,
+          "TransformTerrain": 2,
+          "LoadTransport": 2,
+          "TradeResource": 30,
+          "UnloadTransport": 2,
+          "PurchaseTradeLicense": 1
+        },
+        "invalid": 2,
+        "turns": 38,
+        "goals": {
+          "territory": 161,
+          "monument": 3,
+          "survive": 6
+        },
+        "built": {
+          "mine": 1,
+          "lumber": 2,
+          "agriculture": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "spiceGarden": 1,
+          "smelter": 1,
+          "toolmaker": 1,
+          "explorers": 1,
+          "shipyard": 1,
+          "fishery": 1,
+          "market": 1
+        },
+        "recruited": {
+          "scout": 3,
+          "transportShip": 1
+        },
+        "explored": 116,
+        "landmarks": 1,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 5
+          },
+          {
+            "cap": "explorers",
+            "round": 21
+          },
+          {
+            "cap": "naval",
+            "round": 22
+          }
+        ],
+        "lateP95Ms": 43,
+        "meanMs": 16,
+        "p95Ms": 33,
+        "maxMs": 43,
+        "stock": {
+          "wood": 24,
+          "food": 21,
+          "ore": 20,
+          "planks": 10,
+          "bricks": 5,
+          "metal": 8,
+          "textile": 40,
+          "tools": 4,
+          "equipment": 0,
+          "gold": 16,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 27,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "lumber",
+          "pos": {
+            "x": 2,
+            "y": 11
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "farm",
+          "pos": {
+            "x": 3,
+            "y": 7
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  },
+  {
+    "mode": "self",
+    "size": 12,
+    "mapType": "archipelago",
+    "seed": "league-elm",
+    "swap": 0,
+    "bots": [
+      "new",
+      "new"
+    ],
+    "personalities": [
+      "explorer",
+      "aggressive"
+    ],
+    "winner": null,
+    "reason": "Turn limit",
+    "round": 101,
+    "elapsedMs": 1868,
+    "stats": [
+      {
+        "actions": {
+          "RecruitUnit": 1,
+          "BuildBuilding": 8,
+          "MoveUnit": 21,
+          "EndTurn": 100,
+          "ToggleProduction": 11,
+          "TransformTerrain": 1
+        },
+        "invalid": 1,
+        "turns": 100,
+        "goals": {
+          "territory": 74,
+          "monument": 68
+        },
+        "built": {
+          "lumber": 2,
+          "mine": 1,
+          "fishery": 2,
+          "agriculture": 1,
+          "sawmill": 1,
+          "weaver": 1
+        },
+        "recruited": {
+          "scout": 1
+        },
+        "explored": 69,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 8
+          }
+        ],
+        "lateP95Ms": 8,
+        "meanMs": 5,
+        "p95Ms": 11,
+        "maxMs": 17,
+        "stock": {
+          "wood": 512,
+          "food": 394,
+          "ore": 192,
+          "planks": 26,
+          "bricks": 0,
+          "metal": 0,
+          "textile": 87,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 14,
+          "RecruitUnit": 8,
+          "MoveUnit": 25,
+          "EndTurn": 100,
+          "ToggleProduction": 15,
+          "TradeResource": 216,
+          "PurchaseTradeLicense": 3
+        },
+        "invalid": 0,
+        "turns": 100,
+        "goals": {
+          "territory": 124,
+          "monument": 257
+        },
+        "built": {
+          "mine": 1,
+          "lumber": 3,
+          "agriculture": 1,
+          "sawmill": 1,
+          "workshop": 1,
+          "barracks": 1,
+          "fishery": 2,
+          "smelter": 1,
+          "weaver": 1,
+          "toolmaker": 1,
+          "market": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 5,
+          "siege": 2
+        },
+        "explored": 87,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 4
+          },
+          {
+            "cap": "walls",
+            "round": 14
+          }
+        ],
+        "lateP95Ms": 31,
+        "meanMs": 13,
+        "p95Ms": 30,
+        "maxMs": 33,
+        "stock": {
+          "wood": 26,
+          "food": 139,
+          "ore": 94,
+          "planks": 26,
+          "bricks": 30,
+          "metal": 20,
+          "textile": 15,
+          "tools": 15,
+          "equipment": 0,
+          "gold": 95,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 8,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "sawmill",
+          "pos": {
+            "x": 2,
+            "y": 8
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  },
+  {
+    "mode": "self",
+    "size": 12,
+    "mapType": "archipelago",
+    "seed": "league-elm",
+    "swap": 1,
+    "bots": [
+      "new",
+      "new"
+    ],
+    "personalities": [
+      "aggressive",
+      "explorer"
+    ],
+    "winner": null,
+    "reason": "Turn limit",
+    "round": 101,
+    "elapsedMs": 1623,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 10,
+          "MoveUnit": 21,
+          "EndTurn": 100,
+          "RecruitUnit": 5,
+          "ToggleProduction": 19
+        },
+        "invalid": 0,
+        "turns": 100,
+        "goals": {
+          "territory": 87,
+          "monument": 68
+        },
+        "built": {
+          "mine": 1,
+          "lumber": 1,
+          "fishery": 1,
+          "agriculture": 1,
+          "workshop": 1,
+          "sawmill": 1,
+          "barracks": 1,
+          "smelter": 1,
+          "toolmaker": 1,
+          "weaver": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 2,
+          "siege": 2
+        },
+        "explored": 70,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 6
+          },
+          {
+            "cap": "walls",
+            "round": 17
+          }
+        ],
+        "lateP95Ms": 7,
+        "meanMs": 5,
+        "p95Ms": 10,
+        "maxMs": 15,
+        "stock": {
+          "wood": 222,
+          "food": 272,
+          "ore": 107,
+          "planks": 26,
+          "bricks": 0,
+          "metal": 20,
+          "textile": 0,
+          "tools": 15,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "RecruitUnit": 1,
+          "BuildBuilding": 11,
+          "MoveUnit": 16,
+          "EndTurn": 100,
+          "ToggleProduction": 33,
+          "TradeResource": 237,
+          "PurchaseTradeLicense": 2
+        },
+        "invalid": 0,
+        "turns": 100,
+        "goals": {
+          "territory": 129,
+          "monument": 271
+        },
+        "built": {
+          "lumber": 2,
+          "mine": 1,
+          "agriculture": 1,
+          "sawmill": 1,
+          "weaver": 1,
+          "toolmaker": 1,
+          "smelter": 1,
+          "fishery": 2,
+          "market": 1
+        },
+        "recruited": {
+          "scout": 1
+        },
+        "explored": 72,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 4
+          }
+        ],
+        "lateP95Ms": 16,
+        "meanMs": 11,
+        "p95Ms": 16,
+        "maxMs": 22,
+        "stock": {
+          "wood": 26,
+          "food": 23,
+          "ore": 93,
+          "planks": 26,
+          "bricks": 30,
+          "metal": 20,
+          "textile": 15,
+          "tools": 15,
+          "equipment": 0,
+          "gold": 122,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": []
+  }
+]

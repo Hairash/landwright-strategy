@@ -1,0 +1,841 @@
+[
+  {
+    "name": "aggressive",
+    "mapType": "continental",
+    "seed": "profile-elm",
+    "seat": 0,
+    "round": 19,
+    "winner": null,
+    "explored": 128,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 4,
+      "sawmill": 6,
+      "weaver": 10,
+      "toolmaker": 12,
+      "farm": 13,
+      "workshop": 15
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "siege": 19
+    },
+    "unlocks": {
+      "agriculture": 5
+    },
+    "actions": {
+      "BuildBuilding": 11,
+      "RecruitUnit": 2,
+      "MoveUnit": 42,
+      "EndTurn": 18,
+      "ToggleProduction": 8,
+      "TransformTerrain": 1
+    },
+    "turnMs": 406
+  },
+  {
+    "name": "aggressive",
+    "mapType": "continental",
+    "seed": "profile-elm",
+    "seat": 1,
+    "round": 19,
+    "winner": null,
+    "explored": 187,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 3,
+      "barracks": 5,
+      "fishery": 6,
+      "workshop": 7,
+      "sawmill": 8,
+      "smelter": 9,
+      "weaver": 12,
+      "farm": 12,
+      "toolmaker": 15
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 7,
+      "siege": 15
+    },
+    "unlocks": {
+      "agriculture": 4,
+      "walls": 6
+    },
+    "actions": {
+      "BuildBuilding": 16,
+      "RecruitUnit": 6,
+      "MoveUnit": 79,
+      "EndTurn": 18,
+      "AttackUnit": 1,
+      "ToggleProduction": 3,
+      "TransformTerrain": 1,
+      "AttackBuilding": 1
+    },
+    "turnMs": 747
+  },
+  {
+    "name": "defender",
+    "mapType": "continental",
+    "seed": "profile-elm",
+    "seat": 0,
+    "round": 19,
+    "winner": null,
+    "explored": 107,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "lumber": 1,
+      "mine": 1,
+      "farm": 4,
+      "agriculture": 6,
+      "fishery": 7,
+      "sawmill": 8,
+      "weaver": 10,
+      "barracks": 13,
+      "toolmaker": 15,
+      "smelter": 18
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 3,
+      "fighter": 15
+    },
+    "unlocks": {
+      "agriculture": 7,
+      "walls": 14
+    },
+    "actions": {
+      "BuildBuilding": 14,
+      "MoveUnit": 52,
+      "EndTurn": 18,
+      "RecruitUnit": 6,
+      "TransformTerrain": 1,
+      "ToggleProduction": 6
+    },
+    "turnMs": 398
+  },
+  {
+    "name": "defender",
+    "mapType": "continental",
+    "seed": "profile-elm",
+    "seat": 1,
+    "round": 19,
+    "winner": null,
+    "explored": 144,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 3,
+      "sawmill": 5,
+      "barracks": 6,
+      "fishery": 8,
+      "smelter": 9,
+      "weaver": 10,
+      "toolmaker": 11,
+      "farm": 11,
+      "training": 15,
+      "explorers": 17
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 8
+    },
+    "unlocks": {
+      "agriculture": 4,
+      "walls": 7,
+      "training": 16,
+      "explorers": 18
+    },
+    "actions": {
+      "BuildBuilding": 15,
+      "RecruitUnit": 4,
+      "MoveUnit": 59,
+      "EndTurn": 18,
+      "ToggleProduction": 5,
+      "TransformTerrain": 2
+    },
+    "turnMs": 472
+  },
+  {
+    "name": "industrial",
+    "mapType": "continental",
+    "seed": "profile-elm",
+    "seat": 0,
+    "round": 19,
+    "winner": null,
+    "explored": 107,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "lumber": 1,
+      "mine": 1,
+      "farm": 4,
+      "agriculture": 6,
+      "fishery": 7,
+      "sawmill": 8,
+      "weaver": 10,
+      "barracks": 13,
+      "toolmaker": 15,
+      "smelter": 18
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 3,
+      "fighter": 15
+    },
+    "unlocks": {
+      "agriculture": 7,
+      "walls": 14
+    },
+    "actions": {
+      "BuildBuilding": 14,
+      "MoveUnit": 52,
+      "EndTurn": 18,
+      "RecruitUnit": 6,
+      "TransformTerrain": 1,
+      "ToggleProduction": 6
+    },
+    "turnMs": 410
+  },
+  {
+    "name": "industrial",
+    "mapType": "continental",
+    "seed": "profile-elm",
+    "seat": 1,
+    "round": 19,
+    "winner": null,
+    "explored": 144,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 3,
+      "sawmill": 5,
+      "barracks": 6,
+      "fishery": 8,
+      "smelter": 9,
+      "weaver": 10,
+      "toolmaker": 11,
+      "farm": 11,
+      "training": 15,
+      "explorers": 17
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 8
+    },
+    "unlocks": {
+      "agriculture": 4,
+      "walls": 7,
+      "training": 16,
+      "explorers": 18
+    },
+    "actions": {
+      "BuildBuilding": 15,
+      "RecruitUnit": 4,
+      "MoveUnit": 59,
+      "EndTurn": 18,
+      "ToggleProduction": 7,
+      "TransformTerrain": 2
+    },
+    "turnMs": 438
+  },
+  {
+    "name": "trader",
+    "mapType": "continental",
+    "seed": "profile-elm",
+    "seat": 0,
+    "round": 19,
+    "winner": null,
+    "explored": 134,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "lumber": 1,
+      "mine": 1,
+      "agriculture": 5,
+      "sawmill": 6,
+      "fishery": 7,
+      "weaver": 8,
+      "farm": 10,
+      "smelter": 12,
+      "toolmaker": 14,
+      "masonry": 16,
+      "explorers": 18
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 3
+    },
+    "unlocks": {
+      "agriculture": 6,
+      "explorers": 19
+    },
+    "actions": {
+      "BuildBuilding": 15,
+      "MoveUnit": 45,
+      "EndTurn": 18,
+      "RecruitUnit": 1,
+      "ToggleProduction": 9,
+      "TransformTerrain": 2
+    },
+    "turnMs": 304
+  },
+  {
+    "name": "trader",
+    "mapType": "continental",
+    "seed": "profile-elm",
+    "seat": 1,
+    "round": 19,
+    "winner": null,
+    "explored": 184,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 3,
+      "sawmill": 5,
+      "barracks": 6,
+      "fishery": 8,
+      "smelter": 9,
+      "weaver": 10,
+      "toolmaker": 11,
+      "farm": 11,
+      "market": 12,
+      "training": 15,
+      "explorers": 17
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 8
+    },
+    "unlocks": {
+      "agriculture": 4,
+      "walls": 7,
+      "training": 16,
+      "explorers": 18
+    },
+    "actions": {
+      "BuildBuilding": 17,
+      "RecruitUnit": 4,
+      "MoveUnit": 67,
+      "EndTurn": 18,
+      "ToggleProduction": 5,
+      "TransformTerrain": 2,
+      "TradeResource": 8
+    },
+    "turnMs": 650
+  },
+  {
+    "name": "explorer",
+    "mapType": "continental",
+    "seed": "profile-elm",
+    "seat": 0,
+    "round": 19,
+    "winner": null,
+    "explored": 130,
+    "landmarks": 1,
+    "built": {
+      "hq": 1,
+      "lumber": 1,
+      "mine": 2,
+      "agriculture": 5,
+      "sawmill": 6,
+      "fishery": 7,
+      "weaver": 8,
+      "farm": 9,
+      "smelter": 11,
+      "toolmaker": 12,
+      "explorers": 16,
+      "barracks": 18
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2
+    },
+    "unlocks": {
+      "agriculture": 6,
+      "explorers": 17,
+      "walls": 19
+    },
+    "actions": {
+      "RecruitUnit": 3,
+      "BuildBuilding": 14,
+      "MoveUnit": 44,
+      "EndTurn": 18,
+      "ToggleProduction": 10,
+      "TransformTerrain": 1
+    },
+    "turnMs": 327
+  },
+  {
+    "name": "explorer",
+    "mapType": "continental",
+    "seed": "profile-elm",
+    "seat": 1,
+    "round": 19,
+    "winner": null,
+    "explored": 195,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 3,
+      "sawmill": 5,
+      "barracks": 6,
+      "fishery": 8,
+      "smelter": 9,
+      "weaver": 10,
+      "toolmaker": 11,
+      "farm": 11,
+      "training": 15,
+      "explorers": 17
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 8
+    },
+    "unlocks": {
+      "agriculture": 4,
+      "walls": 7,
+      "training": 16,
+      "explorers": 18
+    },
+    "actions": {
+      "RecruitUnit": 4,
+      "BuildBuilding": 16,
+      "MoveUnit": 68,
+      "EndTurn": 18,
+      "ToggleProduction": 5,
+      "TransformTerrain": 2
+    },
+    "turnMs": 646
+  },
+  {
+    "name": "aggressive",
+    "mapType": "river",
+    "seed": "profile-elm",
+    "seat": 0,
+    "round": 19,
+    "winner": null,
+    "explored": 134,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 4,
+      "sawmill": 6,
+      "fishery": 11,
+      "workshop": 13,
+      "weaver": 14,
+      "toolmaker": 15
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "siege": 19
+    },
+    "unlocks": {
+      "agriculture": 5
+    },
+    "actions": {
+      "BuildBuilding": 11,
+      "RecruitUnit": 2,
+      "MoveUnit": 51,
+      "EndTurn": 18,
+      "ToggleProduction": 6,
+      "TransformTerrain": 1
+    },
+    "turnMs": 238
+  },
+  {
+    "name": "aggressive",
+    "mapType": "river",
+    "seed": "profile-elm",
+    "seat": 1,
+    "round": 19,
+    "winner": null,
+    "explored": 157,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 4,
+      "sawmill": 5,
+      "barracks": 8,
+      "fishery": 9,
+      "smelter": 10,
+      "workshop": 11,
+      "weaver": 12,
+      "toolmaker": 15,
+      "market": 18
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 10,
+      "siege": 14
+    },
+    "unlocks": {
+      "agriculture": 5,
+      "walls": 9
+    },
+    "actions": {
+      "BuildBuilding": 16,
+      "RecruitUnit": 6,
+      "MoveUnit": 50,
+      "EndTurn": 18,
+      "ToggleProduction": 3
+    },
+    "turnMs": 366
+  },
+  {
+    "name": "defender",
+    "mapType": "river",
+    "seed": "profile-elm",
+    "seat": 0,
+    "round": 19,
+    "winner": null,
+    "explored": 160,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "lumber": 1,
+      "mine": 1,
+      "fishery": 4,
+      "agriculture": 7,
+      "sawmill": 8,
+      "weaver": 10,
+      "smelter": 12,
+      "toolmaker": 15,
+      "spiceGarden": 17,
+      "explorers": 18
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 3
+    },
+    "unlocks": {
+      "agriculture": 8,
+      "explorers": 19
+    },
+    "actions": {
+      "BuildBuilding": 15,
+      "MoveUnit": 42,
+      "EndTurn": 18,
+      "RecruitUnit": 1,
+      "ToggleProduction": 5,
+      "TransformTerrain": 2
+    },
+    "turnMs": 220
+  },
+  {
+    "name": "defender",
+    "mapType": "river",
+    "seed": "profile-elm",
+    "seat": 1,
+    "round": 19,
+    "winner": null,
+    "explored": 157,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 4,
+      "sawmill": 5,
+      "smelter": 8,
+      "weaver": 9,
+      "toolmaker": 10,
+      "fishery": 11,
+      "barracks": 14,
+      "market": 16,
+      "training": 16
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 16
+    },
+    "unlocks": {
+      "agriculture": 5,
+      "walls": 15,
+      "training": 17
+    },
+    "actions": {
+      "BuildBuilding": 16,
+      "RecruitUnit": 4,
+      "MoveUnit": 37,
+      "EndTurn": 18,
+      "ToggleProduction": 6,
+      "TradeResource": 5
+    },
+    "turnMs": 294
+  },
+  {
+    "name": "industrial",
+    "mapType": "river",
+    "seed": "profile-elm",
+    "seat": 0,
+    "round": 19,
+    "winner": null,
+    "explored": 160,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "lumber": 1,
+      "mine": 1,
+      "fishery": 4,
+      "agriculture": 7,
+      "sawmill": 8,
+      "weaver": 10,
+      "smelter": 12,
+      "toolmaker": 15,
+      "spiceGarden": 17,
+      "explorers": 18
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 3
+    },
+    "unlocks": {
+      "agriculture": 8,
+      "explorers": 19
+    },
+    "actions": {
+      "BuildBuilding": 15,
+      "MoveUnit": 42,
+      "EndTurn": 18,
+      "RecruitUnit": 1,
+      "ToggleProduction": 5,
+      "TransformTerrain": 2
+    },
+    "turnMs": 217
+  },
+  {
+    "name": "industrial",
+    "mapType": "river",
+    "seed": "profile-elm",
+    "seat": 1,
+    "round": 19,
+    "winner": null,
+    "explored": 157,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 4,
+      "sawmill": 5,
+      "smelter": 8,
+      "weaver": 9,
+      "toolmaker": 10,
+      "fishery": 11,
+      "market": 14,
+      "barracks": 15,
+      "training": 17
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 17
+    },
+    "unlocks": {
+      "agriculture": 5,
+      "walls": 16,
+      "training": 18
+    },
+    "actions": {
+      "BuildBuilding": 16,
+      "RecruitUnit": 4,
+      "MoveUnit": 37,
+      "EndTurn": 18,
+      "ToggleProduction": 4,
+      "TradeResource": 7
+    },
+    "turnMs": 286
+  },
+  {
+    "name": "trader",
+    "mapType": "river",
+    "seed": "profile-elm",
+    "seat": 0,
+    "round": 19,
+    "winner": null,
+    "explored": 160,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "lumber": 1,
+      "mine": 1,
+      "fishery": 4,
+      "agriculture": 7,
+      "sawmill": 8,
+      "weaver": 10,
+      "smelter": 12,
+      "toolmaker": 15,
+      "spiceGarden": 17,
+      "explorers": 18
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 3
+    },
+    "unlocks": {
+      "agriculture": 8,
+      "explorers": 19
+    },
+    "actions": {
+      "BuildBuilding": 15,
+      "MoveUnit": 42,
+      "EndTurn": 18,
+      "RecruitUnit": 1,
+      "ToggleProduction": 5,
+      "TransformTerrain": 2
+    },
+    "turnMs": 235
+  },
+  {
+    "name": "trader",
+    "mapType": "river",
+    "seed": "profile-elm",
+    "seat": 1,
+    "round": 19,
+    "winner": null,
+    "explored": 157,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 4,
+      "sawmill": 5,
+      "market": 8,
+      "weaver": 9,
+      "smelter": 10,
+      "toolmaker": 11,
+      "fishery": 12,
+      "masonry": 14,
+      "barracks": 16
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 18
+    },
+    "unlocks": {
+      "agriculture": 5,
+      "walls": 17
+    },
+    "actions": {
+      "BuildBuilding": 17,
+      "RecruitUnit": 2,
+      "MoveUnit": 37,
+      "EndTurn": 18,
+      "ToggleProduction": 5,
+      "TradeResource": 7
+    },
+    "turnMs": 354
+  },
+  {
+    "name": "explorer",
+    "mapType": "river",
+    "seed": "profile-elm",
+    "seat": 0,
+    "round": 19,
+    "winner": null,
+    "explored": 144,
+    "landmarks": 0,
+    "built": {
+      "hq": 1,
+      "lumber": 1,
+      "mine": 2,
+      "fishery": 4,
+      "agriculture": 7,
+      "sawmill": 8,
+      "weaver": 10,
+      "toolmaker": 12,
+      "smelter": 16,
+      "barracks": 17
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 19
+    },
+    "unlocks": {
+      "agriculture": 8,
+      "walls": 18
+    },
+    "actions": {
+      "RecruitUnit": 2,
+      "BuildBuilding": 13,
+      "MoveUnit": 51,
+      "EndTurn": 18,
+      "ToggleProduction": 9,
+      "TransformTerrain": 2
+    },
+    "turnMs": 436
+  },
+  {
+    "name": "explorer",
+    "mapType": "river",
+    "seed": "profile-elm",
+    "seat": 1,
+    "round": 19,
+    "winner": null,
+    "explored": 155,
+    "landmarks": 2,
+    "built": {
+      "hq": 1,
+      "mine": 1,
+      "lumber": 2,
+      "agriculture": 3,
+      "sawmill": 5,
+      "fishery": 6,
+      "weaver": 7,
+      "smelter": 10,
+      "toolmaker": 11,
+      "explorers": 13,
+      "barracks": 15
+    },
+    "recruited": {
+      "worker": 1,
+      "scout": 2,
+      "fighter": 17
+    },
+    "unlocks": {
+      "agriculture": 4,
+      "explorers": 14,
+      "walls": 16
+    },
+    "actions": {
+      "RecruitUnit": 8,
+      "BuildBuilding": 15,
+      "MoveUnit": 50,
+      "EndTurn": 18,
+      "ToggleProduction": 4
+    },
+    "turnMs": 520
+  }
+]

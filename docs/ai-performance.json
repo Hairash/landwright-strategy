@@ -1,0 +1,175 @@
+{
+  "runtime": "v24.18.0",
+  "platform": "android",
+  "arch": "arm64",
+  "scenarios": [
+    {
+      "size": 24,
+      "fog": true,
+      "timed": false,
+      "seed": "perf-frontier-24",
+      "startingRound": 70,
+      "players": 4,
+      "startingUnits": 80,
+      "commands": 185,
+      "invalid": 0,
+      "decision": {
+        "medianMs": 7.29,
+        "p95Ms": 32.7,
+        "maxMs": 62.24
+      },
+      "turn": {
+        "medianMs": 465.74,
+        "p95Ms": 757.43,
+        "maxMs": 757.43
+      }
+    },
+    {
+      "size": 24,
+      "fog": true,
+      "timed": true,
+      "seed": "perf-frontier-24",
+      "startingRound": 70,
+      "players": 4,
+      "startingUnits": 80,
+      "commands": 185,
+      "invalid": 0,
+      "decision": {
+        "medianMs": 6.6,
+        "p95Ms": 34.97,
+        "maxMs": 47.24
+      },
+      "turn": {
+        "medianMs": 459.8,
+        "p95Ms": 805.61,
+        "maxMs": 805.61
+      }
+    },
+    {
+      "size": 24,
+      "fog": false,
+      "timed": false,
+      "seed": "perf-frontier-24",
+      "startingRound": 70,
+      "players": 4,
+      "startingUnits": 80,
+      "commands": 191,
+      "invalid": 0,
+      "decision": {
+        "medianMs": 35.56,
+        "p95Ms": 90.24,
+        "maxMs": 111.42
+      },
+      "turn": {
+        "medianMs": 1513.74,
+        "p95Ms": 1961.28,
+        "maxMs": 1961.28
+      }
+    },
+    {
+      "size": 24,
+      "fog": false,
+      "timed": true,
+      "seed": "perf-frontier-24",
+      "startingRound": 70,
+      "players": 4,
+      "startingUnits": 80,
+      "commands": 130,
+      "invalid": 0,
+      "decision": {
+        "medianMs": 38.29,
+        "p95Ms": 63.26,
+        "maxMs": 65.75
+      },
+      "turn": {
+        "medianMs": 1385.4,
+        "p95Ms": 1732.65,
+        "maxMs": 1732.65
+      }
+    },
+    {
+      "size": 32,
+      "fog": true,
+      "timed": false,
+      "seed": "perf-frontier-32",
+      "startingRound": 70,
+      "players": 4,
+      "startingUnits": 80,
+      "commands": 186,
+      "invalid": 0,
+      "decision": {
+        "medianMs": 8.45,
+        "p95Ms": 44.02,
+        "maxMs": 57.29
+      },
+      "turn": {
+        "medianMs": 560.61,
+        "p95Ms": 988.25,
+        "maxMs": 988.25
+      }
+    },
+    {
+      "size": 32,
+      "fog": true,
+      "timed": true,
+      "seed": "perf-frontier-32",
+      "startingRound": 70,
+      "players": 4,
+      "startingUnits": 80,
+      "commands": 186,
+      "invalid": 0,
+      "decision": {
+        "medianMs": 8.34,
+        "p95Ms": 44.09,
+        "maxMs": 58.14
+      },
+      "turn": {
+        "medianMs": 558.89,
+        "p95Ms": 979.51,
+        "maxMs": 979.51
+      }
+    },
+    {
+      "size": 32,
+      "fog": false,
+      "timed": false,
+      "seed": "perf-frontier-32",
+      "startingRound": 70,
+      "players": 4,
+      "startingUnits": 80,
+      "commands": 185,
+      "invalid": 0,
+      "decision": {
+        "medianMs": 61.06,
+        "p95Ms": 145.12,
+        "maxMs": 181.6
+      },
+      "turn": {
+        "medianMs": 2658.7,
+        "p95Ms": 3252.35,
+        "maxMs": 3252.35
+      }
+    },
+    {
+      "size": 32,
+      "fog": false,
+      "timed": true,
+      "seed": "perf-frontier-32",
+      "startingRound": 70,
+      "players": 4,
+      "startingUnits": 80,
+      "commands": 122,
+      "invalid": 0,
+      "decision": {
+        "medianMs": 54.34,
+        "p95Ms": 63.61,
+        "maxMs": 67.99
+      },
+      "turn": {
+        "medianMs": 2068.55,
+        "p95Ms": 2560.8,
+        "maxMs": 2560.8
+      }
+    }
+  ]
+}

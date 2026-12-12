@@ -1,0 +1,2442 @@
+[
+  {
+    "mode": "mixed",
+    "size": 12,
+    "mapType": "continental",
+    "seed": "military-check",
+    "swap": 0,
+    "bots": [
+      "new",
+      "baseline"
+    ],
+    "personalities": [
+      "aggressive",
+      "aggressive"
+    ],
+    "winner": 0,
+    "reason": "Military victory",
+    "round": 34,
+    "elapsedMs": 2277,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 12,
+          "MoveUnit": 145,
+          "EndTurn": 33,
+          "RecruitUnit": 12,
+          "AttackBuilding": 40,
+          "AttackUnit": 4,
+          "ToggleProduction": 1
+        },
+        "invalid": 0,
+        "turns": 34,
+        "goals": {
+          "explore": 45,
+          "attack": 202
+        },
+        "built": {
+          "mine": 2,
+          "lumber": 3,
+          "fishery": 3,
+          "workshop": 1,
+          "barracks": 1,
+          "smelter": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 7,
+          "siege": 4
+        },
+        "explored": 141,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "walls",
+            "round": 13
+          },
+          {
+            "cap": "training",
+            "round": 25
+          }
+        ],
+        "lateP95Ms": 117,
+        "meanMs": 48,
+        "p95Ms": 111,
+        "maxMs": 117,
+        "stock": {
+          "wood": 89,
+          "food": 32,
+          "ore": 67,
+          "planks": 0,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 33,
+          "RecruitUnit": 5,
+          "MoveUnit": 20,
+          "EndTurn": 33,
+          "ToggleProduction": 4,
+          "TransformTerrain": 2
+        },
+        "invalid": 51,
+        "turns": 33,
+        "goals": {},
+        "built": {
+          "fishery": 8,
+          "lumber": 3,
+          "mine": 5,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "masonry": 1,
+          "smelter": 6,
+          "watermill": 2,
+          "shipyard": 1,
+          "toolmaker": 1,
+          "armory": 1,
+          "training": 1,
+          "farm": 1
+        },
+        "recruited": {
+          "scout": 4,
+          "transportShip": 1
+        },
+        "explored": 141,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 7
+          },
+          {
+            "cap": "naval",
+            "round": 17
+          }
+        ],
+        "lateP95Ms": 11,
+        "meanMs": 19,
+        "p95Ms": 40,
+        "maxMs": 44,
+        "stock": {
+          "wood": 0,
+          "food": 67,
+          "ore": 64,
+          "planks": 2,
+          "bricks": 8,
+          "metal": 0,
+          "textile": 23,
+          "tools": 2,
+          "equipment": 1,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 9,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Insufficient resources"
+      },
+      {
+        "round": 11,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 13,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 10,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 10,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 10,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "explorers",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 27,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "farm",
+          "pos": {
+            "x": 8,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  },
+  {
+    "mode": "mixed",
+    "size": 12,
+    "mapType": "continental",
+    "seed": "military-check",
+    "swap": 1,
+    "bots": [
+      "baseline",
+      "new"
+    ],
+    "personalities": [
+      "aggressive",
+      "aggressive"
+    ],
+    "winner": null,
+    "reason": "Turn limit",
+    "round": 101,
+    "elapsedMs": 2146,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 97,
+          "RecruitUnit": 2,
+          "MoveUnit": 23,
+          "EndTurn": 100,
+          "ToggleProduction": 2
+        },
+        "invalid": 0,
+        "turns": 100,
+        "goals": {},
+        "built": {
+          "lumber": 3,
+          "fishery": 88,
+          "mine": 1,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "masonry": 1,
+          "farm": 1
+        },
+        "recruited": {
+          "scout": 2
+        },
+        "explored": 139,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 10
+          }
+        ],
+        "lateP95Ms": 10,
+        "meanMs": 8,
+        "p95Ms": 13,
+        "maxMs": 21,
+        "stock": {
+          "wood": 6,
+          "food": 217,
+          "ore": 352,
+          "planks": 2,
+          "bricks": 12,
+          "metal": 0,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 12,
+          "RecruitUnit": 12,
+          "MoveUnit": 89,
+          "EndTurn": 100,
+          "AttackUnit": 1,
+          "AttackBuilding": 87,
+          "ToggleProduction": 1
+        },
+        "invalid": 0,
+        "turns": 100,
+        "goals": {
+          "explore": 35,
+          "attack": 267
+        },
+        "built": {
+          "mine": 2,
+          "lumber": 3,
+          "barracks": 1,
+          "fishery": 3,
+          "workshop": 1,
+          "smelter": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 7,
+          "siege": 4
+        },
+        "explored": 144,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "walls",
+            "round": 6
+          },
+          {
+            "cap": "training",
+            "round": 16
+          }
+        ],
+        "lateP95Ms": 13,
+        "meanMs": 13,
+        "p95Ms": 32,
+        "maxMs": 42,
+        "stock": {
+          "wood": 823,
+          "food": 285,
+          "ore": 683,
+          "planks": 0,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": []
+  },
+  {
+    "mode": "mixed",
+    "size": 12,
+    "mapType": "highlands",
+    "seed": "military-check",
+    "swap": 0,
+    "bots": [
+      "new",
+      "baseline"
+    ],
+    "personalities": [
+      "aggressive",
+      "aggressive"
+    ],
+    "winner": 0,
+    "reason": "Military victory",
+    "round": 32,
+    "elapsedMs": 1913,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 12,
+          "MoveUnit": 129,
+          "EndTurn": 31,
+          "RecruitUnit": 12,
+          "AttackUnit": 5,
+          "AttackBuilding": 36
+        },
+        "invalid": 0,
+        "turns": 32,
+        "goals": {
+          "explore": 45,
+          "attack": 180
+        },
+        "built": {
+          "mine": 2,
+          "lumber": 3,
+          "fishery": 3,
+          "workshop": 1,
+          "barracks": 1,
+          "smelter": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 7,
+          "siege": 4
+        },
+        "explored": 143,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "walls",
+            "round": 13
+          },
+          {
+            "cap": "training",
+            "round": 25
+          }
+        ],
+        "lateP95Ms": 42,
+        "meanMs": 40,
+        "p95Ms": 84,
+        "maxMs": 126,
+        "stock": {
+          "wood": 73,
+          "food": 24,
+          "ore": 59,
+          "planks": 0,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 30,
+          "RecruitUnit": 6,
+          "MoveUnit": 20,
+          "EndTurn": 31,
+          "ToggleProduction": 2,
+          "TransformTerrain": 2
+        },
+        "invalid": 76,
+        "turns": 31,
+        "goals": {},
+        "built": {
+          "fishery": 4,
+          "lumber": 5,
+          "mine": 8,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "masonry": 1,
+          "smelter": 3,
+          "watermill": 4,
+          "shipyard": 1,
+          "farm": 1
+        },
+        "recruited": {
+          "scout": 5,
+          "transportShip": 1
+        },
+        "explored": 141,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 7
+          },
+          {
+            "cap": "naval",
+            "round": 17
+          }
+        ],
+        "lateP95Ms": 8,
+        "meanMs": 20,
+        "p95Ms": 37,
+        "maxMs": 39,
+        "stock": {
+          "wood": 4,
+          "food": 65,
+          "ore": 50,
+          "planks": 8,
+          "bricks": 12,
+          "metal": 6,
+          "textile": 14,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 9,
+        "owner": 1,
+        "command": {
+          "type": "TransformTerrain",
+          "id": 4,
+          "terrain": "farmland"
+        },
+        "error": "Insufficient resources"
+      },
+      {
+        "round": 11,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 12,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 13,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 14,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 22,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 23,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "armory",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 24,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 25,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 10,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 25,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 25,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 25,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 25,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 25,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 9,
+            "y": 6
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 26,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 8,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 26,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "smelter",
+          "pos": {
+            "x": 8,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 26,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 8,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 26,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 8,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 26,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 8,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 26,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "workshop",
+          "pos": {
+            "x": 8,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 27,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "weaver",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 27,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "toolmaker",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 27,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "training",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 27,
+        "owner": 1,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "barracks",
+          "pos": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  },
+  {
+    "mode": "mixed",
+    "size": 12,
+    "mapType": "highlands",
+    "seed": "military-check",
+    "swap": 1,
+    "bots": [
+      "baseline",
+      "new"
+    ],
+    "personalities": [
+      "aggressive",
+      "aggressive"
+    ],
+    "winner": 1,
+    "reason": "Military victory",
+    "round": 27,
+    "elapsedMs": 1028,
+    "stats": [
+      {
+        "actions": {
+          "BuildBuilding": 21,
+          "RecruitUnit": 2,
+          "MoveUnit": 25,
+          "EndTurn": 27,
+          "ToggleProduction": 2
+        },
+        "invalid": 12,
+        "turns": 27,
+        "goals": {},
+        "built": {
+          "lumber": 5,
+          "fishery": 6,
+          "mine": 1,
+          "agriculture": 1,
+          "weaver": 1,
+          "sawmill": 1,
+          "masonry": 1,
+          "farm": 5
+        },
+        "recruited": {
+          "scout": 2
+        },
+        "explored": 143,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "agriculture",
+            "round": 10
+          }
+        ],
+        "lateP95Ms": 0,
+        "meanMs": 11,
+        "p95Ms": 20,
+        "maxMs": 25,
+        "stock": {
+          "wood": 2,
+          "food": 69,
+          "ore": 24,
+          "planks": 2,
+          "bricks": 12,
+          "metal": 0,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      },
+      {
+        "actions": {
+          "BuildBuilding": 13,
+          "RecruitUnit": 10,
+          "MoveUnit": 103,
+          "EndTurn": 26,
+          "AttackUnit": 2,
+          "AttackBuilding": 21,
+          "ToggleProduction": 1
+        },
+        "invalid": 0,
+        "turns": 27,
+        "goals": {
+          "explore": 35,
+          "attack": 141
+        },
+        "built": {
+          "mine": 3,
+          "lumber": 3,
+          "barracks": 1,
+          "fishery": 3,
+          "workshop": 1,
+          "smelter": 1,
+          "training": 1
+        },
+        "recruited": {
+          "scout": 1,
+          "fighter": 5,
+          "siege": 4
+        },
+        "explored": 144,
+        "landmarks": 0,
+        "unlocks": [
+          {
+            "cap": "walls",
+            "round": 6
+          },
+          {
+            "cap": "training",
+            "round": 16
+          }
+        ],
+        "lateP95Ms": 0,
+        "meanMs": 27,
+        "p95Ms": 64,
+        "maxMs": 65,
+        "stock": {
+          "wood": 89,
+          "food": 13,
+          "ore": 61,
+          "planks": 0,
+          "bricks": 0,
+          "metal": 8,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "crystals": 0,
+          "oil": 0,
+          "spices": 0,
+          "tungsten": 0,
+          "herbs": 0,
+          "pearls": 0,
+          "instruments": 0,
+          "munitions": 0,
+          "luxuries": 0,
+          "alloy": 0,
+          "medicine": 0,
+          "jewelry": 0
+        }
+      }
+    ],
+    "trace": [
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 6,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 15,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 4,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 6,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 16,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 4,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 6,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 17,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 4,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 6,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 18,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 4,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 19,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 6,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 6,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 20,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "mine",
+          "pos": {
+            "x": 4,
+            "y": 4
+          }
+        },
+        "error": "Construction unavailable here"
+      },
+      {
+        "round": 21,
+        "owner": 0,
+        "command": {
+          "type": "BuildBuilding",
+          "kind": "fishery",
+          "pos": {
+            "x": 6,
+            "y": 2
+          }
+        },
+        "error": "Construction unavailable here"
+      }
+    ]
+  }
+]

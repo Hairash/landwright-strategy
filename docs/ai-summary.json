@@ -1,0 +1,152 @@
+{
+  "baseline": {
+    "games": 6,
+    "wins": 0,
+    "losses": 0,
+    "draws": 6,
+    "routes": {},
+    "winningRounds": [],
+    "medianWinningRound": null,
+    "newRejected": null,
+    "oldRejected": 646,
+    "p95TurnRange": [
+      5,
+      74
+    ],
+    "maxTurnMs": 85
+  },
+  "tuning-final": {
+    "games": 12,
+    "wins": 5,
+    "losses": 0,
+    "draws": 7,
+    "routes": {
+      "Territorial victory": 5
+    },
+    "winningRounds": [
+      32,
+      37,
+      34,
+      41,
+      101
+    ],
+    "medianWinningRound": 37,
+    "newRejected": 2,
+    "oldRejected": 1274,
+    "p95TurnRange": [
+      9,
+      93
+    ],
+    "maxTurnMs": 109
+  },
+  "evaluation-before-feedback": {
+    "games": 16,
+    "wins": 10,
+    "losses": 0,
+    "draws": 6,
+    "routes": {
+      "Territorial victory": 10
+    },
+    "winningRounds": [
+      53,
+      42,
+      43,
+      38,
+      35,
+      35,
+      41,
+      31,
+      39,
+      35
+    ],
+    "medianWinningRound": 38.5,
+    "newRejected": 345,
+    "oldRejected": 729,
+    "p95TurnRange": [
+      9,
+      106
+    ],
+    "maxTurnMs": 139
+  },
+  "evaluation": {
+    "games": 16,
+    "wins": 11,
+    "losses": 0,
+    "draws": 5,
+    "routes": {
+      "Territorial victory": 11
+    },
+    "winningRounds": [
+      53,
+      42,
+      33,
+      43,
+      38,
+      35,
+      35,
+      41,
+      31,
+      39,
+      35
+    ],
+    "medianWinningRound": 38,
+    "newRejected": 5,
+    "oldRejected": 321,
+    "p95TurnRange": [
+      9,
+      107
+    ],
+    "maxTurnMs": 125
+  },
+  "holdout": {
+    "games": 16,
+    "wins": 9,
+    "losses": 0,
+    "draws": 7,
+    "routes": {
+      "Military victory": 1,
+      "Territorial victory": 8
+    },
+    "winningRounds": [
+      39,
+      39,
+      34,
+      36,
+      38,
+      40,
+      40,
+      30,
+      27
+    ],
+    "medianWinningRound": 38,
+    "newRejected": 23,
+    "oldRejected": 1221,
+    "p95TurnRange": [
+      15,
+      112
+    ],
+    "maxTurnMs": 145
+  },
+  "military": {
+    "games": 4,
+    "wins": 3,
+    "losses": 0,
+    "draws": 1,
+    "routes": {
+      "Military victory": 3
+    },
+    "winningRounds": [
+      34,
+      32,
+      27
+    ],
+    "medianWinningRound": 32,
+    "newRejected": 0,
+    "oldRejected": 139,
+    "p95TurnRange": [
+      32,
+      111
+    ],
+    "maxTurnMs": 126
+  }
+}
