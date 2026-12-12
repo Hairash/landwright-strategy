@@ -2,7 +2,7 @@
 
 Offline Android strategy game with a seeded square map, deterministic combat, fog, human/bot configurations, hot seat, nine short tutorials, autosave, JSON import/export and an offline PWA.
 
-Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.8.1 (16)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
+Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.9.0 (17)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
 
 ## Source repository
 
@@ -12,7 +12,7 @@ Code and content are maintained at https://github.com/Hairash/landwright-strateg
 
 The Android app stays in portrait. Pan/pinch and ±/Fit work as before. Each human player returns to the map center and zoom saved at the end of their previous turn. Bot actions visible to the human observer play one by one; Fast/Instant are optional. Instant bot skips that bot turn only. Hidden trap/bomb placement does not produce a location highlight. Each observable reaction and bomb explosion is shown separately; effects do not force camera pans.
 
-The HUD keeps Wood, Food, Ore and Gold visible. Expand Goods, Strategic or Advanced to inspect other resources. Hold any cell/control/resource/capability for help; keyboard F1 also works. Construction has category filters. Recruit a unit, then tap an adjacent cell to queue immediately and close the tray. Reopen its building to cancel/refund or change its pending spawn. Work and recruitment complete on future owner turns.
+The portrait HUD shows all 22 resources in two rows of 11. Tap or hold a resource to inspect its sources, recipes and spending routes. The header opens the Resource Network and Unlock Map, with independent pan/zoom, fit and node inspection. The parchment selection tray shows stats, production forecasts, actions and locked capabilities. Tap the thin victory strip for route counts. Hold any cell/control/capability for help; keyboard F1 also works. See [UI redesign verification](docs/ui-redesign.md). Construction has category filters. Recruit a unit, then tap an adjacent cell to queue immediately and close the tray. Reopen its building to cancel/refund or change its pending spawn. Work and recruitment complete on future owner turns.
 
 V3 adds Desert/Swamp, six renewable rare deposits, six specialist industries, expensive imports, five specialist units, defensive/support buildings, deployable barricades/traps, and delayed bombs. Only Scouts with Explorers Guild capture landmarks; Fighters retain learned counterattacks. See [V3 rules](docs/rules-v3.md) for all recipes, abilities, timers and migration details. The supplied brief is preserved in [brief-v3.md](docs/brief-v3.md).
 
@@ -73,6 +73,6 @@ See [AI implementation, measurements and reproduction](docs/ai-report.md). The f
 
 The supplied visual-fixes pack replaces framed map tiles, adds seeded grass variation and continuous water, and confines building ownership tint to explicit surfaces. Small production badges are drawn separately from buildings. See [the audit and verification report](docs/visual-fixes-report.md). Tests run serially to limit memory use on Android. `npm run visual:review` creates offscreen captures using the actual map renderer; these are not device/WebView screenshots.
 
-## 3.8.1 supplied Farm and farmland images
+## 3.9.0 supplied Farm and farmland images
 
 The supplied shed-and-plow PNG replaces the Farm building, with a registered gray-roof ownership mask. The supplied wheat PNG replaces farmland terrain without additional color grading. Recent AI planning, borderless terrain, production badges, registered building geometry, fog and saved games remain supported. See [integration notes](docs/farm-images-update.md).

@@ -54,9 +54,9 @@ test('shared snapped edges meet exactly at fractional pan/zoom and device pixel 
   const left=snappedEdge(x,offset,scale,dpr),right=snappedEdge(x+1,offset,scale,dpr);assert.ok(right>left);const px=(right*scale+offset)*dpr;assert.ok(Math.abs(px-Math.round(px))<1e-8);
  }
 });
-test('renderer uses small separate output badges, no fishery pearls, no redundant landmark badge; status lanes avoid flag/HP',async()=>{
+test('renderer keeps production in inspectors, no resource or redundant landmark badges; status lanes avoid flag/HP',async()=>{
  const s=fixture();for(const [x,type]of ['hq','sawmill','fishery','weaver','refinery'].entries()){const b=addBuilding(s,1,type,{x,y:3},true);b.enabled=false;}s.landmarks=[{type:'granary',pos:{x:1,y:7},owner:1}];
- const before=JSON.stringify(s),h=harness(s);h.view.draw();const badges=h.drawn.filter(a=>a.key.startsWith('resources/'));assert.deepEqual(badges.map(a=>a.key),['resources/planks','resources/food','resources/textile','resources/munitions']);for(const a of badges){assert.equal(a.w,.21);assert.ok(a.y+a.h<3.92)}
+ const before=JSON.stringify(s),h=harness(s);h.view.draw();const badges=h.drawn.filter(a=>a.key.startsWith('resources/'));assert.deepEqual(badges,[]);
  assert.equal(h.drawn.filter(a=>a.key==='landmarks/granary').length,1);const hqStatus=h.drawn.find(a=>a.key==='status/paused'&&a.x<1);assert.ok(hqStatus.x+hqStatus.w<.58,'status stays left of flag');assert.equal(JSON.stringify(s),before);await h.close();
 });
 test('full renderer hides live terrain/deposit changes behind identical explored memory',async()=>{
