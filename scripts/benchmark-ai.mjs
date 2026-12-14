@@ -5,10 +5,11 @@ import {execute,assertState} from '../dist/engine/rules.js';
 import {nextBotCommand} from '../dist/ai/bot.js';
 import {nextBotCommand as baseline} from './bench-baseline/bot.mjs';
 const args=Object.fromEntries(process.argv.slice(2).map(a=>{const [k,v='true']=a.replace(/^--/,'').split('=');return [k,v]}));
-const mode=args.mode||'mixed', rounds=Number(args.rounds||100),size=Number(args.size||12),players=Number(args.players||2);
+const mode=args.mode||'self', rounds=Number(args.rounds||100),size=Number(args.size||12),players=Number(args.players||2);
 const seeds=(args.seeds||'tune-ash,tune-birch').split(','),maps=(args.maps||'continental,highlands,archipelago').split(',');
+if(mode!=='self')throw Error('The frozen v3 baseline uses retired rules. Use --mode=self for v4 comparisons.');
 const profiles=['aggressive','defender','industrial','trader','explorer'];
-const results=[];const out=args.out||'docs/ai-benchmark.json';
+const results=[];const out=args.out||'docs/v4/ai-benchmark.json';
 for(const mapType of maps)for(const seed of seeds)for(let swap=0;swap<(mode==='baseline'?1:2);swap++){
  const bots=Array.from({length:players},(_,i)=>mode==='baseline'?'baseline':mode==='self'?'new':i===swap?'new':'baseline');
  const personalities=Array.from({length:players},(_,i)=>args.personality||profiles[(seeds.indexOf(seed)+maps.indexOf(mapType)+(mode==='self'?(swap?players-1-i:i):0))%5]);

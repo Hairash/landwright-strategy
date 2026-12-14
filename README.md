@@ -1,8 +1,8 @@
-# Verdant Frontiers — V3
+# Landwright — V4
 
 Offline Android strategy game with a seeded square map, deterministic combat, fog, human/bot configurations, hot seat, nine short tutorials, autosave, JSON import/export and an offline PWA.
 
-Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **3.9.1 (18)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
+Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **4.0.0 (19)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
 
 ## Source repository
 
@@ -12,9 +12,17 @@ Code and content are maintained at https://github.com/Hairash/landwright-strateg
 
 The Android app stays in portrait. Pan/pinch and ±/Fit work as before. Each human player returns to the map center and zoom saved at the end of their previous turn. Bot actions visible to the human observer play one by one; Fast/Instant are optional. Instant bot skips that bot turn only. Hidden trap/bomb placement does not produce a location highlight. Each observable reaction and bomb explosion is shown separately; effects do not force camera pans.
 
-The portrait HUD shows all 22 resources in two rows of 11. Tap or hold a resource to inspect its sources, recipes and spending routes. The header opens the Resource Network and Unlock Map, with independent pan/zoom, fit and node inspection. The parchment selection tray shows stats, production forecasts, actions and locked capabilities. Tap the thin victory strip for route counts. Hold any cell/control/capability for help; keyboard F1 also works. See [UI redesign verification](docs/ui-redesign.md). Construction has category filters. Recruit a unit, then tap an adjacent cell to queue immediately and close the tray. Reopen its building to cancel/refund or change its pending spawn. Work and recruitment complete on future owner turns.
+The portrait HUD shows all 13 resources in two compact rows. Tap or hold a resource to inspect its sources, recipes and spending routes. The header opens the Resource Network and Unlock Map, with independent pan/zoom, fit and node inspection. The parchment selection tray shows stats, production forecasts, actions and locked capabilities. Tap the thin victory strip for route counts. Hold any cell/control/capability for help; keyboard F1 also works. See [UI redesign verification](docs/ui-redesign.md). Construction has category filters. Recruit a unit, then tap an adjacent cell to queue immediately and close the tray. Reopen its building to cancel/refund or change its pending spawn. Work and recruitment complete on future owner turns.
 
-V3 adds Desert/Swamp, six renewable rare deposits, six specialist industries, expensive imports, five specialist units, defensive/support buildings, deployable barricades/traps, and delayed bombs. Only Scouts with Explorers Guild capture landmarks; Fighters retain learned counterattacks. See [V3 rules](docs/rules-v3.md) for all recipes, abilities, timers and migration details. The supplied brief is preserved in [brief-v3.md](docs/brief-v3.md).
+V4 uses **13 resources, 39 buildings, 12 units and 29 individually learned skills**. Oil comes from adjacent unoccupied Desert and Herbs from Swamp; no deposit overlays remain. Select a completed guild, choose **Learn**, pay once and complete the skill next owner turn. Knowledge is permanent; losing the facility cancels unfinished research without refund. Research does not consume recruitment allowance.
+
+Processors offer **Paused / Normal / Accelerated** modes. Acceleration attempts an ordinary batch first, then an optional extra batch plus 1 extra Oil, without partial charges. Inspect actual inputs/output and shortages in the tray. Markets have 3 operations; Exchanges have 5, better rates and +1 Gold/turn; Harbors produce +2 Gold without trading. Licenses are individual and permanent; Oil/Herbs imports need no guild.
+
+Builders’ Guild teaches Basic Walls and separate barricade construction/dismantling. A Basic Wall has 4 HP; Fighters deal 2 HP to units or Basic Walls only, Siege Engines deal 4 to buildings. Barricades permanently deal 1 HP and stop any entering ground unit. Mechanical traps deal 2 HP, are consumed and immobilize; both hurt their owner too, including recruits and unloading passengers. Known hazards warn before crossing. Warship fire costs 1 Explosive; timed bombs cost 2, retain their next-owner-end-turn timer and 6-HP cross blast. Trappers have no remote immobilization. Worker menus include learned drainage, mountain demolition and explicit Herb-assisted projects.
+
+The Great Monument uses 25 Planks, 30 Bricks, 20 Metal, 15 Textile, 15 Tools, 10 Equipment and 50 Gold. All three original victory routes remain. Cartography enables Scout capture independently of Mountaineering.
+
+**Compatibility:** v1–v3 originals are backed up in IndexedDB (`pre-v4-autosave` / `pre-v4-import`) before migration. Retired goods convert once, retired buildings refund historical prices, paid recruitment and existing Monuments/countdowns persist, walls cap at 4 HP, and equivalent learned skills survive. A one-time notice explains friendly hazards. Invalid saves retain an original export path. See [v4 design and migration](docs/v4/implementation.md), [authoritative specification](docs/v4/specification.md), and [verification checklist](docs/v4/checklist.md). Older v3 documents describe historical rules.
 
 ## Build in Termux
 
@@ -35,9 +43,13 @@ The app-specific personal debug signing key remains outside shared storage at `~
 
 ## Verification and limits
 
-See [V3 verification](docs/verification-v3.md) and [simulation results](docs/simulation-v3.json). Earlier release reports are historical. The test suite covers engine rules, fog, save migration/roundtrips, UI commands, long presses, all nine tutorials and offline caching. APK verification compares every bundled web asset against `dist`, and checks signature/alignment. Checksums are in `artifacts/SHA256SUMS`.
+See [v4 implementation and verification](docs/v4/implementation.md), [complete-game simulations](docs/v4/simulation.json), [absent-biome simulation](docs/v4/simulation-no-biomes.json) and [real build-order timings](docs/v4/build-order-timing.json). Earlier release reports are historical. The test suite covers engine rules, fog, save migration/roundtrips, UI commands, long presses, all nine tutorials and offline caching. APK verification compares every bundled web asset against `dist`, and checks signature/alignment. Checksums are in `artifacts/SHA256SUMS`.
 
-No physical Android browser/device automation session was available. UI tests use Happy DOM and a mocked Canvas; they do not prove physical touch readability or animation smoothness. Bot tactics are bounded heuristics, not an optimal strategic search. The initial V3 economy is expensive, several simulations remain unfinished at their caps, and competitive balance needs human playtesting.
+No physical Android browser/device automation session was available. UI tests use Happy DOM and a mocked Canvas; they do not prove physical touch readability or animation smoothness. Bot tactics are bounded heuristics, not an optimal strategic search. Three of four representative v4 simulations reached the turn cap without a winner; one completed. Separate military-only and absent Desert/Swamp games also completed, covering all three victory routes. Competitive balance still needs human playtesting. Offscreen Skia captures exercise the actual board renderer; Happy DOM exercises menus and real UI commands.
+
+## Historical release notes
+
+The sections below describe their original releases; v4 rules above supersede them. Frozen pre-v4 AI comparison modes are unavailable against v4 rules. Use `npm run benchmark:ai -- --mode=self` or the v4 simulation harness.
 
 ## 3.1 vector artwork update
 

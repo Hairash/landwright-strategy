@@ -21,7 +21,7 @@ export function navigation(s:State,expired=()=>false){
    for(const q of adjacent(s,p)){
     // Mobile friends cause congestion, not permanent strategic disconnection.
     if(buildings.has(key(q))||!Number.isFinite(travelCost(s,u,q)))continue;
-    const cost=i+travelCost(s,u,p)+(blocked.has(key(q))?1:0);
+    const cost=i+travelCost(s,u,p)+(blocked.has(key(q))?1:0)+(s.deployables?.some(a=>a.armed&&['trap','barricade'].includes(a.kind)&&same(a.pos,p))?20:0);
     if(cost<buckets.length&&cost<(costs.get(key(q))??Infinity)){costs.set(key(q),cost);buckets[cost].push(q)}
    }
   }
@@ -38,7 +38,7 @@ export function danger(s:State,u:Unit,p:Pos){
   if(e.type==='bombardier'&&d<=3)value+=1;
  }
  for(const b of s.buildings)if(b.owner!==u.owner&&b.type==='ballista'&&b.ready&&distance(b.pos,p)<=2)value+=b.remembered?1:2;
- for(const a of s.deployables||[])if(a.kind==='bomb'&&distance(a.pos,p)<=1)value+=a.remembered?2:8;else if(a.kind==='trap'&&a.owner!==u.owner&&same(a.pos,p))value+=a.remembered?1:4;
+ for(const a of s.deployables||[])if(a.kind==='bomb'&&distance(a.pos,p)<=1)value+=a.remembered?2:8;else if((a.kind==='trap'||a.kind==='barricade')&&same(a.pos,p))value+=a.remembered?1:4;
  // A stale sighting is uncertainty, never a current target or exact occupied cell.
  for(const [id,v]of Object.entries(s.knowledge[u.owner]?.seenUnits||{})){
   if(v==='missing'||s.units.some(e=>e.id===Number(id)))continue;

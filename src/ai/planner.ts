@@ -27,7 +27,7 @@ function chooseGoal(s:State,previous:BotMemory|undefined):Goal {
  const near=s.buildings.filter(b=>b.owner!==owner&&['hq','monument'].includes(b.type)).sort((a,b)=>(a.type==='monument'?-12:0)-(b.type==='monument'?-12:0)||distance(a.pos,hq.pos)-distance(b.pos,hq.pos))[0];
  const options:{kind:Goal['kind'];score:number;target?:Pos;reason:string}[]=[{kind:'explore',score:40*p.explore,reason:'Find reachable objectives and inputs'}];
  if(threats.length)options.push({kind:'survive',score:160+threats.length*10,target:hq.pos,reason:'Visible attackers threaten home production'});
- if(s.config.victory.territorial)options.push({kind:'territory',score:65+territory*10+(s.players[owner].capabilities.includes('explorers')?15:0)+10*p.explore,target:s.landmarks.filter(l=>l.owner!==owner).sort((a,b)=>distance(a.pos,hq.pos)-distance(b.pos,hq.pos))[0]?.pos,reason:territory>=s.territorialThreshold?'Hold landmark majority through the victory timer':'Secure a landmark majority with guild scouts'});
+ if(s.config.victory.territorial)options.push({kind:'territory',score:65+territory*10+(s.players[owner].capabilities.includes('cartography')?15:0)+10*p.explore,target:s.landmarks.filter(l=>l.owner!==owner).sort((a,b)=>distance(a.pos,hq.pos)-distance(b.pos,hq.pos))[0]?.pos,reason:territory>=s.territorialThreshold?'Hold landmark majority through the victory timer':'Secure a landmark majority with guild scouts'});
  if(near)options.push({kind:'attack',score:55*p.pressure+own.filter(u=>u.type==='siege').length*9+(near.type==='monument'?80:0),target:near.pos,reason:near.remembered?'Reconnoiter last-seen strategic building':'Pressure a visible strategic building'});
  if(s.config.victory.economic)options.push({kind:'monument',score:35*p.economy+(canPay(s.players[owner].stock,B.monument.cost)?160:0)+(s.round>35?35:0)+(s.buildings.some(b=>b.owner===owner&&b.type==='monument')?140:0),reason:'Complete and protect the monument supply chain'});
  let selected=options.sort((a,b)=>b.score-a.score)[0];
@@ -36,6 +36,7 @@ function chooseGoal(s:State,previous:BotMemory|undefined):Goal {
  if(old&&old.stalled<6&&s.round-old.since<10&&selected.kind!=='survive'){
   const keep=options.find(g=>g.kind===old.kind);if(keep&&keep.score+12>=selected.score)selected=keep;
  }
+ if(old?.kind==='monument'&&s.config.victory.economic&&selected.kind!=='survive')selected={kind:'monument',score:100,reason:'Finish the committed ordinary-resource Monument chain'};
  if(stalled>=6&&selected.kind!=='survive'&&selected.kind!=='monument'&&s.config.victory.economic)selected={kind:'monument',score:90,reason:'Stalled territorial/attack route; diversify into a monument'};
  return {kind:selected.kind,target:selected.target,since:old?.kind===selected.kind?old.since:s.round,progress,stalled:old?.kind===selected.kind?stalled:0,reason:selected.reason};
 }
@@ -43,7 +44,7 @@ function attacks(s:State):Command[]{
  const commands:Command[]=[],own=s.units.filter(u=>u.owner===s.current&&u.pos&&!u.attacked&&!u.work&&!disabled(s,u));
  for(const u of own){
   if(u.type==='fighter')for(const e of s.units.filter(e=>e.owner!==u.owner&&e.pos&&distance(e.pos,u.pos!)===1))commands.push({type:'AttackUnit',id:u.id,target:e.id});
-  if(u.type==='siege')for(const b of s.buildings.filter(b=>b.owner!==u.owner&&!b.remembered&&distance(b.pos,u.pos!)<=2))commands.push({type:'AttackBuilding',id:u.id,target:b.id});
+  if(u.type==='siege'||u.type==='fighter')for(const b of s.buildings.filter(b=>b.owner!==u.owner&&!b.remembered&&(u.type==='siege'||b.type==='wall')&&distance(b.pos,u.pos!)<=(u.type==='fighter'?1:2)))commands.push({type:'AttackBuilding',id:u.id,target:b.id});
   if(u.type==='warship')for(const e of s.units.filter(e=>e.owner!==u.owner&&e.pos&&distance(e.pos,u.pos!)<=3))commands.push({type:'AttackArea',id:u.id,pos:e.pos!});
   if(u.type==='sentinel'&&u.facing&&ray(s,u).target)commands.push({type:'FireSentinel',id:u.id});
  }
@@ -90,8 +91,8 @@ export function decide(state:State,failed:Set<string>=new Set(),options:Decision
    const cost=c.type==='PlaceTimedBomb'?TACTICS.bombCost:c.type==='PlaceMechanicalTrap'?TACTICS.trapCost:TACTICS.barricadeCost;
    if(canPay(s.players[owner].stock,cost))add(c,c.type==='PlaceTimedBomb'?135:55,'Specialist area denial');
   }else if(c.type==='HealUnit'||c.type==='HealAtHospital'){
-   if(canPay(s.players[owner].stock,c.type==='HealUnit'?{medicine:1}:{food:2,medicine:1}))add(c,145,'Restore vulnerable ally');
-  }else add(c,c.type==='Disable'?160:c.type==='Immobilize'?125:95,'Specialist tactical opportunity');
+   if(canPay(s.players[owner].stock,c.type==='HealUnit'?{herbs:1}:{food:2,herbs:1}))add(c,145,'Restore vulnerable ally');
+  }else add(c,c.type==='Disable'?160:95,'Specialist tactical opportunity');
  }
  const yieldRequests=new Map<number,Pos>();
  const nav=navigation(s,expired),claimed=new Set<string>(),claims=assignments({...s,buildings:s.buildings.map(b=>b.owner===owner?{...b,ready:true}:b)});
@@ -100,7 +101,7 @@ export function decide(state:State,failed:Set<string>=new Set(),options:Decision
   // A capture already in progress must survive until the next owner turn.
   if(s.landmarks.some(l=>l.capture?.unit===u.id)&&danger(s,u,u.pos!)<u.hp)continue;
   let targets:Pos[]=[],range=0,priority=48;
-  if(u.type==='scout'&&s.players[owner].capabilities.includes('explorers')){
+  if(u.type==='scout'&&s.players[owner].capabilities.includes('cartography')){
    const lands=s.landmarks.filter(l=>l.owner!==owner&&!claimed.has(key(l.pos))&&!s.units.some(v=>v.owner===owner&&v.id!==u.id&&v.pos&&same(v.pos,l.pos)));
    const ranked=lands.map(l=>({l,d:nav.field(u,[l.pos]).get(key(u.pos!))??Infinity})).filter(v=>Number.isFinite(v.d)).sort((a,b)=>(a.d-(prior?.unitTargets?.[u.id]===key(a.l.pos)?4:0))-(b.d-(prior?.unitTargets?.[u.id]===key(b.l.pos)?4:0)));
    if(ranked.length){targets=[ranked[0].l.pos];claimed.add(key(targets[0]));memory.unitTargets![u.id]=key(targets[0]);priority=100}
@@ -112,12 +113,12 @@ export function decide(state:State,failed:Set<string>=new Set(),options:Decision
   if(u.type==='fighter'||u.type==='warship'){
    targets=enemies.filter(e=>u.type!=='fighter'||!U[e.type].naval).sort((a,b)=>distance(a.pos!,u.pos!)-distance(b.pos!,u.pos!)).slice(0,3).map(e=>e.pos!);range=u.type==='fighter'?1:3;priority=68*profile.pressure;
    if(goal.kind==='survive')targets=enemies.filter(e=>distance(e.pos!,hq.pos)<7).map(e=>e.pos!);
-   if(!targets.length){targets=own.filter(v=>v.type==='siege'||v.type==='scout'&&s.players[owner].capabilities.includes('explorers')).map(v=>v.pos!);range=2;priority=42}
+   if(!targets.length){targets=own.filter(v=>v.type==='siege'||v.type==='scout'&&s.players[owner].capabilities.includes('cartography')).map(v=>v.pos!);range=2;priority=42}
   }
   if(u.type==='worker'){
    const producers=s.buildings.filter(b=>b.owner===owner&&['farm','weaver'].includes(b.type)&&(claims[b.id]?.length||0)<2);
-   targets=producers.flatMap(b=>adjacent(s,b.pos).filter(p=>tile(s,p)==='grass'&&!s.landmarks.some(l=>same(l.pos,p))&&!s.deposits?.some(d=>same(d.pos,p))&&(!occupied(s,p)||same(p,u.pos!))&&!s.buildings.some(other=>other.owner===owner&&other.id<b.id&&['farm','weaver'].includes(other.type)&&distance(other.pos,p)===1)));
-   priority=85;if(!targets.length&&s.round>5)continue;
+   targets=producers.flatMap(b=>adjacent(s,b.pos).filter(p=>tile(s,p)==='grass'&&!s.landmarks.some(l=>same(l.pos,p))&&(!occupied(s,p)||same(p,u.pos!))&&!s.buildings.some(other=>other.owner===owner&&other.id<b.id&&['farm','weaver'].includes(other.type)&&distance(other.pos,p)===1)));
+   priority=85;const clear=s.deployables?.filter(a=>!a.remembered&&a.owner!==owner&&s.players[owner].capabilities.includes(a.kind==='barricade'?'barricadeDismantling':a.kind==='trap'?'mechanicalTraps':'demolitionEngineering')).sort((a,b)=>distance(a.pos,u.pos!)-distance(b.pos,u.pos!))[0];if(clear){targets=adjacent(s,clear.pos).filter(p=>!occupied(s,p)||same(p,u.pos!));priority=100}if(!targets.length&&s.round>5)continue;
   }
   if(U[u.type].capacity){
    if(u.passengers.length){
@@ -148,7 +149,7 @@ export function decide(state:State,failed:Set<string>=new Set(),options:Decision
    if(currentRisk>=u.hp&&risk<currentRisk)score=Math.max(score,150+(currentRisk-risk)*5);
    if(u.type==='scout'&&targets.some(t=>same(t,r.pos)))score+=25;
    score-=risk*(u.type==='fighter'?12:22)*profile.risk+visit*7;
-   if(r.path.some(p=>s.deployables?.some(d=>!d.remembered&&d.kind==='trap'&&d.owner!==owner&&same(d.pos,p))))score-=70;
+   if(r.path.some(p=>s.deployables?.some(d=>!d.remembered&&['trap','barricade'].includes(d.kind)&&same(d.pos,p))))score-=70;
    // Avoid stranding siege without an escort in a known enemy reach envelope.
    if(u.type==='siege'&&risk>0&&!own.some(v=>v.type==='fighter'&&distance(v.pos!,r.pos)<=2))score-=35;
    if(score>0)moves.push({pos:r.pos,score,path:r.path});
@@ -161,7 +162,7 @@ export function decide(state:State,failed:Set<string>=new Set(),options:Decision
    }
    add(c,score,targets.length?'Advance '+u.type+' toward '+goal.kind:'Scout reachable frontier');
   }
-  if(u.type==='worker'&&s.players[owner].capabilities.includes('engineering')&&canPay(s.players[owner].stock,{planks:3,tools:1}))for(const pos of adjacent(s,u.pos!))if(visible(s,owner,pos)&&tile(s,pos)==='water'&&!occupied(s,pos)&&!s.bridges.includes(key(pos))&&!s.units.some(v=>v.work?.target&&same(v.work.target,pos)))add({type:'StartBridgeConstruction',id:u.id,pos},20,'Extend a coastal route');
+  if(u.type==='worker'&&s.players[owner].capabilities.includes('bridgeEngineering')&&canPay(s.players[owner].stock,{planks:3,tools:1}))for(const pos of adjacent(s,u.pos!))if(visible(s,owner,pos)&&tile(s,pos)==='water'&&!occupied(s,pos)&&!s.bridges.includes(key(pos))&&!s.units.some(v=>v.work?.target&&same(v.work.target,pos)))add({type:'StartBridgeConstruction',id:u.id,pos},20,'Extend a coastal route');
  }
  for(const [id,waiting]of yieldRequests){
   const u=own.find(v=>v.id===id)!;

@@ -1,3 +1,4 @@
+import {skills} from './helpers/v4.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {newGame,addUnit,addBuilding,key} from '../dist/engine/state.js';
@@ -13,7 +14,7 @@ const act=(s,c)=>{const r=execute(s,c);assert.ok(r.ok,r.error);return r.state};
 
 test('decision, goal, candidate count and preview work are invariant to hidden state for every personality',()=>{
  for(const name of PERSONALITIES){const a=fixture(true);a.config.personalities[0]=name;addUnit(a,0,'fighter',p(3,3));addUnit(a,0,'scout',p(2,4));refreshVision(a);
- const b=structuredClone(a);b.players[1].stock.wood=999;b.players[1].capabilities.push('training','explorers');addUnit(b,1,'fighter',p(10,8));addBuilding(b,1,'ballista',p(10,10),true);b.terrain[11*12+11]='mountain';b.nextId+=100;b.revision+=40;refreshVision(b);
+ const b=structuredClone(a);b.players[1].stock.wood=999;b.players[1].capabilities.push(...skills('training','explorers'));addUnit(b,1,'fighter',p(10,8));addBuilding(b,1,'ballista',p(10,10),true);b.terrain[11*12+11]='mountain';b.nextId+=100;b.revision+=40;refreshVision(b);
  assert.deepEqual(decide(a),decide(b),name);
  assert.equal(decisionView(b).units.some(u=>u.owner===1),false);
  }
@@ -40,21 +41,21 @@ test('all personalities take an immediate headquarters win through real rules',(
  for(const name of PERSONALITIES){const s=fixture();s.config.personalities[0]=name;const hq=s.buildings.find(b=>b.owner===1);hq.hp=4;const u=addUnit(s,0,'siege',p(9,7));refreshVision(s);const c=decide(s).command;assert.deepEqual(c,{type:'AttackBuilding',id:u.id,target:hq.id});assert.equal(act(s,c).winner,0)}
 });
 test('combat previews reproduce retaliation and guardian reactions without mutating observations',()=>{
- const s=fixture();s.players[1].capabilities.push('training');const a=addUnit(s,0,'fighter',p(4,4)),b=addUnit(s,1,'fighter',p(5,4)),guard=addUnit(s,1,'guardian',p(5,3));refreshVision(s);
+ const s=fixture();s.players[1].capabilities.push(...skills('training'));const a=addUnit(s,0,'fighter',p(4,4)),b=addUnit(s,1,'fighter',p(5,4)),guard=addUnit(s,1,'guardian',p(5,3));refreshVision(s);
  const view=decisionView(s),before=structuredClone(view),c={type:'AttackUnit',id:a.id,target:b.id};const predicted=previewCommand(view,c),actual=act(s,c);
  assert.deepEqual(view,before);for(const id of [a.id,b.id,guard.id])assert.equal(predicted.units.find(u=>u.id===id).hp,actual.units.find(u=>u.id===id).hp);
  assert.equal(predicted.units.find(u=>u.id===guard.id).reaction,false);
  assert.equal(previewCommand(view,{type:'EndTurn'}),null);
 });
 test('two attackers finish a wounded fighter without suffering an avoidable counterattack',()=>{
- let s=fixture();s.players[1].capabilities.push('training');const a=addUnit(s,0,'fighter',p(4,4));const b=addUnit(s,0,'fighter',p(5,3));a.hp=1;const e=addUnit(s,1,'fighter',p(5,4));e.hp=3;refreshVision(s);
+ let s=fixture();s.players[1].capabilities.push(...skills('training'));const a=addUnit(s,0,'fighter',p(4,4));const b=addUnit(s,0,'fighter',p(5,3));a.hp=1;const e=addUnit(s,1,'fighter',p(5,4));e.hp=3;refreshVision(s);
  const c=decide(s).command;assert.equal(c.type,'AttackUnit');assert.equal(c.id,b.id);s=act(s,c);const next=decide(s).command;assert.equal(next.type,'AttackUnit');s=act(s,next);assert.ok(!s.units.some(u=>u.id===e.id));assert.ok(s.units.some(u=>u.id===a.id));
 });
 test('warship refuses splash damage that kills valuable friendly units',()=>{
  const s=fixture();s.terrain[4*12+4]='water';const ship=addUnit(s,0,'warship',p(4,4));addUnit(s,1,'worker',p(6,4));addUnit(s,0,'siege',p(6,3)).hp=1;addUnit(s,0,'fighter',p(7,4)).hp=1;refreshVision(s);assert.notEqual(decide(s).command.type,'AttackArea');
 });
 test('scout keeps an active capture, then completes it on the next owner turn',()=>{
- let s=fixture();s.players[0].capabilities.push('explorers');const scout=addUnit(s,0,'scout',p(5,2));updateCaptures(s);refreshVision(s);
+ let s=fixture();s.players[0].capabilities.push(...skills('explorers'));const scout=addUnit(s,0,'scout',p(5,2));updateCaptures(s);refreshVision(s);
  const c=decide(s).command;assert.ok(c.type!=='MoveUnit'||c.id!==scout.id);s=act(s,{type:'EndTurn'});s=act(s,{type:'EndTurn'});assert.equal(s.landmarks[0].owner,0);
 });
 test('zero work budget supplies a legal EndTurn fallback',()=>{
@@ -91,7 +92,7 @@ test('a marginal wood reserve does not cause a processor enable/disable loop',()
 });
 
 test('scout assignments persist when EndTurn is selected',()=>{
- let s=fixture();s.players[0].capabilities.push('explorers');const scout=addUnit(s,0,'scout',p(3,3));refreshVision(s);const c=nextBotCommand(s);s=act(s,c);const target=s.botMemory[0].unitTargets[scout.id];assert.ok(target);
+ let s=fixture();s.players[0].capabilities.push(...skills('explorers'));const scout=addUnit(s,0,'scout',p(3,3));refreshVision(s);const c=nextBotCommand(s);s=act(s,c);const target=s.botMemory[0].unitTargets[scout.id];assert.ok(target);
  for(const u of s.units.filter(u=>u.owner===0)){u.move=0;u.attacked=true}
  nextBotCommand(s);assert.equal(s.botMemory[0].unitTargets[scout.id],target);
 });

@@ -1,0 +1,4849 @@
+[
+  {
+    "seed": "timing-ash",
+    "name": "fighter",
+    "completed": true,
+    "blockedNext": null,
+    "round": 5,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "barracks": 4,
+      "fighter": 5
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "barracks",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 4,
+        "type": "RecruitUnit",
+        "id": 7,
+        "kind": "fighter",
+        "pos": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    ],
+    "stock": {
+      "wood": 7,
+      "food": 8,
+      "ore": 8,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-ash",
+    "name": "barricade",
+    "completed": true,
+    "blockedNext": null,
+    "round": 6,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "builders": 4,
+      "barricadeConstruction": 5
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "builders",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 4,
+        "type": "StartResearch",
+        "facilityId": 7,
+        "skillId": "barricadeConstruction"
+      },
+      {
+        "round": 5,
+        "type": "StartBarricade",
+        "id": 2,
+        "pos": {
+          "x": 1,
+          "y": 3
+        }
+      }
+    ],
+    "stock": {
+      "wood": 7,
+      "food": 15,
+      "ore": 6,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-ash",
+    "name": "wall",
+    "completed": true,
+    "blockedNext": null,
+    "round": 7,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "builders": 4,
+      "basicFortification": 6,
+      "wall": 7
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "builders",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 5,
+        "type": "StartResearch",
+        "facilityId": 7,
+        "skillId": "basicFortification"
+      },
+      {
+        "round": 6,
+        "type": "BuildBuilding",
+        "kind": "wall",
+        "pos": {
+          "x": 3,
+          "y": 1
+        }
+      }
+    ],
+    "stock": {
+      "wood": 8,
+      "food": 16,
+      "ore": 9,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-ash",
+    "name": "counterattack",
+    "completed": true,
+    "blockedNext": null,
+    "round": 5,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "training": 4,
+      "defensiveCombat": 5
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "training",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 4,
+        "type": "StartResearch",
+        "facilityId": 7,
+        "skillId": "defensiveCombat"
+      }
+    ],
+    "stock": {
+      "wood": 7,
+      "food": 8,
+      "ore": 8,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-ash",
+    "name": "dismantling",
+    "completed": true,
+    "blockedNext": null,
+    "round": 5,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "builders": 4,
+      "barricadeDismantling": 5
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "builders",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 4,
+        "type": "StartResearch",
+        "facilityId": 7,
+        "skillId": "barricadeDismantling"
+      }
+    ],
+    "stock": {
+      "wood": 6,
+      "food": 14,
+      "ore": 5,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-ash",
+    "name": "siege",
+    "completed": true,
+    "blockedNext": null,
+    "round": 11,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "barracks": 4,
+      "fighter": 5,
+      "workshop": 8,
+      "siege": 11
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "barracks",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 4,
+        "type": "RecruitUnit",
+        "id": 7,
+        "kind": "fighter",
+        "pos": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      {
+        "round": 7,
+        "type": "BuildBuilding",
+        "kind": "workshop",
+        "pos": {
+          "x": 3,
+          "y": 1
+        }
+      },
+      {
+        "round": 10,
+        "type": "RecruitUnit",
+        "id": 9,
+        "kind": "siege",
+        "pos": {
+          "x": 2,
+          "y": 1
+        }
+      }
+    ],
+    "stock": {
+      "wood": 5,
+      "food": 10,
+      "ore": 9,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-ash",
+    "name": "ballista",
+    "completed": true,
+    "blockedNext": null,
+    "round": 56,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 3,
+      "market": 5,
+      "sawmill": 6,
+      "masonry": 9,
+      "smelter": 12,
+      "toolmaker": 15,
+      "armory": 18,
+      "engineering": 18,
+      "fortification": 54,
+      "defensiveArtillery": 55,
+      "ballista": 56
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 2,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 4,
+        "type": "BuildBuilding",
+        "kind": "market",
+        "pos": {
+          "x": 3,
+          "y": 1
+        }
+      },
+      {
+        "round": 5,
+        "type": "BuildBuilding",
+        "kind": "sawmill",
+        "pos": {
+          "x": 4,
+          "y": 2
+        }
+      },
+      {
+        "round": 8,
+        "type": "BuildBuilding",
+        "kind": "masonry",
+        "pos": {
+          "x": 1,
+          "y": 3
+        }
+      },
+      {
+        "round": 11,
+        "type": "BuildBuilding",
+        "kind": "smelter",
+        "pos": {
+          "x": 3,
+          "y": 0
+        }
+      },
+      {
+        "round": 14,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 14,
+        "type": "BuildBuilding",
+        "kind": "toolmaker",
+        "pos": {
+          "x": 5,
+          "y": 2
+        }
+      },
+      {
+        "round": 15,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 17,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "armory",
+        "pos": {
+          "x": 0,
+          "y": 3
+        }
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "engineering",
+        "pos": {
+          "x": 4,
+          "y": 3
+        }
+      },
+      {
+        "round": 18,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 21,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 25,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 26,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 27,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 28,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 29,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "paused"
+      },
+      {
+        "round": 29,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 30,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 31,
+        "type": "PurchaseTradeLicense",
+        "id": 8,
+        "license": "textile"
+      },
+      {
+        "round": 31,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 32,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 34,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 36,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 38,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 40,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 42,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 44,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 46,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 48,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "paused"
+      },
+      {
+        "round": 48,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 50,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 51,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 52,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "BuildBuilding",
+        "kind": "fortification",
+        "pos": {
+          "x": 1,
+          "y": 4
+        }
+      },
+      {
+        "round": 54,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "normal"
+      },
+      {
+        "round": 54,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 54,
+        "type": "StartResearch",
+        "facilityId": 15,
+        "skillId": "defensiveArtillery"
+      },
+      {
+        "round": 55,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "normal"
+      },
+      {
+        "round": 55,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "normal"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 55,
+        "type": "BuildBuilding",
+        "kind": "ballista",
+        "pos": {
+          "x": 3,
+          "y": 4
+        }
+      }
+    ],
+    "stock": {
+      "wood": 61,
+      "food": 65,
+      "ore": 1,
+      "planks": 18,
+      "bricks": 4,
+      "metal": 9,
+      "textile": 2,
+      "tools": 9,
+      "equipment": 6,
+      "gold": 1,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-ash",
+    "name": "bombardier",
+    "completed": true,
+    "blockedNext": null,
+    "round": 84,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 3,
+      "market": 5,
+      "sawmill": 6,
+      "masonry": 9,
+      "smelter": 12,
+      "toolmaker": 15,
+      "armory": 18,
+      "engineering": 18,
+      "demolitionEngineering": 54,
+      "refinery": 57,
+      "explosiveWarfare": 73,
+      "workshop": 83,
+      "bombardier": 84
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 2,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 4,
+        "type": "BuildBuilding",
+        "kind": "market",
+        "pos": {
+          "x": 3,
+          "y": 1
+        }
+      },
+      {
+        "round": 5,
+        "type": "BuildBuilding",
+        "kind": "sawmill",
+        "pos": {
+          "x": 4,
+          "y": 2
+        }
+      },
+      {
+        "round": 8,
+        "type": "BuildBuilding",
+        "kind": "masonry",
+        "pos": {
+          "x": 1,
+          "y": 3
+        }
+      },
+      {
+        "round": 11,
+        "type": "BuildBuilding",
+        "kind": "smelter",
+        "pos": {
+          "x": 3,
+          "y": 0
+        }
+      },
+      {
+        "round": 14,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 14,
+        "type": "BuildBuilding",
+        "kind": "toolmaker",
+        "pos": {
+          "x": 5,
+          "y": 2
+        }
+      },
+      {
+        "round": 15,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 17,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "armory",
+        "pos": {
+          "x": 0,
+          "y": 3
+        }
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "engineering",
+        "pos": {
+          "x": 4,
+          "y": 3
+        }
+      },
+      {
+        "round": 18,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 21,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 25,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 26,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 27,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 28,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 29,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "paused"
+      },
+      {
+        "round": 29,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 30,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 31,
+        "type": "PurchaseTradeLicense",
+        "id": 8,
+        "license": "textile"
+      },
+      {
+        "round": 31,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 32,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 34,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 36,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 38,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 40,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 42,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 44,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 46,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 48,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "paused"
+      },
+      {
+        "round": 48,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 50,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 51,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 52,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "StartResearch",
+        "facilityId": 14,
+        "skillId": "demolitionEngineering"
+      },
+      {
+        "round": 54,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "normal"
+      },
+      {
+        "round": 54,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 55,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "normal"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 56,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 56,
+        "type": "BuildBuilding",
+        "kind": "refinery",
+        "pos": {
+          "x": 1,
+          "y": 4
+        }
+      },
+      {
+        "round": 57,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 57,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 58,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 59,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "paused"
+      },
+      {
+        "round": 59,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 59,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 60,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 61,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 62,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 62,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 63,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 64,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 65,
+        "type": "PurchaseTradeLicense",
+        "id": 8,
+        "license": "oil"
+      },
+      {
+        "round": 65,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 66,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 67,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 68,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "oil",
+        "direction": "buy"
+      },
+      {
+        "round": 68,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 69,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 70,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 71,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "oil",
+        "direction": "buy"
+      },
+      {
+        "round": 71,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 72,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 72,
+        "type": "StartResearch",
+        "facilityId": 16,
+        "skillId": "explosiveWarfare"
+      },
+      {
+        "round": 73,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "normal"
+      },
+      {
+        "round": 73,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 74,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "normal"
+      },
+      {
+        "round": 74,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 74,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 75,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "paused"
+      },
+      {
+        "round": 75,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 75,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 76,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 77,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 77,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 78,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "oil",
+        "direction": "buy"
+      },
+      {
+        "round": 78,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 79,
+        "type": "SetProductionMode",
+        "buildingId": 10,
+        "mode": "paused"
+      },
+      {
+        "round": 79,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 80,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 81,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "oil",
+        "direction": "buy"
+      },
+      {
+        "round": 81,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 82,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 82,
+        "type": "BuildBuilding",
+        "kind": "workshop",
+        "pos": {
+          "x": 3,
+          "y": 4
+        }
+      },
+      {
+        "round": 83,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 83,
+        "type": "RecruitUnit",
+        "id": 18,
+        "kind": "bombardier",
+        "pos": {
+          "x": 2,
+          "y": 4
+        }
+      }
+    ],
+    "stock": {
+      "wood": 103,
+      "food": 85,
+      "ore": 4,
+      "planks": 18,
+      "bricks": 20,
+      "metal": 13,
+      "textile": 6,
+      "tools": 12,
+      "equipment": 8,
+      "gold": 3,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-ash",
+    "name": "warship",
+    "completed": true,
+    "blockedNext": null,
+    "round": 68,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 3,
+      "market": 5,
+      "sawmill": 6,
+      "masonry": 9,
+      "smelter": 12,
+      "toolmaker": 15,
+      "armory": 18,
+      "engineering": 18,
+      "demolitionEngineering": 54,
+      "refinery": 57,
+      "shipyard": 66,
+      "warship": 68
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 2,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 4,
+        "type": "BuildBuilding",
+        "kind": "market",
+        "pos": {
+          "x": 3,
+          "y": 1
+        }
+      },
+      {
+        "round": 5,
+        "type": "BuildBuilding",
+        "kind": "sawmill",
+        "pos": {
+          "x": 4,
+          "y": 2
+        }
+      },
+      {
+        "round": 8,
+        "type": "BuildBuilding",
+        "kind": "masonry",
+        "pos": {
+          "x": 1,
+          "y": 3
+        }
+      },
+      {
+        "round": 11,
+        "type": "BuildBuilding",
+        "kind": "smelter",
+        "pos": {
+          "x": 3,
+          "y": 0
+        }
+      },
+      {
+        "round": 14,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 14,
+        "type": "BuildBuilding",
+        "kind": "toolmaker",
+        "pos": {
+          "x": 5,
+          "y": 2
+        }
+      },
+      {
+        "round": 15,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 17,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "armory",
+        "pos": {
+          "x": 0,
+          "y": 3
+        }
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "engineering",
+        "pos": {
+          "x": 4,
+          "y": 3
+        }
+      },
+      {
+        "round": 18,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 21,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 25,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 26,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 27,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 28,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 29,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "paused"
+      },
+      {
+        "round": 29,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 30,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 31,
+        "type": "PurchaseTradeLicense",
+        "id": 8,
+        "license": "textile"
+      },
+      {
+        "round": 31,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 32,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 34,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 36,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 38,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 40,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 42,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 44,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 46,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 48,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "paused"
+      },
+      {
+        "round": 48,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 50,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 51,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 52,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "StartResearch",
+        "facilityId": 14,
+        "skillId": "demolitionEngineering"
+      },
+      {
+        "round": 54,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "normal"
+      },
+      {
+        "round": 54,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 55,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "normal"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 56,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 56,
+        "type": "BuildBuilding",
+        "kind": "refinery",
+        "pos": {
+          "x": 1,
+          "y": 4
+        }
+      },
+      {
+        "round": 56,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 2,
+          "y": 5
+        }
+      },
+      {
+        "round": 57,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 57,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 57,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 2,
+          "y": 7
+        }
+      },
+      {
+        "round": 58,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 58,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 4,
+          "y": 7
+        }
+      },
+      {
+        "round": 59,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "paused"
+      },
+      {
+        "round": 59,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 59,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 59,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 5,
+          "y": 8
+        }
+      },
+      {
+        "round": 60,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 60,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 7,
+          "y": 8
+        }
+      },
+      {
+        "round": 61,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 61,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 9,
+          "y": 8
+        }
+      },
+      {
+        "round": 62,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 62,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 62,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 11,
+          "y": 8
+        }
+      },
+      {
+        "round": 63,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 63,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 11,
+          "y": 6
+        }
+      },
+      {
+        "round": 64,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 64,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 11,
+          "y": 4
+        }
+      },
+      {
+        "round": 65,
+        "type": "PurchaseTradeLicense",
+        "id": 8,
+        "license": "oil"
+      },
+      {
+        "round": 65,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 65,
+        "type": "BuildBuilding",
+        "kind": "shipyard",
+        "pos": {
+          "x": 11,
+          "y": 3
+        }
+      },
+      {
+        "round": 66,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 66,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "normal"
+      },
+      {
+        "round": 66,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 67,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 67,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 67,
+        "type": "RecruitUnit",
+        "id": 17,
+        "kind": "warship",
+        "pos": {
+          "x": 11,
+          "y": 2
+        }
+      }
+    ],
+    "stock": {
+      "wood": 77,
+      "food": 73,
+      "ore": 0,
+      "planks": 4,
+      "bricks": 10,
+      "metal": 12,
+      "textile": 0,
+      "tools": 12,
+      "equipment": 5,
+      "gold": 1,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-birch",
+    "name": "fighter",
+    "completed": true,
+    "blockedNext": null,
+    "round": 5,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "barracks": 4,
+      "fighter": 5
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "barracks",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 4,
+        "type": "RecruitUnit",
+        "id": 7,
+        "kind": "fighter",
+        "pos": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    ],
+    "stock": {
+      "wood": 7,
+      "food": 8,
+      "ore": 8,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-birch",
+    "name": "barricade",
+    "completed": true,
+    "blockedNext": null,
+    "round": 6,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "builders": 4,
+      "barricadeConstruction": 5
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "builders",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 4,
+        "type": "StartResearch",
+        "facilityId": 7,
+        "skillId": "barricadeConstruction"
+      },
+      {
+        "round": 5,
+        "type": "StartBarricade",
+        "id": 2,
+        "pos": {
+          "x": 1,
+          "y": 3
+        }
+      }
+    ],
+    "stock": {
+      "wood": 7,
+      "food": 15,
+      "ore": 6,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-birch",
+    "name": "wall",
+    "completed": true,
+    "blockedNext": null,
+    "round": 7,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "builders": 4,
+      "basicFortification": 6,
+      "wall": 7
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "builders",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 5,
+        "type": "StartResearch",
+        "facilityId": 7,
+        "skillId": "basicFortification"
+      },
+      {
+        "round": 6,
+        "type": "BuildBuilding",
+        "kind": "wall",
+        "pos": {
+          "x": 3,
+          "y": 1
+        }
+      }
+    ],
+    "stock": {
+      "wood": 8,
+      "food": 16,
+      "ore": 9,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-birch",
+    "name": "counterattack",
+    "completed": true,
+    "blockedNext": null,
+    "round": 5,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "training": 4,
+      "defensiveCombat": 5
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "training",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 4,
+        "type": "StartResearch",
+        "facilityId": 7,
+        "skillId": "defensiveCombat"
+      }
+    ],
+    "stock": {
+      "wood": 7,
+      "food": 8,
+      "ore": 8,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-birch",
+    "name": "dismantling",
+    "completed": true,
+    "blockedNext": null,
+    "round": 5,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "builders": 4,
+      "barricadeDismantling": 5
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "builders",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 4,
+        "type": "StartResearch",
+        "facilityId": 7,
+        "skillId": "barricadeDismantling"
+      }
+    ],
+    "stock": {
+      "wood": 6,
+      "food": 14,
+      "ore": 5,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-birch",
+    "name": "siege",
+    "completed": true,
+    "blockedNext": null,
+    "round": 11,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 2,
+      "barracks": 4,
+      "fighter": 5,
+      "workshop": 8,
+      "siege": 11
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 3,
+        "type": "BuildBuilding",
+        "kind": "barracks",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 4,
+        "type": "RecruitUnit",
+        "id": 7,
+        "kind": "fighter",
+        "pos": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      {
+        "round": 7,
+        "type": "BuildBuilding",
+        "kind": "workshop",
+        "pos": {
+          "x": 3,
+          "y": 1
+        }
+      },
+      {
+        "round": 10,
+        "type": "RecruitUnit",
+        "id": 9,
+        "kind": "siege",
+        "pos": {
+          "x": 2,
+          "y": 1
+        }
+      }
+    ],
+    "stock": {
+      "wood": 5,
+      "food": 10,
+      "ore": 9,
+      "planks": 0,
+      "bricks": 0,
+      "metal": 0,
+      "textile": 0,
+      "tools": 0,
+      "equipment": 0,
+      "gold": 0,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-birch",
+    "name": "ballista",
+    "completed": true,
+    "blockedNext": null,
+    "round": 56,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 3,
+      "market": 5,
+      "sawmill": 6,
+      "masonry": 9,
+      "smelter": 12,
+      "toolmaker": 15,
+      "armory": 18,
+      "engineering": 18,
+      "fortification": 54,
+      "defensiveArtillery": 55,
+      "ballista": 56
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 2,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 4,
+        "type": "BuildBuilding",
+        "kind": "market",
+        "pos": {
+          "x": 3,
+          "y": 1
+        }
+      },
+      {
+        "round": 5,
+        "type": "BuildBuilding",
+        "kind": "sawmill",
+        "pos": {
+          "x": 4,
+          "y": 2
+        }
+      },
+      {
+        "round": 8,
+        "type": "BuildBuilding",
+        "kind": "masonry",
+        "pos": {
+          "x": 1,
+          "y": 3
+        }
+      },
+      {
+        "round": 11,
+        "type": "BuildBuilding",
+        "kind": "smelter",
+        "pos": {
+          "x": 3,
+          "y": 0
+        }
+      },
+      {
+        "round": 14,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 14,
+        "type": "BuildBuilding",
+        "kind": "toolmaker",
+        "pos": {
+          "x": 5,
+          "y": 2
+        }
+      },
+      {
+        "round": 15,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 17,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "armory",
+        "pos": {
+          "x": 0,
+          "y": 3
+        }
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "engineering",
+        "pos": {
+          "x": 4,
+          "y": 3
+        }
+      },
+      {
+        "round": 18,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 21,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 25,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 26,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 27,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 28,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 29,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "paused"
+      },
+      {
+        "round": 29,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 30,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 31,
+        "type": "PurchaseTradeLicense",
+        "id": 8,
+        "license": "textile"
+      },
+      {
+        "round": 31,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 32,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 34,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 36,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 38,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 40,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 42,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 44,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 46,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 48,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "paused"
+      },
+      {
+        "round": 48,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 50,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 51,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 52,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "BuildBuilding",
+        "kind": "fortification",
+        "pos": {
+          "x": 1,
+          "y": 4
+        }
+      },
+      {
+        "round": 54,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "normal"
+      },
+      {
+        "round": 54,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 54,
+        "type": "StartResearch",
+        "facilityId": 15,
+        "skillId": "defensiveArtillery"
+      },
+      {
+        "round": 55,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "normal"
+      },
+      {
+        "round": 55,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "normal"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 55,
+        "type": "BuildBuilding",
+        "kind": "ballista",
+        "pos": {
+          "x": 3,
+          "y": 4
+        }
+      }
+    ],
+    "stock": {
+      "wood": 61,
+      "food": 65,
+      "ore": 1,
+      "planks": 18,
+      "bricks": 4,
+      "metal": 9,
+      "textile": 2,
+      "tools": 9,
+      "equipment": 6,
+      "gold": 1,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-birch",
+    "name": "bombardier",
+    "completed": true,
+    "blockedNext": null,
+    "round": 84,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 3,
+      "market": 5,
+      "sawmill": 6,
+      "masonry": 9,
+      "smelter": 12,
+      "toolmaker": 15,
+      "armory": 18,
+      "engineering": 18,
+      "demolitionEngineering": 54,
+      "refinery": 57,
+      "explosiveWarfare": 73,
+      "workshop": 83,
+      "bombardier": 84
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 2,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 4,
+        "type": "BuildBuilding",
+        "kind": "market",
+        "pos": {
+          "x": 3,
+          "y": 1
+        }
+      },
+      {
+        "round": 5,
+        "type": "BuildBuilding",
+        "kind": "sawmill",
+        "pos": {
+          "x": 4,
+          "y": 2
+        }
+      },
+      {
+        "round": 8,
+        "type": "BuildBuilding",
+        "kind": "masonry",
+        "pos": {
+          "x": 1,
+          "y": 3
+        }
+      },
+      {
+        "round": 11,
+        "type": "BuildBuilding",
+        "kind": "smelter",
+        "pos": {
+          "x": 3,
+          "y": 0
+        }
+      },
+      {
+        "round": 14,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 14,
+        "type": "BuildBuilding",
+        "kind": "toolmaker",
+        "pos": {
+          "x": 5,
+          "y": 2
+        }
+      },
+      {
+        "round": 15,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 17,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "armory",
+        "pos": {
+          "x": 0,
+          "y": 3
+        }
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "engineering",
+        "pos": {
+          "x": 4,
+          "y": 3
+        }
+      },
+      {
+        "round": 18,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 21,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 25,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 26,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 27,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 28,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 29,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "paused"
+      },
+      {
+        "round": 29,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 30,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 31,
+        "type": "PurchaseTradeLicense",
+        "id": 8,
+        "license": "textile"
+      },
+      {
+        "round": 31,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 32,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 34,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 36,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 38,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 40,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 42,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 44,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 46,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 48,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "paused"
+      },
+      {
+        "round": 48,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 50,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 51,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 52,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "StartResearch",
+        "facilityId": 14,
+        "skillId": "demolitionEngineering"
+      },
+      {
+        "round": 54,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "normal"
+      },
+      {
+        "round": 54,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 55,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "normal"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 56,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 56,
+        "type": "BuildBuilding",
+        "kind": "refinery",
+        "pos": {
+          "x": 1,
+          "y": 4
+        }
+      },
+      {
+        "round": 57,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 57,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 58,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 59,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "paused"
+      },
+      {
+        "round": 59,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 59,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 60,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 61,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 62,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 62,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 63,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 64,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 65,
+        "type": "PurchaseTradeLicense",
+        "id": 8,
+        "license": "oil"
+      },
+      {
+        "round": 65,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 66,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 67,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 68,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "oil",
+        "direction": "buy"
+      },
+      {
+        "round": 68,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 69,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 70,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 71,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "oil",
+        "direction": "buy"
+      },
+      {
+        "round": 71,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 72,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 72,
+        "type": "StartResearch",
+        "facilityId": 16,
+        "skillId": "explosiveWarfare"
+      },
+      {
+        "round": 73,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "normal"
+      },
+      {
+        "round": 73,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 74,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "normal"
+      },
+      {
+        "round": 74,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 74,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 75,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "paused"
+      },
+      {
+        "round": 75,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 75,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 76,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 77,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 77,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 78,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "oil",
+        "direction": "buy"
+      },
+      {
+        "round": 78,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 79,
+        "type": "SetProductionMode",
+        "buildingId": 10,
+        "mode": "paused"
+      },
+      {
+        "round": 79,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 80,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 81,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "oil",
+        "direction": "buy"
+      },
+      {
+        "round": 81,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 82,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 82,
+        "type": "BuildBuilding",
+        "kind": "workshop",
+        "pos": {
+          "x": 3,
+          "y": 4
+        }
+      },
+      {
+        "round": 83,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 83,
+        "type": "RecruitUnit",
+        "id": 18,
+        "kind": "bombardier",
+        "pos": {
+          "x": 2,
+          "y": 4
+        }
+      }
+    ],
+    "stock": {
+      "wood": 103,
+      "food": 85,
+      "ore": 4,
+      "planks": 18,
+      "bricks": 20,
+      "metal": 13,
+      "textile": 6,
+      "tools": 12,
+      "equipment": 8,
+      "gold": 3,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  },
+  {
+    "seed": "timing-birch",
+    "name": "warship",
+    "completed": true,
+    "blockedNext": null,
+    "round": 68,
+    "first": {
+      "hq": 1,
+      "worker": 1,
+      "lumber": 2,
+      "mine": 3,
+      "market": 5,
+      "sawmill": 6,
+      "masonry": 9,
+      "smelter": 12,
+      "toolmaker": 15,
+      "armory": 18,
+      "engineering": 18,
+      "demolitionEngineering": 54,
+      "refinery": 57,
+      "shipyard": 67,
+      "warship": 68
+    },
+    "actions": [
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "round": 1,
+        "type": "BuildBuilding",
+        "kind": "lumber",
+        "pos": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "round": 2,
+        "type": "BuildBuilding",
+        "kind": "mine",
+        "pos": {
+          "x": 1,
+          "y": 0
+        }
+      },
+      {
+        "round": 4,
+        "type": "BuildBuilding",
+        "kind": "market",
+        "pos": {
+          "x": 3,
+          "y": 1
+        }
+      },
+      {
+        "round": 5,
+        "type": "BuildBuilding",
+        "kind": "sawmill",
+        "pos": {
+          "x": 4,
+          "y": 2
+        }
+      },
+      {
+        "round": 8,
+        "type": "BuildBuilding",
+        "kind": "masonry",
+        "pos": {
+          "x": 1,
+          "y": 3
+        }
+      },
+      {
+        "round": 11,
+        "type": "BuildBuilding",
+        "kind": "smelter",
+        "pos": {
+          "x": 3,
+          "y": 0
+        }
+      },
+      {
+        "round": 14,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 14,
+        "type": "BuildBuilding",
+        "kind": "toolmaker",
+        "pos": {
+          "x": 5,
+          "y": 2
+        }
+      },
+      {
+        "round": 15,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 17,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "armory",
+        "pos": {
+          "x": 0,
+          "y": 3
+        }
+      },
+      {
+        "round": 17,
+        "type": "BuildBuilding",
+        "kind": "engineering",
+        "pos": {
+          "x": 4,
+          "y": 3
+        }
+      },
+      {
+        "round": 18,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 21,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "paused"
+      },
+      {
+        "round": 25,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 26,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 27,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 28,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 29,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "paused"
+      },
+      {
+        "round": 29,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 30,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 31,
+        "type": "PurchaseTradeLicense",
+        "id": 8,
+        "license": "textile"
+      },
+      {
+        "round": 31,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 32,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 33,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 34,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 35,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 36,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 37,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 38,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 39,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 40,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 41,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 42,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 43,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 44,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 45,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 46,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 47,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 48,
+        "type": "SetProductionMode",
+        "buildingId": 13,
+        "mode": "paused"
+      },
+      {
+        "round": 48,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 49,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 50,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 51,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 51,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 52,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 53,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 53,
+        "type": "StartResearch",
+        "facilityId": 14,
+        "skillId": "demolitionEngineering"
+      },
+      {
+        "round": 54,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "normal"
+      },
+      {
+        "round": 54,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 55,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "normal"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 55,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 56,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 56,
+        "type": "BuildBuilding",
+        "kind": "refinery",
+        "pos": {
+          "x": 1,
+          "y": 4
+        }
+      },
+      {
+        "round": 56,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 2,
+          "y": 5
+        }
+      },
+      {
+        "round": 57,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 57,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 57,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 2,
+          "y": 6
+        }
+      },
+      {
+        "round": 58,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 58,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 2,
+          "y": 7
+        }
+      },
+      {
+        "round": 59,
+        "type": "SetProductionMode",
+        "buildingId": 12,
+        "mode": "paused"
+      },
+      {
+        "round": 59,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 59,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 59,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 4,
+          "y": 7
+        }
+      },
+      {
+        "round": 60,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 60,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 5,
+          "y": 8
+        }
+      },
+      {
+        "round": 61,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 61,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 7,
+          "y": 8
+        }
+      },
+      {
+        "round": 62,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "paused"
+      },
+      {
+        "round": 62,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 62,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 9,
+          "y": 8
+        }
+      },
+      {
+        "round": 63,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 63,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 11,
+          "y": 8
+        }
+      },
+      {
+        "round": 64,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 64,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 11,
+          "y": 6
+        }
+      },
+      {
+        "round": 65,
+        "type": "PurchaseTradeLicense",
+        "id": 8,
+        "license": "oil"
+      },
+      {
+        "round": 65,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 65,
+        "type": "MoveUnit",
+        "id": 2,
+        "pos": {
+          "x": 11,
+          "y": 4
+        }
+      },
+      {
+        "round": 66,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 66,
+        "type": "BuildBuilding",
+        "kind": "shipyard",
+        "pos": {
+          "x": 11,
+          "y": 3
+        }
+      },
+      {
+        "round": 67,
+        "type": "SetProductionMode",
+        "buildingId": 9,
+        "mode": "normal"
+      },
+      {
+        "round": 67,
+        "type": "SetProductionMode",
+        "buildingId": 11,
+        "mode": "normal"
+      },
+      {
+        "round": 67,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "textile",
+        "direction": "buy"
+      },
+      {
+        "round": 67,
+        "type": "TradeResource",
+        "id": 8,
+        "resource": "wood"
+      },
+      {
+        "round": 67,
+        "type": "RecruitUnit",
+        "id": 17,
+        "kind": "warship",
+        "pos": {
+          "x": 11,
+          "y": 2
+        }
+      }
+    ],
+    "stock": {
+      "wood": 80,
+      "food": 73,
+      "ore": 0,
+      "planks": 2,
+      "bricks": 10,
+      "metal": 12,
+      "textile": 0,
+      "tools": 12,
+      "equipment": 5,
+      "gold": 1,
+      "oil": 0,
+      "herbs": 0,
+      "explosives": 0
+    }
+  }
+]

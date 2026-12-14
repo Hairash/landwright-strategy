@@ -1,0 +1,65 @@
+# Landwright 4.0.0 (Android version code 19)
+
+The [supplied v4 specification](specification.md) supersedes older release documents. This extends the existing engine, renderer, offline PWA and native wrapper. No bitmap, ownership mask, package ID or signing identity was replaced.
+
+## Implemented rules and controls
+
+- Exactly **13 resources, 39 buildings, 12 units, 29 skills**. `src/config/balance.ts` owns prices, recipes, skills, prerequisites, project costs/durations and trade rates. No active rare-deposit generation or rendering remains.
+- Oil Wells claim adjacent unoccupied Desert; Herb Gardens claim Swamp. All extractors share deterministic ready-building ID priority; desert construction consumes its source while occupied. Bridges retain underlying Water eligibility. Source previews use observer knowledge.
+- Select a completed facility and **Learn** an individual skill. Payment is immediate; completion is next owner turn. One research per facility, no duplicate learned/pending skill per player, independent recruitment allowance. Knowledge survives destruction; unfinished research does not. Pure research guilds are limited to one surviving/pending instance and can be rebuilt after destruction. Multi-use facilities remain repeatable.
+- Select a processor's **Paused / Normal / Accelerated** mode. A shared, non-mutating evaluator drives both actual income and forecasts. Normal batch first; optional extra batch plus one extra Oil is atomic. Factory acceleration consumes three Oil and two Ore for two Explosives. The selected mode persists when starved. Inspect actual inputs/output, batch count and missing inputs.
+- Separate Basic Fortification, barricade construction and dismantling; unchanged finalized Builders prices total 25 Wood + 5 Ore for building plus all three skills. Fighter costs 6 Food + 2 Wood. A Basic Wall has 4 HP and takes 2 from a Fighter or 4 from Siege. Stronger structures remain immune to Fighters.
+- Permanent barricades hurt **any** ground entrant for 1 HP and stop it. Concealed single-use traps hurt any ground entrant for 2 HP and immobilize through its next owner end-turn. Recruitment and unloading count as hazard entry, without Ballista reactions. Known hazards are terminal path tiles; safer known paths are preferred, and explicit crossing/spawn warnings use only projected knowledge. Trappers have no remote Immobilize action.
+- Timed bombs retain exact next-owner-end-turn timing, independent sequential 6-HP cross blasts and deferred HQ elimination after all due blasts. Guardians/cover do not protect from hazards. Warships consume one Explosive only on a legal executed attack. Apothecaries/Hospitals consume Herbs directly. Existing specialist, transport, vision, capture and victory behavior remains covered by regression tests.
+- Worker menus offer learned drainage, adjacent mountain demolition and explicit optional Herb-assisted farmland/forest projects. Targets are reserved, invalid mountain completion pauses, disabled Workers pause, cancellation/death does not refund. No blast damage or Ore payout. Fieldcraft separately improves Worker/Scout Swamp movement.
+- Nine individual resource licenses, improved Exchange rates/allowance and separate Harbor income. The license IDs are `planks`, `bricks`, `metal`, `textile`, `oil`, `herbs`, `tools`, `equipment`, `explosives`. Basic Oil/Herbs imports need no guild or matching geography.
+- HUD, resource routes, Unlock Map, skill catalogue, local facility actions, tooltips, costs, production inspection and bot playback reflect v4. Learned, developing, available, unaffordable and locked graph states are distinguished. The nine tutorials remain achievable; the Siege tutorial now destroys the 4-HP wall in one strike.
+- All five bot personalities use the shared validated commands, paid research, terrain sourcing, individual licenses, acceleration and ammunition. Workers can cultivate supplies and approach known enemy hazards for learned disarming. Defender research priorities and persistent Monument goals were corrected after simulation exposed delays/stalls.
+
+## Integration details
+
+Owner turn order: increment the owner-turn index; complete valid due research; arm traps; finish construction/reset building allowances; advance valid, non-disabled Worker projects and reset units; finish existing captures; refresh vision; resolve paid recruitment and entry hazards; evaluate deterministic income/processing; refresh vision. Cartography learned while a Scout is already on a landmark begins its capture interval after learning, rather than granting an instant capture. End turn retains bomb batch, status expiration, victory, complete-round reactions/countdowns, then handover. Reloading never calls turn advancement.
+
+One-step undo includes research payment/records, modes, ammunition, projects and hazard effects. End turns and discovery of hidden information remain ineligible. Per-player board cameras, separate graph cameras, hot-seat isolation, readable visible bot playback, long presses and non-selectable game text are retained.
+
+### Artwork aliases
+
+`resources/explosives` explicitly resolves to preserved `resources/munitions` artwork. The new, visually distinct Builders' Guild resolves to the retired `buildings/luxury` sprite, including its existing ownership variants. Runtime `refinery` now means Explosives Factory and `apothecaryGuild` means Herbalists' Guild. Precision keeps its sprite and loses its recipe. New skill cards reuse the matching existing action/capability or facility image; individual permits reuse the corresponding existing permit artwork. Old asset files remain available for provenance/galleries, but do not add retired gameplay IDs to the active catalogues. Mountains, Farm/farmland, harbor/Fishery, landmark composites and all tint masks are unchanged.
+
+### Save conversion
+
+Schema 4. Autosave loading durably stores `pre-v4-autosave` before conversion. Tutorial progress separately backs up `pre-v4-tutorial`, preserves completed lessons and restarts only an unfinished old two-hit Siege lesson; completed old Siege lessons remain complete. Practice migration never saves into the campaign slot. Import retains exact original text immediately and queues `pre-v4-import` before any migrated autosave. Invalid migration/validation reports an error without resetting the campaign. The existing recovery export retains the original autosave. The UI acknowledges and persists a one-time migration notice.
+
+- Munitions → Explosives; Medicine → Herbs; Instruments → Tools; Alloy → Metal, all 1:1. Crystals, Spices, Tungsten, Pearls, Luxuries and Jewelry become Gold 1:1. Existing retained stock is added, never replaced; schema 4 is returned without reconversion.
+- Old deposit entries and fog-memory deposits disappear; terrain is preserved. No saved map is regenerated. HP, owners, player/round, passengers, paid pending recruits, work timers, deployables, capture/victory progress and cameras persist. Wall HP caps at 4 without healing. Old processing toggles become Normal/Paused; no automatic acceleration. Historical undo/effect snapshots are discarded because they contain actions/objects from another ruleset; the current board/turn is preserved.
+- Equivalent old auto-grants map to explicit new skills; no new swamp, Herb-assisted or mountain-demolition skills are auto-granted. Existing advanced armies retain their equivalent recruitment/ability access. Old known enemy capability snapshots are translated. Engineering's formerly shared abilities split into their actual old equivalents. Strategic license → Oil + Herbs; Specialized → Explosives; Timber/Masonry/Industrial/Military → Planks/Bricks/Tools/Equipment.
+- The old schema recorded paid recruitment but not building construction payments. Retired buildings therefore refund the documented fixed v3 construction recipe in `src/persistence/v3-catalog.ts`, including the same legacy-resource conversion. Crystal Mine: 8 Wood + 3 Ore; Tungsten Mine: 8 Wood + 4 Ore; Spice Garden: 6 Wood + 2 Food; Pearl Collector: 8 Wood + 2 Ore; Jeweler: 6 Wood + 2 Tools + 2 Pearls; Luxury Workshop: 8 Wood + 3 Planks + 2 Spices; Alloy Forge: 8 Wood + 3 Metal + 2 Tungsten. Any paid pending order on a retired facility is refunded explicitly. Historical v1/v2 Siege orders without a paid-cost field retain their old 8 Wood + 3 Metal recipe (plus 4 Food in non-legacy v2), not the new price.
+- Existing Monuments are neither rebuilt nor recharged. Bomb/trap timers persist and use the new friendly-hazard rules; the notice explicitly warns about this.
+
+## Verification and balance
+
+Baseline: `NODE_OPTIONS=--max-old-space-size=256 npm test` passed 194 tests before edits. The final v4 suite passed all **259 tests** (`NODE_OPTIONS=--max-old-space-size=256 npm test`), including historical Siege refunds, strict save-clock validation and rejection of inherited-object names as registry IDs. A subsequent engine/economy follow-up passed 136 tests after centralizing the existing numerical defaults. Final pass totals and APK verification are recorded in the release checklist. The suite covers all 29 research skills individually, registry closure/acyclic prerequisites and artwork aliases, all seven processors and their modes/batches, raw extraction, both hazard ownerships, spawn/unload, combat/ammo/undo, all eight terrain projects, commerce/no-profitable-import loops, all map sizes/patterns with two/four players, save backups/conversion/round-trips, old combat/fog/playback/victory regressions, all nine tutorials and real UI commands including research/mode changes.
+
+The actual MapView is also captured with Skia by `node scripts/review-v4.mjs`; four stable views are under `artifacts/v4-review/`. Happy DOM exercises menus and long presses. These are offscreen/browser-model checks, **not an Android WebView/device playtest**.
+
+[Build-order results](build-order-timing.json) run real commands with starting stock, visible placement, turn production, manual trade and one-turn learning; the waiting opponent supplies no resources. Two seeds gave the same timings because the orders use the guaranteed starting geometry. Fighter ready turn 5; barricade active turn 6; Basic Wall ready turn 7; Defensive Combat and dismantling learned turn 5; Siege ready turn 11. The ordinary industrial/import route reached Ballista turn 56, Warship with Explosives turn 68, and Bombardier turn 84. These illustrative orders conserve exits/coast and pause surplus processing; they are not optimized lower bounds or head-to-head win rates. Their defense path uses neither Oil nor Herbs.
+
+[Complete-game matrix](simulation.json) covers all five personalities, including trader/explorer on islands and a four-player mix. Final outcomes:
+
+| Scenario | Result | Round |
+|---|---|---:|
+| v4-rush | Turn cap; no winner | 161 |
+| v4-islands | Turn cap; no winner | 161 |
+| v4-economy | Economic victory | 62 |
+| v4-four | Turn cap; no winner | 161 |
+| Desert and Swamp removed | Territorial victory | 70 |
+| Military-only, two aggressive bots | Military victory | 23 |
+
+The [military-only run](simulation-military.json) completed with HQ elimination. Reproduce it with `V4_MILITARY=1 node scripts/simulate-v4.mjs`. The [absent-biome run](simulation-no-biomes.json) completed without either natural Oil/Herb source. Capped games are not counted as wins. Defender research priorities were raised after the first development run delayed basic defense; a prioritized defender established barricade knowledge turn 4 and walls turn 7 versus first enemy Fighter turn 6, and Ballista turn 31 before enemy Explosive Warfare. Later persona refinements can change exact organic outcomes; the JSON above records the final reproducible runs. Eight developed 24/32-map, four-player, 80-unit [stress scenarios](ai-performance.json) executed with zero invalid commands during development. Their timing samples had other verification jobs running, so they are diagnostics rather than device latency promises.
+
+No numerical price/recipe tuning departs from the supplied v4 targets. The cheaper Monument has not been raised based on this small sample. Long military/island stalemates and imperfect naval exploration remain limitations of the heuristic bots; capped games and performance measurements are reported explicitly. Broader competitive balancing and physical touch/readability testing remain useful follow-up work.
+
+
+## Release artifact checks
+
+`NODE_OPTIONS=--max-old-space-size=256 JAVA_TOOL_OPTIONS=-Xmx256m npm run android` built the signed 4.0.0 (19) APK. `python scripts/verify-apk.py` confirmed every bundled web file matches `dist`, plus DEX and launcher resources. `apksigner verify --print-certs` and `zipalign -c 4` passed. Package remains `app.verdant.frontiers`; signing certificate SHA-256 remains `282d739862527e453f6259839e7a03594d15acb12d2b6c05cf428eb5bbd83da7`. APK SHA-256: `ec80c4843f4b8a4838f99795b06901ffa67fd0ca8fed36297c4d8d7837a9c8bf`. APK/PWA checksums are generated in `artifacts/SHA256SUMS`; binaries are excluded from Git.

@@ -1,9 +1,10 @@
+import {researchError} from '../engine/research.js';
 /** Display models use the same balance definitions and projected state as the board. */
-import { B, U, RES, BUY, EXCHANGE, LICENSES, TACTICS, BENEFITS, HOLD_ROUNDS, sellGold, Resource, Stock, BuildingType, UnitType, Capability, License, costText, marketLimit } from '../config/balance.js';
+import { B, U, RES, BUY, EXCHANGE, LICENSES, TACTICS, BENEFITS, HOLD_ROUNDS, sellGold, Resource, Stock, BuildingType, UnitType, Capability, License, costText, marketLimit, SKILLS, PROJECTS, tradeRate } from '../config/balance.js';
 import { State, Building } from '../engine/state.js';
 import { productionPlan, buildingCost, unitCost, passiveOutput, canAfford } from '../engine/economy.js';
-export const resourceNames: Record<Resource, string> = { wood: 'Wood', food: 'Food', ore: 'Ore', planks: 'Planks', bricks: 'Bricks', metal: 'Metal', textile: 'Textile', tools: 'Tools', equipment: 'Equipment', gold: 'Gold', crystals: 'Crystals', oil: 'Oil', spices: 'Saffron', tungsten: 'Tungsten', herbs: 'Dye herbs', pearls: 'Pearls', instruments: 'Precision instruments', munitions: 'Munitions', luxuries: 'Luxury goods', alloy: 'Alloy', medicine: 'Medicine', jewelry: 'Jewelry' };
-export const resourcePurpose: Record<Resource, string> = { wood: 'A basic construction material, also converted into planks and tools.', food: 'Recruits units and supplies medicine production and field hospitals.', ore: 'Builds infrastructure and is processed into bricks, metal and munitions.', planks: 'Processed timber for advanced construction, transports and ships.', bricks: 'Masonry for industry, fortifications and the Great Monument.', metal: 'Refined ore for tools, equipment, specialist goods and military units.', textile: 'Woven from farmland supplies for equipment, ships, specialists and luxury goods.', tools: 'Used for advanced construction, specialists and engineering projects.', equipment: 'Equips military units and contributes to the Great Monument.', gold: 'Pays for imports, permanent trade licenses, jewelry and commercial construction.', crystals: 'A renewable deposit processed with metal into precision instruments.', oil: 'A renewable deposit refined with ore into munitions.', spices: 'Renewable saffron combined with textile to make luxury goods.', tungsten: 'A renewable deposit combined with metal to make alloy; also builds Ballista Towers.', herbs: 'Renewable herbs combined with food to make medicine.', pearls: 'Renewable water deposits used with gold to make jewelry.', instruments: 'Precision goods used for Sentinels and the Great Monument.', munitions: 'Arms Bombardiers and timed bombs; also used in the Great Monument.', luxuries: 'Unlocks commercial development through its workshop and funds Exchanges and the Monument.', alloy: 'Used for Guardians, reinforced defenses, the Fortification Guild and the Monument.', medicine: 'Recruits Apothecaries, heals organic units and supplies hospitals and the Monument.', jewelry: 'Used for Commercial Harbors and the Great Monument.' };
+export const resourceNames:Record<Resource,string>={wood:'Wood',food:'Food',ore:'Ore',planks:'Planks',bricks:'Bricks',metal:'Metal',textile:'Textile',tools:'Tools',equipment:'Equipment',gold:'Gold',oil:'Oil',herbs:'Herbs',explosives:'Explosives'};
+export const resourcePurpose:Record<Resource,string>={wood:'Renewable Forest output: 2 per assigned tile. Construction, Planks and Tools.',food:'Farmland or Water: 1 per assigned tile. Recruitment, research and hospital healing.',ore:'Mountains: 2 per assigned tile. Bricks, Metal and Explosives.',planks:'Sawmill: 3 Wood → 2; Watermill: 2 Wood → 2. Advanced construction and ships.',bricks:'Masonry: 3 Ore → 2. Guilds, fortifications and Monument.',metal:'Smelter: 2 Ore → 1. Tools, Equipment and units.',textile:'Weaver: 1 per assigned Farmland. Ships, skills, Equipment and medicine support.',tools:'Toolmaker: 1 Metal + 2 Wood → 1. Research, engineering and construction.',equipment:'Armory: 1 Metal + 1 Textile → 1. Units, defense and research.',gold:'Manual commerce and passive commercial income. Licenses, imports and Monument.',oil:'Oil Well: 1 per assigned adjacent unoccupied Desert. Optional acceleration adds an extra recipe batch for 1 additional Oil; Explosives input. Ordinary license imports work without Desert.',herbs:'Herb Garden: 1 per assigned adjacent Swamp. Healing, research and faster terrain projects. Ordinary license imports work without Swamp.',explosives:'Explosives Factory: 1 Oil + 1 Ore → 1. Warship fire costs 1; timed bombs cost 2; mountain demolition costs 3 plus 1 Tool.'};
 export interface FlowNode {
     id: string;
     name: string;
@@ -26,10 +27,10 @@ export interface FlowGraph {
     nodes: FlowNode[];
     edges: FlowEdge[];
 }
-export const capabilityBuilding = (cap: Capability) => Object.entries(B).find(([, d]) => d.grants === cap)?.[0] as BuildingType | undefined;
+export const capabilityBuilding = (cap: Capability) => SKILLS[cap]?.facility;
 export function requirement(s: State, owner: number, cap?: Capability) { if (!cap || s.players[owner].capabilities.includes(cap))
-    return ''; return 'Requires ' + (B[capabilityBuilding(cap)!]?.name || cap) + '.'; }
-export function buildingProduction(s: State, b: Building, plan = productionPlan(s,b.owner)) { const d = B[b.type]; const nominal: Partial<Stock> = { ...(d.recipe?.output || {}), ...passiveOutput(s, b.type, plan.claims[b.id]?.length || 0) }; const status = !b.ready ? 'under construction' : d.recipe ? plan.status[b.id] || 'waiting' : 'active'; return { input: d.recipe?.input || {}, nominal, actual: Object.fromEntries(Object.entries(nominal).map(([r, n]) => [r, status === 'active' ? n : 0])) as Partial<Stock>, status }; }
+    return ''; return 'Requires ' + (SKILLS[cap]?.name || cap) + '.'; }
+export function buildingProduction(s:State,b:Building,plan=productionPlan(s,b.owner)){const d=B[b.type],nominal={...(d.recipe?.output||{}),...passiveOutput(s,b.type,plan.claims[b.id]?.length||0)},status=!b.ready?'under construction':d.recipe?plan.status[b.id]||'waiting':'active';return {input:d.recipe?.input||{},nominal,actual:b.ready?plan.outputs[b.id]||{}:{},status,consumed:plan.inputs[b.id]||{},missing:plan.missing[b.id]||{},batches:plan.batches[b.id]||0}}
 export function economyGraph(s: State, owner: number): FlowGraph {
     const plan=productionPlan(s,owner),p = s.players[owner], nodes: FlowNode[] = RES.map(r => ({ id: 'r:' + r, name: resourceNames[r], art: r, kind: 'resource', help: resourcePurpose[r], status: p.stock[r] + ' in stock', locked: false, input: {}, output: {}, cadence: 'stock' })), edges: FlowEdge[] = [];
     const add = (node: FlowNode) => { nodes.push(node); for (const [r, n] of Object.entries(node.input))
@@ -67,78 +68,44 @@ export function economyGraph(s: State, owner: number): FlowGraph {
         add({id:'sell:'+r,name:'Sell '+resourceNames[r],art:'sell',kind:'operation',help:'Sells at a ready Market or Commercial Exchange; costs and yields are per batch.',status:status(false),locked,input:{[r]:s.config.legacy&&r==='metal'?1:EXCHANGE[r]},output:{gold:sellGold(r)},cadence:'per batch'});
     }
     for (const [license, d] of Object.entries(LICENSES)) {
-        const locked = !!d.advanced && !p.capabilities.includes('merchants');
+        const locked = !!d.advanced && !p.capabilities.includes('advancedCommerce');
         add({ id: 'license:' + license, name: license + ' license', art: 'license', kind: 'operation', help: `Permanent trade permission bought at a ready Market or Commercial Exchange. ${locked ? 'Requires Merchants’ Guild.' : ''}`, status: p.licenses.includes(license as License) ? 'Already learned' : locked ? 'Requires Merchants’ Guild' : 'Available to purchase', locked, input: { gold: d.gold }, output: {}, cadence: 'once' });
     }
     for (const [type, benefit] of Object.entries(BENEFITS)) {
         if (!Object.keys(benefit).length)
             continue;
         const count = s.landmarks.filter(l => l.owner === owner && l.type === type).length;
-        add({ id: 'landmark:' + type, name: type + ' landmark', art: type, kind: 'source', help: 'An Explorers Guild Scout captures by remaining until the next owner turn. Owned landmarks supply income each turn.', status: count + ' owned', locked: !p.capabilities.includes('explorers'), input: {}, output: benefit, cadence: 'per landmark / turn' });
+        add({ id: 'landmark:' + type, name: type + ' landmark', art: type, kind: 'source', help: 'An Explorers Guild Scout captures by remaining until the next owner turn. Owned landmarks supply income each turn.', status: count + ' owned', locked: !p.capabilities.includes('cartography'), input: {}, output: benefit, cadence: 'per landmark / turn' });
     }
-    const projects: [
-        string,
-        string,
-        Partial<Stock>,
-        Capability | undefined,
-        string
-    ][] = [['farmland', 'Make farmland', s.config.legacy ? {} : { wood: 2 }, 'agriculture', 'Worker project; ' + (s.config.legacy ? 1 : 3) + ' owner-turn intervals.'], ['bridge', 'Build bridge', { planks: 3, tools: 1 }, 'engineering', 'Worker project; 2 owner-turn intervals.'], ['buildBarricade', 'Build barricade', TACTICS.barricadeCost, 'engineering', 'Worker project; one owner-turn interval.'], ['placeTrap', 'Place trap', TACTICS.trapCost, 'engineering', 'Trapper action; activates next owner turn.'], ['placeBomb', 'Place timed bomb', TACTICS.bombCost, 'demolition', 'Bombardier action; explodes at end of next owner turn.'], ['heal', 'Apothecary heal', { medicine: 1 }, undefined, 'Heals an adjacent organic ally 2 HP.'], ['hospital', 'Hospital heal', { food: 2, medicine: 1 }, 'medicine', 'Heals an adjacent organic ally 2 HP, once each owner turn.']];
-    for (const [art, name, input, cap, help] of projects) {
-        const missing = requirement(s, owner, cap);
-        add({ id: 'action:' + art, name, art: art === 'farmland' ? 'makeFarmland' : art, kind: 'operation', help: help + ' ' + missing, status: missing || 'Requires the corresponding unit or building', locked: !!missing, input, output: {}, cadence: 'per action' });
-    }
+    for(const [id,d]of Object.entries(PROJECTS)){const cap='skill'in d?d.skill:undefined,missing=requirement(s,owner,cap);add({id:'action:'+id,name:id+' project',art:id==='cultivation'||id==='intensive'?'makeFarmland':id==='forest'||id==='botany'?'plantForest':id==='bridge'?'bridge':'makeGrass',kind:'operation',help:`Worker project: ${d.duration} owner turns. ${missing}`,status:missing||'Select an available Worker',locked:!!missing,input:d.cost,output:{},cadence:'per project'})}
+    for(const [id,d]of Object.entries(SKILLS)){const missing=requirement(s,owner,id as Capability);add({id:'research:'+id,name:d.name,art:d.facility,kind:'operation',help:d.effect,status:missing||'✓ Learned',locked:!!missing,input:d.cost,output:{},cadence:'once · 1 owner turn'})}
+    for(const [id,name,input,cap]of [['buildBarricade','Place barricade',TACTICS.barricadeCost,'barricadeConstruction'],['placeTrap','Place mechanical trap',TACTICS.trapCost,'mechanicalTraps'],['placeBomb','Place timed bomb',TACTICS.bombCost,'explosiveWarfare'],['heal','Apothecary heal',{herbs:1},'herbalMedicine'],['hospital','Hospital heal',{food:2,herbs:1},'medicalInfrastructure'],['bombard','Warship fire',{explosives:1},undefined]] as [string,string,Partial<Stock>,Capability|undefined][]){const missing=requirement(s,owner,cap);add({id:'action:'+id,name,art:id,kind:'operation',help:missing||name,status:missing||'Select corresponding unit or building',locked:!!missing,input,output:{},cadence:'per action'})}
     return { nodes, edges };
 }
-export function unlockGraph(s: State, owner: number): FlowGraph {
-    const p = s.players[owner], nodes: FlowNode[] = [], edges: FlowEdge[] = [];
-    const add = (id: string, name: string, art: string, help: string, locked: boolean, status: string) => nodes.push({ id, name, art, help, locked, status, kind: 'feature', input: {}, output: {}, cadence: '' });
-    for (const [type, d] of Object.entries(B) as [
-        BuildingType,
-        typeof B[BuildingType]
-    ][]) {
-        const missing = s.config.legacy ? '' : requirement(s, owner, d.requires);
-        add('b:' + type, d.name, type, `${d.name}. ${missing || 'Construction costs and placement rules apply.'}`, !!missing, s.buildings.some(b => b.owner === owner && b.type === type && b.ready) ? 'Operational' : missing || 'Construction available');
-        if (d.requires && !s.config.legacy)
-            edges.push({ from: 'c:' + d.requires, to: 'b:' + type, label: 'requires' });
-        if (d.grants) {
-            add('c:' + d.grants, d.grants, type, `Complete ${d.name} to learn ${d.grants} permanently.`, !p.capabilities.includes(d.grants), p.capabilities.includes(d.grants) ? '✓ Learned' : 'Requires ' + d.name);
-            edges.push({ from: 'b:' + type, to: 'c:' + d.grants, label: 'completion' });
-        }
-        for (const u of d.recruits || [])
-            edges.push({ from: 'b:' + type, to: 'u:' + u, label: 'OR recruitment site' });
-    }
-    for (const [type, d] of Object.entries(U) as [
-        UnitType,
-        typeof U[UnitType]
-    ][]) {
-        const missing = requirement(s, owner, d.requires);
-        add('u:' + type, d.name, type, `${d.name}. Requires a ready recruiting building AND its cost${d.requires ? ' AND ' + d.requires : ''}.`, !!missing, missing || 'Recruitment available at a ready site');
-        if (d.requires)
-            edges.push({ from: 'c:' + d.requires, to: 'u:' + type, label: 'AND capability' });
-    }
-    for (const [license, d] of Object.entries(LICENSES)) {
-        const learned = p.licenses.includes(license as License), missing = d.advanced && !p.capabilities.includes('merchants');
-        add('l:' + license, license + ' license', 'license', `Purchase for ${d.gold} Gold at a ready Market OR Commercial Exchange${d.advanced ? ' AND Merchants’ Guild capability' : ''}.`, !learned, learned ? '✓ Learned' : missing ? 'Requires Merchants’ Guild' : `${d.gold} Gold to purchase`);
-        for (const b of ['market', 'exchange'])
-            edges.push({ from: 'b:' + b, to: 'l:' + license, label: 'OR site' });
-        if (d.advanced)
-            edges.push({ from: 'c:merchants', to: 'l:' + license, label: 'AND capability' });
-        for (const r of RES.filter(r => r !== 'gold' && BUY[r as Exclude<Resource, 'gold'>].license === license)) {
-            add('trade:' + r, 'Trade ' + resourceNames[r], r, `Enables buying and selling ${resourceNames[r]} at a ready market; batch limits apply.`, !learned, learned ? '✓ Licensed' : 'Requires ' + license + ' license');
-            edges.push({ from: 'l:' + license, to: 'trade:' + r, label: 'enables' });
-        }
-    }
-    for (const [id, cap, art, help] of [['farmland', 'agriculture', 'makeFarmland', 'Workers turn grassland into farmland.'], ['forest', 'engineering', 'plantForest', 'Workers plant forests.'], ['bridge', 'engineering', 'bridge', 'Workers build bridges.'], ['barricade', 'engineering', 'buildBarricade', 'Workers construct adjacent barricades.'], ['disarm','engineering','disarmTrap','Workers disarm adjacent known traps and bombs.'], ['capture', 'explorers', 'scout', 'Scouts capture landmarks by staying until next owner turn.'], ['mountainTraversal','explorers','scout','Scouts cross mountains at movement cost 1.'], ['counterattack', 'training', 'fighter', 'Fighters counterattack direct hostile strikes.']] as [
-        string,
-        Capability,
-        string,
-        string
-    ][]) {
-        const missing = requirement(s, owner, cap);
-        const names:Record<string,string>={farmland:'Create Farmland',forest:'Plant Forest',bridge:'Build Bridge',barricade:'Place Barricade',capture:'Capture Landmark',counterattack:'Counterattack',mountainTraversal:'Mountain Traversal',disarm:'Disarm Hazards'};add('a:' + id, names[id]||id, art, help + ' ' + missing, !!missing, missing || '✓ Learned');
-        edges.push({ from: 'c:' + cap, to: 'a:' + id, label: 'enables' });
-    }
-    return { nodes, edges };
+export function unlockGraph(s:State,owner:number):FlowGraph{
+ const p=s.players[owner],nodes:FlowNode[]=[],edges:FlowEdge[]=[];
+ const add=(id:string,name:string,art:string,help:string,status:string,locked=false,input:Partial<Stock>={})=>nodes.push({id,name,art,help,status,locked,kind:'feature',input,output:{},cadence:''});
+ for(const [type,d]of Object.entries(B)){
+ const missing=requirement(s,owner,d.requires),local=d.requiresBuilding&&!s.buildings.some(b=>b.owner===owner&&b.ready&&b.type===d.requiresBuilding)?'Requires operational '+B[d.requiresBuilding].name:'';
+ add('b:'+type,d.name,type,`Construction: ${costText(d.cost)}. ${missing||local}`,s.buildings.some(b=>b.owner===owner&&b.type===type&&b.ready)?'Operational':missing||local||(canAfford(p.stock,d.cost)?'Available':'Unaffordable'),!!(missing||local));
+ if(d.requires)edges.push({from:'c:'+d.requires,to:'b:'+type,label:'requires skill'});
+ if(d.requiresBuilding)edges.push({from:'b:'+d.requiresBuilding,to:'b:'+type,label:'operational facility'});
+ for(const u of d.recruits||[])edges.push({from:'b:'+type,to:'u:'+u,label:'OR recruitment site'});
+ }
+ for(const [id,d]of Object.entries(SKILLS) as [Capability,typeof SKILLS[Capability]][]){
+ const pending=s.research?.find(r=>r.owner===owner&&r.skill===id),b=s.buildings.find(b=>b.owner===owner&&b.ready&&b.type===d.facility),error=b?researchError({...s,current:owner},b.id,id):'Requires operational '+B[d.facility].name;
+ const status=p.capabilities.includes(id)?'✓ Learned':pending?'Developing · '+Math.max(0,pending.due-(s.turns?.[owner]||0))+' owner turn':error||'Available to learn';
+ add('c:'+id,d.name,d.facility,d.effect+' Cost '+costText(d.cost)+'; 1 owner turn.',status,!!error&&!pending&&!p.capabilities.includes(id)&&error!=='Insufficient resources',d.cost);
+ edges.push({from:'b:'+d.facility,to:'c:'+id,label:'Learn · 1 turn'});for(const pre of d.requires||[])edges.push({from:'c:'+pre,to:'c:'+id,label:'AND skill'});
+ }
+ for(const [type,d]of Object.entries(U)){const missing=requirement(s,owner,d.requires);add('u:'+type,d.name,type,costText(d.cost)+'. '+missing,missing||'Available at ready recruiting facility',!!missing);if(d.requires)edges.push({from:'c:'+d.requires,to:'u:'+type,label:'AND skill'})}
+ for(const [license,d]of Object.entries(LICENSES)){
+ const learned=p.licenses.includes(license as License),missing=d.advanced&&!p.capabilities.includes('advancedCommerce');add('l:'+license,license+' license','license','Permanent individual license: '+d.gold+' Gold.',learned?'✓ Licensed':missing?'Requires Advanced Commerce':p.stock.gold<d.gold?'Unaffordable':'Available at Market or Exchange',!!missing);
+ for(const b of ['market','exchange'])edges.push({from:'b:'+b,to:'l:'+license,label:'OR site'});if(d.advanced)edges.push({from:'c:advancedCommerce',to:'l:'+license,label:'AND skill'});
+ for(const r of RES.filter(r=>r!=='gold'&&BUY[r as Exclude<Resource,'gold'>].license===license)){add('trade:'+r,'Trade '+resourceNames[r],r,resourcePurpose[r],learned?'✓ Licensed':'Requires license',!learned);edges.push({from:'l:'+license,to:'trade:'+r,label:'enables'})}
+ }
+ for(const [id,cap,art,help]of [['farmland','cultivation','makeFarmland','Create farmland'],['forest','reforestation','plantForest','Plant forest'],['bridge','bridgeEngineering','bridge','Build bridge'],['barricade','barricadeConstruction','buildBarricade','Place permanent damaging barricade'],['dismantle','barricadeDismantling','disarmTrap','Dismantle barricade'],['disarm','mechanicalTraps','disarmTrap','Disarm mechanical trap'],['disarmBomb','demolitionEngineering','disarmBomb','Disarm timed bomb'],['capture','cartography','scout','Capture landmark'],['mountainTraversal','mountaineering','scout','Traverse mountains'],['counterattack','defensiveCombat','fighter','Counterattack']] as [string,Capability,string,string][]){const missing=requirement(s,owner,cap);add('a:'+id,help,art,SKILLS[cap].effect,missing||'✓ Learned',!!missing);edges.push({from:'c:'+cap,to:'a:'+id,label:'enables'})}
+ return {nodes,edges};
 }
 /** Connected paths in each direction, without treating sibling recipe inputs as descendants. */
 export function connected(graph: FlowGraph, id: string) { const result = new Set([id]); for (const reverse of [false, true]) {

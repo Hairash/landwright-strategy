@@ -13,7 +13,7 @@ for(const size of [24,32])for(const fog of [true,false])for(const timed of [fals
  s.round=70;s.terrain.fill('grass');s.deposits=[];s.landmarks=s.landmarks.map(l=>({...l,owner:null}));s.units=[];
  const homes=s.buildings.map(b=>b.pos);
  for(let owner=0;owner<4;owner++){
-  const h=homes[owner];s.players[owner].stock=Object.fromEntries(RES.map(r=>[r,50]));s.players[owner].capabilities=['agriculture','training','explorers','engineering'];
+  const h=homes[owner];s.players[owner].stock=Object.fromEntries(RES.map(r=>[r,50]));s.players[owner].capabilities=['cultivation','defensiveCombat','cartography','mountaineering','reforestation','bridgeEngineering','masonryFortification','fortressEngineering','mechanicalTraps','demolitionEngineering','barricadeConstruction','barricadeDismantling'];
   const choices=[];for(let y=0;y<size;y++)for(let x=0;x<size;x++){
    const pos={x,y};if(s.buildings.some(b=>b.pos.x===x&&b.pos.y===y)||s.units.some(u=>u.pos?.x===x&&u.pos?.y===y)||s.landmarks.some(l=>l.pos.x===x&&l.pos.y===y))continue;
    if(Math.abs(x-h.x)+Math.abs(y-h.y)<=7)choices.push(pos);
@@ -35,4 +35,4 @@ for(const size of [24,32])for(const fog of [true,false])for(const timed of [fals
  out.push({size,fog,timed,seed:'perf-frontier-'+size,startingRound:70,players:4,startingUnits:80,commands,invalid,decision:stats(times),turn:stats(turnTimes)});
  console.log(JSON.stringify(out.at(-1)));
 }
-await fs.writeFile('docs/ai-performance.json',JSON.stringify({runtime:process.version,platform:process.platform,arch:process.arch,scenarios:out},null,2)+'\n');
+await fs.writeFile('docs/v4/ai-performance.json',JSON.stringify({runtime:process.version,platform:process.platform,arch:process.arch,scenarios:out},null,2)+'\n');

@@ -1,6 +1,6 @@
 import {productionPlan} from '../engine/economy.js';
 import {drawArt,onArtReady,artGeometry} from '../assets/art/index.js';
-import {depositTiles,landmarkArt} from './map-art.js';
+import {landmarkArt} from './map-art.js';
 import {drawTerrain,seedHash,snappedEdge} from './terrain.js';
 export {terrainColors} from './terrain.js';
 import {COLORS,B,U} from '../config/balance.js';
@@ -29,22 +29,20 @@ export class MapView{
  const badge=(id:string,p:Pos,slot=0)=>drawArt(c,'status/'+id,p.x+.69-slot*.24,p.y+.03,.27,.27);
  const buildingBadge=(id:string,p:Pos,slot=0)=>drawArt(c,'status/'+id,p.x+.02+slot*.23,p.y+.03,.21,.21);
  const mask=(p:Pos,test:(p:Pos)=>boolean)=>[{x:p.x,y:p.y-1},{x:p.x+1,y:p.y},{x:p.x,y:p.y+1},{x:p.x-1,y:p.y}].reduce((m,v,i)=>m|(test(v)?1<<i:0),0);
- const depositCells=new Map((s.deposits||[]).map(d=>[key(d.pos),d]));
  const walls=['wall','stonewall','reinforcedWall'];
  const production=s.observer===undefined?undefined:productionPlan(s,s.observer).status;
  const ownerMark=(owner:number,p:Pos)=>{c.fillStyle='#28352B';c.fillRect(p.x+.04,p.y+.92,.07*(owner+1)+.025,.07);c.fillStyle='#F2D49D';for(let i=0;i<=owner;i++){c.beginPath();c.arc(p.x+.08+i*.07,p.y+.955,.019,0,Math.PI*2);c.fill()}};
  const seed=seedHash(s.config.seed),dpr=Math.min(devicePixelRatio||1,2);
  const bounds=(x:number,y:number):[number,number,number,number]=>{const left=snappedEdge(x,this.ox,this.scale,dpr),top=snappedEdge(y,this.oy,this.scale,dpr);return [left,top,snappedEdge(x+1,this.ox,this.scale,dpr)-left,snappedEdge(y+1,this.oy,this.scale,dpr)-top]};
- for(let y=0;y<n;y++)for(let x=0;x<n;x++){const p={x,y};drawTerrain(c,s,p,seed,bounds(x,y),depositCells.get(key(p))?.resource);
+ for(let y=0;y<n;y++)for(let x=0;x<n;x++){const p={x,y};drawTerrain(c,s,p,seed,bounds(x,y));
  const k=key(p),h=this.highlights;for(const [set,color]of [[h.reach,'#f8e39455'],[h.assigned,'#a4edab66'],[h.choices,'#80e4ee88'],[h.targets,'#ec756e88']] as [Set<string>,string][]){if(set.has(k)){c.fillStyle=color;c.fillRect(x+.04,y+.04,.92,.92);c.strokeStyle=color.slice(0,7);c.lineWidth=.045;c.strokeRect(x+.07,y+.07,.86,.86)}}}
  for(const k of s.bridges){const [x,y]=k.split(',').map(Number),p={x,y};if(s.terrain[y*n+x]==='unknown')continue;const m=mask(p,v=>s.bridges.includes(key(v)));sprite('improvements/bridge'+(m?'-'+m:''),p)}
- for(const d of s.deposits||[]){const t=s.terrain[d.pos.y*n+d.pos.x];if(t!=='unknown'&&!depositTiles[d.resource])sprite('deposits/'+d.resource+'-'+t,d.pos)}
  for(const a of s.deployables||[]){c.save();c.globalAlpha=a.remembered?.55:1;sprite('improvements/'+a.kind+(!a.armed?'-pending':''),a.pos,a.owner);if(a.remembered)badge('stale',a.pos);if(a.kind==='bomb'){badge('timer',a.pos);c.fillStyle='#FFF0C8';c.font='bold .19px system-ui';c.textAlign='center';c.fillText(String(a.due),a.pos.x+.81,a.pos.y+.47)}c.restore()}
  for(const l of s.landmarks){sprite(l.type?landmarkArt[l.type]:'landmarks/generic',l.pos);if(l.owner!==null){c.fillStyle=COLORS[l.owner];c.beginPath();c.arc(l.pos.x+.15,l.pos.y+.16,.085,0,Math.PI*2);c.fill()}if(l.owner!==null)ownerMark(l.owner,l.pos);if(l.capture)badge('capture',l.pos)}
  for(const b of s.buildings){c.save();shadow(b.pos);c.globalAlpha=b.remembered?.6:b.ready?1:.6;const m=walls.includes(b.type)?mask(b.pos,p=>s.buildings.some(v=>walls.includes(v.type)&&v.owner===b.owner&&v.pos.x===p.x&&v.pos.y===p.y)):0;const art='buildings/'+b.type+(m?'-'+m:''),geometry=artGeometry(art);if(geometry){drawArt(c,art,b.pos.x+(1-geometry.scale)/2,b.pos.y+geometry.baseline-geometry.sourceBaseline*geometry.scale,geometry.scale,geometry.scale,b.owner)}else sprite(art,b.pos,b.owner);
  // The former role composites hid doors/crates behind large baked icons.
  // Production and role information is shown in the selected building inspector.
- c.globalAlpha=1;if(b.remembered)buildingBadge('stale',b.pos);else if(!b.ready)buildingBadge('construction',b.pos);else if(!b.enabled)buildingBadge('paused',b.pos);else if(b.owner===s.observer&&production?.[b.id]==='starved')buildingBadge('starved',b.pos);if(b.pending)buildingBadge(b.pending.blocked?'warning':'recruitment',b.pos,1);if(b.type==='ballista')buildingBadge(b.reaction===false?'spent':'charged',b.pos,2);ownerMark(b.owner,b.pos);c.translate(b.pos.x+.5,b.pos.y+.5);this.hp(b.hp,B[b.type].hp,COLORS[b.owner]);c.restore()}
+ c.globalAlpha=1;if(b.remembered)buildingBadge('stale',b.pos);else if(!b.ready)buildingBadge('construction',b.pos);else if(B[b.type].recipe&&(b.mode==='paused'||!b.enabled))buildingBadge('paused',b.pos);else if(b.owner===s.observer&&production?.[b.id]?.includes('starved'))buildingBadge('starved',b.pos);if(b.pending)buildingBadge(b.pending.blocked?'warning':'recruitment',b.pos,1);if(b.type==='ballista')buildingBadge(b.reaction===false?'spent':'charged',b.pos,2);ownerMark(b.owner,b.pos);c.translate(b.pos.x+.5,b.pos.y+.5);this.hp(b.hp,B[b.type].hp,COLORS[b.owner]);c.restore()}
  for(const u of s.units.filter(u=>u.pos)){const p=u.pos!;shadow(p);sprite('units/'+u.type+(u.type==='sentinel'&&u.facing?'-'+u.facing:''),p,u.owner);ownerMark(u.owner,p);if(u.passengers.length){c.fillStyle='#FFF3C8';c.font='bold .18px system-ui';c.textAlign='center';c.fillText(String(u.passengers.length),p.x+.84,p.y+.47)}let slot=0;for(const [active,id]of [[u.disabledUntil!==undefined,'disabled'],[u.immobilizedUntil!==undefined,'immobilized'],[u.immuneUntil!==undefined,'protected'],[u.passengers.length>0,'carrying'],[!!u.work,'construction'],[u.move===0,'exhausted']] as [boolean,string][])if(active)badge(id,p,slot++);if(u.facing)badge(u.facing,p,slot++);if(u.type==='guardian')badge(u.reaction===false?'spent':'charged',p,slot++);if(this.highlights.unused.has(key(p))){c.fillStyle='#FFF3C8';c.beginPath();c.arc(p.x+.12,p.y+.12,.06,0,Math.PI*2);c.fill()}if(u.work){c.fillStyle='#FFF3C8';c.font='bold .21px system-ui';c.textAlign='center';c.fillText(String(u.work.remaining),p.x+.8,p.y+.49)}c.save();c.translate(p.x+.5,p.y+.5);this.hp(u.hp,U[u.type].hp,COLORS[u.owner]);c.restore()}
  for(const u of s.units)if(u.work?.target){const p=u.work.target;c.strokeStyle='#e3b959';c.setLineDash([.1,.08]);c.lineWidth=.06;c.strokeRect(p.x+.1,p.y+.1,.8,.8);c.setLineDash([])}
  if(s.config.fog&&s.observer!==undefined){const k=s.knowledge[s.observer];for(let y=0;y<n;y++)for(let x=0;x<n;x++){const i=y*n+x;if(!k.visible[i]&&!s.buildings.some(b=>b.owner===s.observer&&b.pos.x===x&&b.pos.y===y)){c.fillStyle=k.cells[i]?'#89958c99':'#10231f';c.fillRect(...bounds(x,y))}}}

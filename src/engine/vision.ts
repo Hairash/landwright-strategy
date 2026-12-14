@@ -8,9 +8,9 @@ export function refreshVision(s:State){if(s.projection)return;const n=s.config.s
  for(const b of s.buildings)if(b.owner===player.id&&b.ready){if(b.type==='lighthouse'){source(b.pos,7,true);source(b.pos,2)}else source(b.pos,b.type==='hq'?3:b.type==='watchtower'?4:2)}
  for(const u of s.units)if(u.owner===player.id&&u.pos)source(u.pos,u.type==='scout'?4:U[u.type].naval?3:2);
  for(const l of s.landmarks)if(l.owner===player.id&&l.type==='tower')source(l.pos,5);
- for(let i=0;i<n*n;i++)if(k.visible[i]){const p={x:i%n,y:Math.floor(i/n)},b=s.buildings.find(b=>same(b.pos,p)),l=s.landmarks.find(l=>same(l.pos,p)),d=s.deposits?.find(d=>same(d.pos,p)),a=s.deployables?.find(a=>same(a.pos,p));const cell:CellMemory={terrain:s.terrain[i],bridge:s.bridges.includes(key(p))};if(d)cell.deposit=d.resource;
+ for(let i=0;i<n*n;i++)if(k.visible[i]){const p={x:i%n,y:Math.floor(i/n)},b=s.buildings.find(b=>same(b.pos,p)),l=s.landmarks.find(l=>same(l.pos,p)),a=s.deployables?.find(a=>same(a.pos,p));const cell:CellMemory={terrain:s.terrain[i],bridge:s.bridges.includes(key(p))};
  if(a&&(a.owner===player.id||a.kind==='barricade'||k.detected.includes(a.id)||detection(s,player.id,p))){cell.deployable=structuredClone(a);if(!k.detected.includes(a.id)){k.detected.push(a.id);if(a.owner!==player.id&&a.kind!=='barricade')k.secretEpoch=(k.secretEpoch||0)+1}}
- if(b){cell.building=structuredClone(b);if(b.ready&&B[b.type].grants){k.knownCaps??={};k.knownCaps[b.owner]??=[];const cap=B[b.type].grants!;if(!k.knownCaps[b.owner].includes(cap))k.knownCaps[b.owner].push(cap)}}if(l)cell.landmark={pos:{...p},owner:l.owner,...(l.type?{type:l.type}:{})};
+ if(b)cell.building=structuredClone(b);if(l)cell.landmark={pos:{...p},owner:l.owner,...(l.type?{type:l.type}:{})};
  const fingerprint=(m:CellMemory|null)=>m?JSON.stringify({...m,building:m.building?.owner===player.id?undefined:m.building,deployable:m.deployable?.owner===player.id?undefined:m.deployable}):'';
  if(fingerprint(k.cells[i])!==fingerprint(cell))k.epoch++;k.cells[i]=cell;
  }
@@ -18,7 +18,8 @@ export function refreshVision(s:State){if(s.projection)return;const n=s.config.s
  for(const [id,value]of Object.entries(k.seenUnits)){if(value==='missing')continue;const previous=JSON.parse(value) as {pos:Pos};if(k.visible[previous.pos.y*n+previous.pos.x]&&!s.units.some(u=>u.id===Number(id)&&u.pos&&k.visible[u.pos.y*n+u.pos.x])){k.seenUnits[Number(id)]='missing';k.epoch++}}s.knowledge[player.id]=k;
  }}
 export function project(s:State,owner:number):State {if(s.projection)return s;const k=s.knowledge[owner];const out:State={...s,undo:undefined,lastAction:s.lastAction?structuredClone(s.lastAction):undefined};out.projection=true;out.observer=owner;out.terrain=k.cells.map((c,i)=>k.visible[i]?s.terrain[i]:c?.terrain||'unknown');out.bridges=k.cells.flatMap((c,i)=>c?.bridge?[key({x:i%s.config.size,y:Math.floor(i/s.config.size)})]:[]);
- out.deposits=k.cells.flatMap((c,i)=>c?.deposit?[{pos:{x:i%s.config.size,y:Math.floor(i/s.config.size)},resource:c.deposit}]:[]);
+ delete out.deposits;
+ out.research=s.research?.filter(r=>r.owner===owner).map(r=>({...r}));
  out.deployables=k.cells.flatMap((c,i)=>c?.deployable?[{...structuredClone(c.deployable),remembered:!k.visible[i]}]:[]).filter(a=>a.owner!==owner);
  out.deployables.push(...structuredClone(s.deployables?.filter(a=>a.owner===owner)||[]));
  out.buildings=s.buildings.filter(b=>b.owner===owner||visible(s,owner,b.pos)).map(b=>structuredClone(b));for(const [i,c]of k.cells.entries())if(!k.visible[i]&&c?.building&&c.building.owner!==owner)out.buildings.push({...structuredClone(c.building),remembered:true});

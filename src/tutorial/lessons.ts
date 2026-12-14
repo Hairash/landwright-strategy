@@ -18,7 +18,7 @@ function board():State {
   const s=newGame({fog:false,size:12,seed:'field-school',controllers:[false,false],victory:{military:true,economic:true,territorial:true}});
   s.terrain.fill('grass');s.deposits=[];s.units=[];s.players[0].name='You';s.players[1].name='Practice camp';
   s.landmarks=[{pos:p(8,3),owner:null},{pos:p(8,5),owner:null},{pos:p(8,7),owner:null}];
-  s.players[0].capabilities=['walls','agriculture','engineering','training','explorers'];s.territorialThreshold=2;s.log=['Field school: short actions, real game rules.'];return s;
+  s.players[0].capabilities=['basicFortification','cultivation','reforestation','bridgeEngineering','defensiveCombat','cartography','mountaineering'];s.territorialThreshold=2;s.log=['Field school: short actions, real game rules.'];return s;
 }
 const end=():Command=>({type:'EndTurn'});
 const unit=(s:State,type:string)=>s.units.find(u=>u.owner===0&&u.type===type)!;
@@ -67,18 +67,14 @@ export const LESSONS:Lesson[]=[
   ]
  },
  {
-  title:'Fight a unit',summary:'Fighters attack units, not buildings.',reward:'You defeated the practice target.',
+  title:'Fight a unit',summary:'Fighters attack units and Basic Walls.',reward:'You defeated the practice target.',
   setup:()=>{const s=board();addUnit(s,0,'fighter',p(4,4));addUnit(s,1,'worker',p(5,4));return s},
   steps:[{title:'Preview, then attack',instruction:'Tap your fighter → red target attack.',goal:'Defeat the enemy worker with 2 damage.',select:p(4,4),target:p(5,4),button:'attack',command:s=>({type:'AttackUnit',id:unit(s,'fighter').id,target:s.units.find(u=>u.owner===1)!.id}),done:s=>!s.units.some(u=>u.owner===1)}]
  },
  {
-  title:'Break a wall',summary:'Siege engines damage buildings at range 2.',reward:'You broke the wall with two siege attacks.',
+  title:'Break a wall',summary:'Siege engines damage buildings at range 2.',reward:'One siege strike destroys a Basic Wall.',
   setup:()=>{const s=board();addUnit(s,0,'siege',p(3,4));addBuilding(s,1,'wall',p(5,4),true);return s},
-  steps:[
-   {title:'Fire at range',instruction:'Tap the siege engine → red wall attack.',goal:'Deal 4 damage to the wall.',select:p(3,4),target:p(5,4),button:'attack',command:s=>({type:'AttackBuilding',id:unit(s,'siege').id,target:s.buildings.find(b=>b.owner===1&&b.type==='wall')!.id}),done:s=>s.buildings.some(b=>b.type==='wall'&&b.hp===2)},
-   {title:'Reload next turn',instruction:'Press End turn to refresh the siege engine.',goal:'Refresh your attack.',select:p(3,4),target:p(3,4),button:'end',command:end,done:s=>!unit(s,'siege').attacked},
-   {title:'Finish the wall',instruction:'Tap the siege engine → red wall attack.',goal:'Destroy the wall.',select:p(3,4),target:p(5,4),button:'attack',command:s=>({type:'AttackBuilding',id:unit(s,'siege').id,target:s.buildings.find(b=>b.type==='wall')!.id}),done:s=>!s.buildings.some(b=>b.type==='wall')}
-  ]
+  steps:[{title:'Fire at range',instruction:'Tap the siege engine → red wall attack.',goal:'Destroy the 4-HP Basic Wall with one siege strike.',select:p(3,4),target:p(5,4),button:'attack',command:s=>({type:'AttackBuilding',id:unit(s,'siege').id,target:s.buildings.find(b=>b.owner===1&&b.type==='wall')!.id}),done:s=>!s.buildings.some(b=>b.type==='wall')}]
  },
  {
   title:'Carry a passenger',summary:'Board, drive, unload.',reward:'You delivered a worker safely. It can act next turn.',

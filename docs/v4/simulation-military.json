@@ -1,0 +1,126 @@
+[
+  {
+    "size": 12,
+    "mapType": "continental",
+    "seed": "v4-military",
+    "personalities": [
+      "aggressive",
+      "aggressive"
+    ],
+    "round": 23,
+    "winner": 1,
+    "reason": "Military victory",
+    "elapsedMs": 2090,
+    "first": {
+      "0:hq": 1,
+      "1:hq": 1,
+      "0:worker": 1,
+      "1:worker": 1,
+      "0:mine": 2,
+      "0:lumber": 2,
+      "1:mine": 2,
+      "1:lumber": 2,
+      "1:scout": 2,
+      "0:scout": 3,
+      "0:fishery": 4,
+      "1:barracks": 4,
+      "1:fishery": 5,
+      "1:fighter": 5,
+      "0:barracks": 6,
+      "0:fighter": 8,
+      "1:training": 9,
+      "1:skill:defensiveCombat": 10,
+      "0:training": 11,
+      "1:workshop": 11,
+      "0:builders": 12,
+      "0:skill:basicFortification": 13,
+      "1:siege": 13,
+      "0:sawmill": 15,
+      "0:skill:barricadeConstruction": 17,
+      "0:smelter": 22,
+      "0:farm": 23
+    },
+    "commands": {
+      "BuildBuilding": 23,
+      "MoveUnit": 122,
+      "EndTurn": 45,
+      "RecruitUnit": 24,
+      "SelectRecruitmentSpawn": 2,
+      "AttackUnit": 22,
+      "StartResearch": 3,
+      "AttackBuilding": 10,
+      "SetProductionMode": 5
+    },
+    "errors": {},
+    "geography": {
+      "desert": 20,
+      "swamp": 0,
+      "farmland": 0
+    },
+    "players": [
+      {
+        "id": 0,
+        "alive": false,
+        "stock": {
+          "wood": 0,
+          "food": 0,
+          "ore": 34,
+          "planks": 10,
+          "bricks": 0,
+          "metal": 2,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "oil": 0,
+          "herbs": 0,
+          "explosives": 0
+        },
+        "skills": [
+          "basicFortification",
+          "barricadeConstruction"
+        ],
+        "economic": 0,
+        "territorial": 0,
+        "buildings": []
+      },
+      {
+        "id": 1,
+        "alive": true,
+        "stock": {
+          "wood": 27,
+          "food": 7,
+          "ore": 73,
+          "planks": 0,
+          "bricks": 0,
+          "metal": 0,
+          "textile": 0,
+          "tools": 0,
+          "equipment": 0,
+          "gold": 0,
+          "oil": 0,
+          "herbs": 0,
+          "explosives": 0
+        },
+        "skills": [
+          "defensiveCombat"
+        ],
+        "economic": 0,
+        "territorial": 0,
+        "buildings": [
+          "hq",
+          "mine",
+          "lumber",
+          "lumber",
+          "barracks",
+          "fishery",
+          "fishery",
+          "fishery",
+          "mine",
+          "training",
+          "workshop"
+        ]
+      }
+    ]
+  }
+]

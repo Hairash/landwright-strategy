@@ -47,8 +47,8 @@ test('shore/shallow decisions do not disclose unknown or currently hidden neighb
  s.knowledge[0].visible[14]=true;assert.equal(shoreEdges(s,p),2);assert.notEqual(terrainBase(s,p),before);
  s.terrain[14]='unknown';assert.equal(shoreEdges(s,p),0);
 });
-test('water and pearl beds share base/depth; overlay choices omit legacy water and frames',()=>{
- const s=fixture();s.terrain.fill('water');const p={x:5,y:5};assert.equal(terrainBase(s,p,'pearls'),terrainBase(s,p));assert.equal(terrainArt(s,p,0),undefined);assert.equal(terrainArt(s,p,0,'pearls'),'deposit-tiles/pearls');
+test('water retains its depth and ignores retired pearl overlays',()=>{
+ const s=fixture();s.terrain.fill('water');const p={x:5,y:5};assert.equal(terrainBase(s,p,'pearls'),terrainBase(s,p));assert.equal(terrainArt(s,p,0),undefined);assert.equal(terrainArt(s,p,0,'pearls'),undefined);
 });
 test('shared snapped edges meet exactly at fractional pan/zoom and device pixel ratios',()=>{
  for(const scale of [2,6,33.0833333333,37.35,72,96])for(const offset of [-123.31,17.5,50.75])for(const dpr of [1,1.5,2])for(let x=0;x<32;x++){
@@ -58,7 +58,7 @@ test('shared snapped edges meet exactly at fractional pan/zoom and device pixel 
 test('renderer keeps production in inspectors, no resource or redundant landmark badges; status lanes avoid flag/HP',async()=>{
  const s=fixture();for(const [x,type]of ['hq','sawmill','fishery','weaver','refinery'].entries()){const b=addBuilding(s,1,type,{x,y:3},true);b.enabled=false;}s.landmarks=[{type:'granary',pos:{x:1,y:7},owner:1}];
  const before=JSON.stringify(s),h=harness(s);h.view.draw();const badges=h.drawn.filter(a=>a.key.startsWith('resources/'));assert.deepEqual(badges,[]);
- assert.equal(h.drawn.filter(a=>a.key==='landmarks/granary').length,1);const hqStatus=h.drawn.find(a=>a.key==='status/paused'&&a.x<1);assert.ok(hqStatus.x+hqStatus.w<.58,'status stays left of flag');assert.equal(JSON.stringify(s),before);await h.close();
+ assert.equal(h.drawn.filter(a=>a.key==='landmarks/granary').length,1);assert.ok(!h.drawn.some(a=>a.key==='status/paused'&&a.x<1),'HQ has no processing mode');const processorStatus=h.drawn.find(a=>a.key==='status/paused'&&a.x>=1&&a.x<2);assert.ok(processorStatus.x+processorStatus.w<1.58,'status stays left of flag');assert.equal(JSON.stringify(s),before);await h.close();
 });
 test('full renderer hides live terrain/deposit changes behind identical explored memory',async()=>{
  const s=fixture();s.config.fog=true;addBuilding(s,0,'hq',{x:1,y:1},true);s.terrain[10]='water';refreshVision(s);const p=project(s,0),a=harness(p);a.view.draw();const first=JSON.stringify([a.drawn,a.fills]);await a.close();

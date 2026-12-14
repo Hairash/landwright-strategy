@@ -15,7 +15,7 @@ const solutions=[
  [s=>({type:'RecruitUnit',id:ownBuilding(s,'hq'),kind:'worker',pos:p(3,2)}),end],
  [s=>({type:'TransformTerrain',id:own(s,'worker'),terrain:'farmland'}),end,end,end],
  [s=>({type:'AttackUnit',id:own(s,'fighter'),target:enemy(s,'worker')})],
- [s=>({type:'AttackBuilding',id:own(s,'siege'),target:enemy(s,'wall')}),end,s=>({type:'AttackBuilding',id:own(s,'siege'),target:enemy(s,'wall')})],
+ [s=>({type:'AttackBuilding',id:own(s,'siege'),target:enemy(s,'wall')})],
  [s=>({type:'LoadTransport',id:own(s,'worker'),transport:own(s,'transport')}),s=>({type:'MoveUnit',id:own(s,'transport'),pos:p(6,4)}),s=>({type:'UnloadTransport',id:own(s,'transport'),passenger:own(s,'worker'),pos:p(6,5)})],
  [s=>({type:'MoveUnit',id:own(s,'scout'),pos:p(5,4)}),end]
 ];

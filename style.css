@@ -39,3 +39,8 @@ html,body,body *{user-select:none;-webkit-user-select:none;-webkit-touch-callout
 .capability{position:relative;cursor:pointer}.capability.learned{border-color:#a6c38b;background:#2c503b}.capability>.game-icon{width:34px;height:34px}
 /* Current-collection UI PNGs share the existing icon hit areas and help paths. */
 img.game-icon{object-fit:contain;pointer-events:none}.fulfilled{position:absolute;right:2px;top:2px;border-radius:4px;background:#416c43;color:#fff4cf;border:1px solid #d5dfaf;width:17px;font-size:12px;line-height:16px;text-align:center}.trade-composite{position:relative;display:inline-block}.trade-composite>.game-icon:first-child{width:100%;height:100%}.trade-composite>.game-icon:last-child{position:absolute;right:-2px;bottom:-2px;width:45%;height:45%;background:#eeddb7;border-radius:50%}.license-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:10px 0}.license-list button{position:relative;min-width:0;margin:0;padding:5px 2px;font-size:10px}.license-list .game-icon{display:block;width:40px;height:40px;margin:auto}.flow-card .trade-composite{flex-shrink:0}
+
+/* V4 stock bar: thirteen resources wrap naturally in portrait. */
+.game .resources{grid-template-columns:repeat(7,minmax(0,1fr))}.game .resources>.resource:last-child{grid-column:auto}.capability small{display:block;font-size:10px}.flow-card:has(small){overflow-wrap:anywhere}
+
+.flow-card.developing{border:2px solid #a87c28;background:#f1dfaa}.flow-card.unaffordable{border-style:dashed;background:#d9d4c2}.flow-card.learned{border-color:#477b52}.flow-card.available{border-color:#82996a}
