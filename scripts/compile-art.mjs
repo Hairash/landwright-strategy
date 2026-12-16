@@ -2,6 +2,18 @@ import fs from 'node:fs/promises';
 const manifest=JSON.parse(await fs.readFile('assets/art/manifest.json','utf8'));
 let sprites;try{sprites=JSON.parse(await fs.readFile('assets/sprites/manifest.json','utf8'))}catch(error){if(error.code!=='ENOENT')throw error}
 const pngURI=async path=>'data:image/png;base64,'+(await fs.readFile(path)).toString('base64');
+// sourcePNG/layers describe authoring provenance, not runtime dependencies.
+// Ready-made partial packs use registered PNGs; never rebake an old atlas here.
+if(sprites){const keys=new Set();for(const sprite of sprites.items){
+ if(keys.has(sprite.key))throw Error('Duplicate sprite '+sprite.key);keys.add(sprite.key);
+ if(sprite.faction&&sprite.owners.length!==4)throw Error('Owner coverage '+sprite.key);
+ for(const path of [sprite.neutral,...sprite.owners,...(sprite.paint?[sprite.paint.base,sprite.paint.mask]:[])]){
+  if(!path.startsWith('assets/')||path.split('/').includes('..'))throw Error('Invalid runtime sprite path '+path);
+  const png=await fs.readFile(path);
+  if(png.toString('ascii',1,4)!=='PNG'||png.readUInt32BE(16)!==sprites.tileSize||png.readUInt32BE(20)!==sprites.tileSize)throw Error('Sprite dimensions '+path);
+ }
+ const g=sprite.render;if(g&&(![g.scale,g.baseline,g.sourceBaseline].every(Number.isFinite)||g.scale<=0))throw Error('Sprite registration '+sprite.key);
+}for(const key of Object.keys(sprites.tierByKey||{}))if(!keys.has(key))throw Error('Unknown sprite tier '+key);}
 async function paintedSVG(sprite,size){const id='paint-'+sprite.key.replaceAll('/','-');
 
 return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" data-art-source="${sprite.paint.base}"><defs><filter id="${id}-__OWNER__" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="__FACTION_R__ 0 0 0 0 0 __FACTION_G__ 0 0 0 0 0 __FACTION_B__ 0 0 0 0 0 1 0"/></filter></defs><image href="${await pngURI(sprite.paint.base)}" width="${size}" height="${size}"/><image href="${await pngURI(sprite.paint.mask)}" width="${size}" height="${size}" filter="url(#${id}-__OWNER__)"/></svg>`}

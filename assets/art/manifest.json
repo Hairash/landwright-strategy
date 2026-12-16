@@ -2801,6 +2801,16 @@
       "faction": false,
       "description": "Separate clean west overlay",
       "variantOf": null
+    },
+    {
+      "key": "buildings/builders",
+      "category": "buildings",
+      "id": "builders",
+      "path": "assets/art/buildings/builders.svg",
+      "size": 64,
+      "faction": true,
+      "description": "Distinct hammer-and-planks timber guild; no luxury cloth or chest.",
+      "variantOf": null
     }
   ]
 }

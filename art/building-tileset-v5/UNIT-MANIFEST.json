@@ -1,0 +1,359 @@
+{
+  "items": [
+    {
+      "key": "units/sentinel",
+      "faction": true,
+      "surface": "transparent",
+      "neutral": "assets/sprites/units/sentinel-neutral.png",
+      "owners": [
+        "assets/sprites/units/sentinel-0.png",
+        "assets/sprites/units/sentinel-1.png",
+        "assets/sprites/units/sentinel-2.png",
+        "assets/sprites/units/sentinel-3.png"
+      ],
+      "recipe": "direct",
+      "note": "",
+      "layers": [
+        {
+          "sheet": "units",
+          "index": 11,
+          "box": [
+            0.06,
+            0.02,
+            0.88,
+            0.86
+          ],
+          "dye": "blue"
+        }
+      ]
+    },
+    {
+      "key": "units/transport",
+      "faction": true,
+      "surface": "transparent",
+      "neutral": "assets/sprites/units/transport-neutral.png",
+      "owners": [
+        "assets/sprites/units/transport-0.png",
+        "assets/sprites/units/transport-1.png",
+        "assets/sprites/units/transport-2.png",
+        "assets/sprites/units/transport-3.png"
+      ],
+      "recipe": "supplied-open-wooden-cart",
+      "note": "Cargo wagon uses supplied crate store over cannon wheel/frame crop; no combat barrel.",
+      "layers": [
+        {
+          "sheet": "units",
+          "index": 3,
+          "box": [
+            0.04,
+            0.55,
+            0.92,
+            0.35
+          ],
+          "part": [
+            0,
+            0.54,
+            1,
+            0.46
+          ]
+        },
+        {
+          "sheet": "buildings",
+          "index": 8,
+          "box": [
+            0.12,
+            0.06,
+            0.76,
+            0.61
+          ],
+          "dye": "cloth"
+        },
+        {
+          "sheet": "actions",
+          "index": 14,
+          "box": [
+            0.64,
+            0.04,
+            0.16,
+            0.28
+          ],
+          "dye": "cloth"
+        }
+      ],
+      "sourcePNG": "art/building-sizing/ground-transport.png",
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
+    },
+    {
+      "key": "units/sentinel-east",
+      "faction": true,
+      "surface": "transparent",
+      "neutral": "assets/sprites/units/sentinel-east-neutral.png",
+      "owners": [
+        "assets/sprites/units/sentinel-east-0.png",
+        "assets/sprites/units/sentinel-east-1.png",
+        "assets/sprites/units/sentinel-east-2.png",
+        "assets/sprites/units/sentinel-east-3.png"
+      ],
+      "recipe": "directional-composite",
+      "note": "Only extracted weapon rotates; operator and tripod remain upright.",
+      "layers": [
+        {
+          "sheet": "units",
+          "index": 11,
+          "box": [
+            0.06,
+            0.29,
+            0.88,
+            0.6
+          ],
+          "dye": "blue",
+          "part": [
+            0,
+            0.32,
+            1,
+            0.68
+          ]
+        },
+        {
+          "sheet": "units",
+          "index": 11,
+          "box": [
+            0.06,
+            0.06,
+            0.45,
+            0.56
+          ],
+          "dye": "blue",
+          "part": [
+            0,
+            0,
+            0.51,
+            0.64
+          ]
+        },
+        {
+          "sheet": "units",
+          "index": 3,
+          "box": [
+            0.38,
+            0.05,
+            0.56,
+            0.45
+          ],
+          "part": [
+            0.11,
+            0,
+            0.88,
+            0.43
+          ],
+          "turn": 0
+        }
+      ]
+    },
+    {
+      "key": "units/sentinel-south",
+      "faction": true,
+      "surface": "transparent",
+      "neutral": "assets/sprites/units/sentinel-south-neutral.png",
+      "owners": [
+        "assets/sprites/units/sentinel-south-0.png",
+        "assets/sprites/units/sentinel-south-1.png",
+        "assets/sprites/units/sentinel-south-2.png",
+        "assets/sprites/units/sentinel-south-3.png"
+      ],
+      "recipe": "directional-composite",
+      "note": "Only extracted weapon rotates; operator and tripod remain upright.",
+      "layers": [
+        {
+          "sheet": "units",
+          "index": 11,
+          "box": [
+            0.06,
+            0.29,
+            0.88,
+            0.6
+          ],
+          "dye": "blue",
+          "part": [
+            0,
+            0.32,
+            1,
+            0.68
+          ]
+        },
+        {
+          "sheet": "units",
+          "index": 11,
+          "box": [
+            0.06,
+            0.06,
+            0.45,
+            0.56
+          ],
+          "dye": "blue",
+          "part": [
+            0,
+            0,
+            0.51,
+            0.64
+          ]
+        },
+        {
+          "sheet": "units",
+          "index": 3,
+          "box": [
+            0.38,
+            0.05,
+            0.56,
+            0.45
+          ],
+          "part": [
+            0.11,
+            0,
+            0.88,
+            0.43
+          ],
+          "turn": 1
+        }
+      ]
+    },
+    {
+      "key": "units/sentinel-west",
+      "faction": true,
+      "surface": "transparent",
+      "neutral": "assets/sprites/units/sentinel-west-neutral.png",
+      "owners": [
+        "assets/sprites/units/sentinel-west-0.png",
+        "assets/sprites/units/sentinel-west-1.png",
+        "assets/sprites/units/sentinel-west-2.png",
+        "assets/sprites/units/sentinel-west-3.png"
+      ],
+      "recipe": "directional-composite",
+      "note": "Only extracted weapon rotates; operator and tripod remain upright.",
+      "layers": [
+        {
+          "sheet": "units",
+          "index": 11,
+          "box": [
+            0.06,
+            0.29,
+            0.88,
+            0.6
+          ],
+          "dye": "blue",
+          "part": [
+            0,
+            0.32,
+            1,
+            0.68
+          ]
+        },
+        {
+          "sheet": "units",
+          "index": 11,
+          "box": [
+            0.06,
+            0.06,
+            0.45,
+            0.56
+          ],
+          "dye": "blue",
+          "part": [
+            0,
+            0,
+            0.51,
+            0.64
+          ]
+        },
+        {
+          "sheet": "units",
+          "index": 3,
+          "box": [
+            0.38,
+            0.05,
+            0.56,
+            0.45
+          ],
+          "part": [
+            0.11,
+            0,
+            0.88,
+            0.43
+          ],
+          "turn": 2
+        }
+      ]
+    },
+    {
+      "key": "units/sentinel-north",
+      "faction": true,
+      "surface": "transparent",
+      "neutral": "assets/sprites/units/sentinel-north-neutral.png",
+      "owners": [
+        "assets/sprites/units/sentinel-north-0.png",
+        "assets/sprites/units/sentinel-north-1.png",
+        "assets/sprites/units/sentinel-north-2.png",
+        "assets/sprites/units/sentinel-north-3.png"
+      ],
+      "recipe": "directional-composite",
+      "note": "Only extracted weapon rotates; operator and tripod remain upright.",
+      "layers": [
+        {
+          "sheet": "units",
+          "index": 11,
+          "box": [
+            0.06,
+            0.29,
+            0.88,
+            0.6
+          ],
+          "dye": "blue",
+          "part": [
+            0,
+            0.32,
+            1,
+            0.68
+          ]
+        },
+        {
+          "sheet": "units",
+          "index": 11,
+          "box": [
+            0.06,
+            0.06,
+            0.45,
+            0.56
+          ],
+          "dye": "blue",
+          "part": [
+            0,
+            0,
+            0.51,
+            0.64
+          ]
+        },
+        {
+          "sheet": "units",
+          "index": 3,
+          "box": [
+            0.38,
+            0.05,
+            0.56,
+            0.45
+          ],
+          "part": [
+            0.11,
+            0,
+            0.88,
+            0.43
+          ],
+          "turn": 3
+        }
+      ]
+    }
+  ]
+}

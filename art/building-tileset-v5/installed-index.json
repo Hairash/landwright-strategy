@@ -1,0 +1,5082 @@
+{
+  "buildings/hq": {
+    "key": "buildings/hq",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/hq-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/hq-0.png",
+      "assets/sprites/buildings/hq-1.png",
+      "assets/sprites/buildings/hq-2.png",
+      "assets/sprites/buildings/hq-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/hq-base.png",
+      "mask": "assets/sprites/buildings/hq-mask.png",
+      "region": "supplied flag coverage only",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage",
+      "mode": "source-atop"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "supplied flag coverage only",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 0,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/visual-fixes/sprites/buildings/headquarters.png",
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/lumber": {
+    "key": "buildings/lumber",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/lumber-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/lumber-0.png",
+      "assets/sprites/buildings/lumber-1.png",
+      "assets/sprites/buildings/lumber-2.png",
+      "assets/sprites/buildings/lumber-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/lumber-base.png",
+      "mask": "assets/sprites/buildings/lumber-mask.png",
+      "region": "gray roof only",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour",
+      "registration": "Centered 256px canvas; shared base and mask registration",
+      "mode": "source-atop"
+    },
+    "recipe": "normalized-building-v3",
+    "note": "gray roof only",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 3,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/visual-fixes/sprites/buildings/sawmill.png",
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/farm": {
+    "key": "buildings/farm",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/farm-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/farm-0.png",
+      "assets/sprites/buildings/farm-1.png",
+      "assets/sprites/buildings/farm-2.png",
+      "assets/sprites/buildings/farm-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/farm-base.png",
+      "mask": "assets/sprites/buildings/farm-mask.png",
+      "region": "gray roof only",
+      "mode": "source-atop",
+      "coverageSource": "Explicit tinted roof",
+      "registration": "Registered centered base and coverage; 256px canvas"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Supplied shed and plow; gray roof is the owner region",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 1,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      },
+      {
+        "sheet": "resources",
+        "index": 1,
+        "box": [
+          0.46,
+          0.43,
+          0.48,
+          0.43
+        ]
+      }
+    ],
+    "sourcePNG": "art/building-sizing/simple-buildings.png",
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    },
+    "sourceCell": [
+      1,
+      1
+    ]
+  },
+  "buildings/mine": {
+    "key": "buildings/mine",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/mine-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/mine-0.png",
+      "assets/sprites/buildings/mine-1.png",
+      "assets/sprites/buildings/mine-2.png",
+      "assets/sprites/buildings/mine-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/mine-base.png",
+      "mask": "assets/sprites/buildings/mine-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "256px base and registered coverage",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 4,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/fishery": {
+    "key": "buildings/fishery",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/fishery-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/fishery-0.png",
+      "assets/sprites/buildings/fishery-1.png",
+      "assets/sprites/buildings/fishery-2.png",
+      "assets/sprites/buildings/fishery-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/fishery-base.png",
+      "mask": "assets/sprites/buildings/fishery-mask.png",
+      "region": "roof fill",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage",
+      "mode": "source-atop"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 11,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      },
+      {
+        "sheet": "resources",
+        "index": 14,
+        "box": [
+          0.46,
+          0.43,
+          0.48,
+          0.43
+        ]
+      }
+    ],
+    "sourcePNG": "art/current-collection/industry.png",
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    },
+    "sourceCell": [
+      3,
+      3
+    ]
+  },
+  "buildings/weaver": {
+    "key": "buildings/weaver",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/weaver-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/weaver-0.png",
+      "assets/sprites/buildings/weaver-1.png",
+      "assets/sprites/buildings/weaver-2.png",
+      "assets/sprites/buildings/weaver-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/weaver-base.png",
+      "mask": "assets/sprites/buildings/weaver-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 8,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      1,
+      2
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/sawmill": {
+    "key": "buildings/sawmill",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/sawmill-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/sawmill-0.png",
+      "assets/sprites/buildings/sawmill-1.png",
+      "assets/sprites/buildings/sawmill-2.png",
+      "assets/sprites/buildings/sawmill-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/sawmill-base.png",
+      "mask": "assets/sprites/buildings/sawmill-mask.png",
+      "region": "roof fill",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage",
+      "mode": "source-atop"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 3,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      },
+      {
+        "sheet": "resources",
+        "index": 17,
+        "box": [
+          0.46,
+          0.43,
+          0.48,
+          0.43
+        ]
+      }
+    ],
+    "sourcePNG": "art/current-collection/workshops.png",
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    },
+    "sourceCell": [
+      1,
+      1
+    ]
+  },
+  "buildings/watermill": {
+    "key": "buildings/watermill",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/watermill-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/watermill-0.png",
+      "assets/sprites/buildings/watermill-1.png",
+      "assets/sprites/buildings/watermill-2.png",
+      "assets/sprites/buildings/watermill-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/watermill-base.png",
+      "mask": "assets/sprites/buildings/watermill-mask.png",
+      "region": "roof/awning/tent",
+      "mode": "source-atop",
+      "registration": "Centered 256px canvas; shared base and mask registration",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
+    },
+    "recipe": "normalized-building-v3",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 6,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/masonry": {
+    "key": "buildings/masonry",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/masonry-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/masonry-0.png",
+      "assets/sprites/buildings/masonry-1.png",
+      "assets/sprites/buildings/masonry-2.png",
+      "assets/sprites/buildings/masonry-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/masonry-base.png",
+      "mask": "assets/sprites/buildings/masonry-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 8,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      1,
+      3
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/smelter": {
+    "key": "buildings/smelter",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/smelter-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/smelter-0.png",
+      "assets/sprites/buildings/smelter-1.png",
+      "assets/sprites/buildings/smelter-2.png",
+      "assets/sprites/buildings/smelter-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/smelter-base.png",
+      "mask": "assets/sprites/buildings/smelter-mask.png",
+      "region": "roof/awning/tent",
+      "mode": "source-atop",
+      "registration": "Centered 256px canvas; shared base and mask registration",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
+    },
+    "recipe": "normalized-building-v3",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 5,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/toolmaker": {
+    "key": "buildings/toolmaker",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/toolmaker-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/toolmaker-0.png",
+      "assets/sprites/buildings/toolmaker-1.png",
+      "assets/sprites/buildings/toolmaker-2.png",
+      "assets/sprites/buildings/toolmaker-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/toolmaker-base.png",
+      "mask": "assets/sprites/buildings/toolmaker-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 8,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      2,
+      1
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/armory": {
+    "key": "buildings/armory",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/armory-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/armory-0.png",
+      "assets/sprites/buildings/armory-1.png",
+      "assets/sprites/buildings/armory-2.png",
+      "assets/sprites/buildings/armory-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/armory-base.png",
+      "mask": "assets/sprites/buildings/armory-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 8,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      2,
+      2
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/agriculture": {
+    "key": "buildings/agriculture",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/agriculture-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/agriculture-0.png",
+      "assets/sprites/buildings/agriculture-1.png",
+      "assets/sprites/buildings/agriculture-2.png",
+      "assets/sprites/buildings/agriculture-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/agriculture-base.png",
+      "mask": "assets/sprites/buildings/agriculture-mask.png",
+      "region": "gray roof only",
+      "mode": "source-atop",
+      "coverageSource": "Explicit tinted roof",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 2,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "base"
+      }
+    ],
+    "sourcePNG": "art/building-sizing/simple-buildings.png",
+    "sourceCell": [
+      1,
+      2
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/engineering": {
+    "key": "buildings/engineering",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/engineering-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/engineering-0.png",
+      "assets/sprites/buildings/engineering-1.png",
+      "assets/sprites/buildings/engineering-2.png",
+      "assets/sprites/buildings/engineering-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/engineering-base.png",
+      "mask": "assets/sprites/buildings/engineering-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 8,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/workshops.png",
+    "sourceCell": [
+      2,
+      3
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/training": {
+    "key": "buildings/training",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/training-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/training-0.png",
+      "assets/sprites/buildings/training-1.png",
+      "assets/sprites/buildings/training-2.png",
+      "assets/sprites/buildings/training-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/training-base.png",
+      "mask": "assets/sprites/buildings/training-mask.png",
+      "region": "gray roof only",
+      "mode": "source-atop",
+      "coverageSource": "Explicit tinted roof",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 1,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/building-sizing/simple-buildings.png",
+    "sourceCell": [
+      1,
+      3
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/explorers": {
+    "key": "buildings/explorers",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/explorers-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/explorers-0.png",
+      "assets/sprites/buildings/explorers-1.png",
+      "assets/sprites/buildings/explorers-2.png",
+      "assets/sprites/buildings/explorers-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/explorers-base.png",
+      "mask": "assets/sprites/buildings/explorers-mask.png",
+      "region": "front gable fascia",
+      "mode": "source-atop",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 1,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/roof-revisions.png",
+    "sourceCell": [
+      1,
+      2
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/merchants": {
+    "key": "buildings/merchants",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/merchants-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/merchants-0.png",
+      "assets/sprites/buildings/merchants-1.png",
+      "assets/sprites/buildings/merchants-2.png",
+      "assets/sprites/buildings/merchants-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/merchants-base.png",
+      "mask": "assets/sprites/buildings/merchants-mask.png",
+      "region": "front gable fascia",
+      "mode": "source-atop",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 7,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/roof-revisions.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/market": {
+    "key": "buildings/market",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/market-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/market-0.png",
+      "assets/sprites/buildings/market-1.png",
+      "assets/sprites/buildings/market-2.png",
+      "assets/sprites/buildings/market-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/market-base.png",
+      "mask": "assets/sprites/buildings/market-mask.png",
+      "region": "roof/awning/tent",
+      "mode": "source-atop",
+      "registration": "Centered 256px canvas; shared base and mask registration",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
+    },
+    "recipe": "normalized-building-v3",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 7,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/barracks": {
+    "key": "buildings/barracks",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/barracks-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/barracks-0.png",
+      "assets/sprites/buildings/barracks-1.png",
+      "assets/sprites/buildings/barracks-2.png",
+      "assets/sprites/buildings/barracks-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/barracks-base.png",
+      "mask": "assets/sprites/buildings/barracks-mask.png",
+      "region": "gray roof only",
+      "mode": "source-atop",
+      "coverageSource": "Explicit tinted roof",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 15,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/building-sizing/simple-buildings.png",
+    "sourceCell": [
+      2,
+      1
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/workshop": {
+    "key": "buildings/workshop",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/workshop-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/workshop-0.png",
+      "assets/sprites/buildings/workshop-1.png",
+      "assets/sprites/buildings/workshop-2.png",
+      "assets/sprites/buildings/workshop-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/workshop-base.png",
+      "mask": "assets/sprites/buildings/workshop-mask.png",
+      "region": "roof/awning/tent",
+      "mode": "source-atop",
+      "registration": "Centered 256px canvas; shared base and mask registration",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
+    },
+    "recipe": "normalized-building-v3",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 8,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/watchtower": {
+    "key": "buildings/watchtower",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/watchtower-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/watchtower-0.png",
+      "assets/sprites/buildings/watchtower-1.png",
+      "assets/sprites/buildings/watchtower-2.png",
+      "assets/sprites/buildings/watchtower-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/watchtower-base.png",
+      "mask": "assets/sprites/buildings/watchtower-mask.png",
+      "region": "roof/awning/tent",
+      "mode": "source-atop",
+      "registration": "Centered 256px canvas; shared base and mask registration",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
+    },
+    "recipe": "normalized-building-v3",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 14,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/fort": {
+    "key": "buildings/fort",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/fort-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/fort-0.png",
+      "assets/sprites/buildings/fort-1.png",
+      "assets/sprites/buildings/fort-2.png",
+      "assets/sprites/buildings/fort-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/fort-base.png",
+      "mask": "assets/sprites/buildings/fort-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "256px base and registered coverage",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 15,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/shipyard": {
+    "key": "buildings/shipyard",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/shipyard-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/shipyard-0.png",
+      "assets/sprites/buildings/shipyard-1.png",
+      "assets/sprites/buildings/shipyard-2.png",
+      "assets/sprites/buildings/shipyard-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/shipyard-base.png",
+      "mask": "assets/sprites/buildings/shipyard-mask.png",
+      "region": "gray boat only; crane and supports preserved",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour",
+      "registration": "Centered 256px canvas; shared base and mask registration",
+      "mode": "source-atop"
+    },
+    "recipe": "normalized-building-v3",
+    "note": "gray boat only; crane and supports preserved",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 12,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/visual-fixes/sprites/buildings/shipyard.png",
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/lighthouse": {
+    "key": "buildings/lighthouse",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/lighthouse-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/lighthouse-0.png",
+      "assets/sprites/buildings/lighthouse-1.png",
+      "assets/sprites/buildings/lighthouse-2.png",
+      "assets/sprites/buildings/lighthouse-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/lighthouse-base.png",
+      "mask": "assets/sprites/buildings/lighthouse-mask.png",
+      "region": "roof/awning/tent",
+      "mode": "source-atop",
+      "registration": "256px base and registered coverage",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 13,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/monument": {
+    "key": "buildings/monument",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/monument-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/monument-0.png",
+      "assets/sprites/buildings/monument-1.png",
+      "assets/sprites/buildings/monument-2.png",
+      "assets/sprites/buildings/monument-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/monument-base.png",
+      "mask": "assets/sprites/buildings/monument-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "256px base and registered coverage",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 18,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/oilWell": {
+    "key": "buildings/oilWell",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/oilWell-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/oilWell-0.png",
+      "assets/sprites/buildings/oilWell-1.png",
+      "assets/sprites/buildings/oilWell-2.png",
+      "assets/sprites/buildings/oilWell-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/oilWell-base.png",
+      "mask": "assets/sprites/buildings/oilWell-mask.png",
+      "region": "gray pump platform plate",
+      "mode": "source-atop",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 12,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/ownership-revisions.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/herbGarden": {
+    "key": "buildings/herbGarden",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/herbGarden-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/herbGarden-0.png",
+      "assets/sprites/buildings/herbGarden-1.png",
+      "assets/sprites/buildings/herbGarden-2.png",
+      "assets/sprites/buildings/herbGarden-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/herbGarden-base.png",
+      "mask": "assets/sprites/buildings/herbGarden-mask.png",
+      "region": "gray roof only",
+      "mode": "source-atop",
+      "coverageSource": "Explicit tinted roof",
+      "registration": "Registered centered base and coverage; 256px canvas"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 2,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "base"
+      }
+    ],
+    "sourcePNG": "art/building-sizing/simple-buildings.png",
+    "sourceCell": [
+      2,
+      3
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/precision": {
+    "key": "buildings/precision",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/precision-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/precision-0.png",
+      "assets/sprites/buildings/precision-1.png",
+      "assets/sprites/buildings/precision-2.png",
+      "assets/sprites/buildings/precision-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/precision-base.png",
+      "mask": "assets/sprites/buildings/precision-mask.png",
+      "region": "workshop canopy",
+      "mode": "source-atop",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 9,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/roof-revisions.png",
+    "sourceCell": [
+      1,
+      3
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/refinery": {
+    "key": "buildings/refinery",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/refinery-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/refinery-0.png",
+      "assets/sprites/buildings/refinery-1.png",
+      "assets/sprites/buildings/refinery-2.png",
+      "assets/sprites/buildings/refinery-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/refinery-base.png",
+      "mask": "assets/sprites/buildings/refinery-mask.png",
+      "region": "furnace roof",
+      "mode": "source-atop",
+      "coverageSource": "Resized registered source coverage",
+      "registration": "256px base and registered coverage"
+    },
+    "recipe": "normalized-building-v4",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 5,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/ownership-revisions.png",
+    "sourceCell": [
+      1,
+      2
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/apothecaryGuild": {
+    "key": "buildings/apothecaryGuild",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/apothecaryGuild-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/apothecaryGuild-0.png",
+      "assets/sprites/buildings/apothecaryGuild-1.png",
+      "assets/sprites/buildings/apothecaryGuild-2.png",
+      "assets/sprites/buildings/apothecaryGuild-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/apothecaryGuild-base.png",
+      "mask": "assets/sprites/buildings/apothecaryGuild-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 9,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/fortification": {
+    "key": "buildings/fortification",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/fortification-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/fortification-0.png",
+      "assets/sprites/buildings/fortification-1.png",
+      "assets/sprites/buildings/fortification-2.png",
+      "assets/sprites/buildings/fortification-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/fortification-base.png",
+      "mask": "assets/sprites/buildings/fortification-mask.png",
+      "region": "roof fill",
+      "mode": "source-atop",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour",
+      "registration": "Centered 256px canvas; shared base and mask registration"
+    },
+    "recipe": "normalized-building-v3",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 15,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/industry.png",
+    "sourceCell": [
+      2,
+      1
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/exchange": {
+    "key": "buildings/exchange",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/exchange-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/exchange-0.png",
+      "assets/sprites/buildings/exchange-1.png",
+      "assets/sprites/buildings/exchange-2.png",
+      "assets/sprites/buildings/exchange-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/exchange-base.png",
+      "mask": "assets/sprites/buildings/exchange-mask.png",
+      "region": "gable fascia",
+      "mode": "source-atop",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour",
+      "registration": "Registered centered base and coverage; 256px canvas"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 7,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/exchange.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/harbor": {
+    "key": "buildings/harbor",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/harbor-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/harbor-0.png",
+      "assets/sprites/buildings/harbor-1.png",
+      "assets/sprites/buildings/harbor-2.png",
+      "assets/sprites/buildings/harbor-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/harbor-base.png",
+      "mask": "assets/sprites/buildings/harbor-mask.png",
+      "region": "roof fill",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour",
+      "registration": "Centered 256px canvas; shared base and mask registration",
+      "mode": "source-atop"
+    },
+    "recipe": "normalized-building-v3",
+    "note": "Landwright current collection",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 11,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "sourcePNG": "art/current-collection/extractors.png",
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    },
+    "sourceCell": [
+      2,
+      3
+    ]
+  },
+  "buildings/ballista": {
+    "key": "buildings/ballista",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/ballista-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/ballista-0.png",
+      "assets/sprites/buildings/ballista-1.png",
+      "assets/sprites/buildings/ballista-2.png",
+      "assets/sprites/buildings/ballista-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/ballista-base.png",
+      "mask": "assets/sprites/buildings/ballista-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Centered 256px canvas; shared base and mask registration",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
+    },
+    "recipe": "normalized-building-v6",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 19,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "roof"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/hospital": {
+    "key": "buildings/hospital",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/hospital-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/hospital-0.png",
+      "assets/sprites/buildings/hospital-1.png",
+      "assets/sprites/buildings/hospital-2.png",
+      "assets/sprites/buildings/hospital-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/hospital-base.png",
+      "mask": "assets/sprites/buildings/hospital-mask.png",
+      "region": "roof/awning/tent",
+      "mode": "source-atop",
+      "registration": "Centered 256px canvas; shared base and mask registration",
+      "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
+    },
+    "recipe": "normalized-building-v3",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 10,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "base"
+      }
+    ],
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "buildings/wall": {
+    "key": "buildings/wall",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-0.png",
+      "assets/sprites/buildings/wall-1.png",
+      "assets/sprites/buildings/wall-2.png",
+      "assets/sprites/buildings/wall-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-base.png",
+      "mask": "assets/sprites/buildings/wall-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 0",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-1": {
+    "key": "buildings/wall-1",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-1-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-1-0.png",
+      "assets/sprites/buildings/wall-1-1.png",
+      "assets/sprites/buildings/wall-1-2.png",
+      "assets/sprites/buildings/wall-1-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-1-base.png",
+      "mask": "assets/sprites/buildings/wall-1-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 1",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-2": {
+    "key": "buildings/wall-2",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-2-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-2-0.png",
+      "assets/sprites/buildings/wall-2-1.png",
+      "assets/sprites/buildings/wall-2-2.png",
+      "assets/sprites/buildings/wall-2-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-2-base.png",
+      "mask": "assets/sprites/buildings/wall-2-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 2",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-3": {
+    "key": "buildings/wall-3",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-3-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-3-0.png",
+      "assets/sprites/buildings/wall-3-1.png",
+      "assets/sprites/buildings/wall-3-2.png",
+      "assets/sprites/buildings/wall-3-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-3-base.png",
+      "mask": "assets/sprites/buildings/wall-3-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 3",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-4": {
+    "key": "buildings/wall-4",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-4-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-4-0.png",
+      "assets/sprites/buildings/wall-4-1.png",
+      "assets/sprites/buildings/wall-4-2.png",
+      "assets/sprites/buildings/wall-4-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-4-base.png",
+      "mask": "assets/sprites/buildings/wall-4-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 4",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-5": {
+    "key": "buildings/wall-5",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-5-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-5-0.png",
+      "assets/sprites/buildings/wall-5-1.png",
+      "assets/sprites/buildings/wall-5-2.png",
+      "assets/sprites/buildings/wall-5-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-5-base.png",
+      "mask": "assets/sprites/buildings/wall-5-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 5",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-6": {
+    "key": "buildings/wall-6",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-6-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-6-0.png",
+      "assets/sprites/buildings/wall-6-1.png",
+      "assets/sprites/buildings/wall-6-2.png",
+      "assets/sprites/buildings/wall-6-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-6-base.png",
+      "mask": "assets/sprites/buildings/wall-6-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 6",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-7": {
+    "key": "buildings/wall-7",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-7-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-7-0.png",
+      "assets/sprites/buildings/wall-7-1.png",
+      "assets/sprites/buildings/wall-7-2.png",
+      "assets/sprites/buildings/wall-7-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-7-base.png",
+      "mask": "assets/sprites/buildings/wall-7-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 7",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-8": {
+    "key": "buildings/wall-8",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-8-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-8-0.png",
+      "assets/sprites/buildings/wall-8-1.png",
+      "assets/sprites/buildings/wall-8-2.png",
+      "assets/sprites/buildings/wall-8-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-8-base.png",
+      "mask": "assets/sprites/buildings/wall-8-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 8",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-9": {
+    "key": "buildings/wall-9",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-9-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-9-0.png",
+      "assets/sprites/buildings/wall-9-1.png",
+      "assets/sprites/buildings/wall-9-2.png",
+      "assets/sprites/buildings/wall-9-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-9-base.png",
+      "mask": "assets/sprites/buildings/wall-9-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 9",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-10": {
+    "key": "buildings/wall-10",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-10-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-10-0.png",
+      "assets/sprites/buildings/wall-10-1.png",
+      "assets/sprites/buildings/wall-10-2.png",
+      "assets/sprites/buildings/wall-10-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-10-base.png",
+      "mask": "assets/sprites/buildings/wall-10-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 10",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-11": {
+    "key": "buildings/wall-11",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-11-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-11-0.png",
+      "assets/sprites/buildings/wall-11-1.png",
+      "assets/sprites/buildings/wall-11-2.png",
+      "assets/sprites/buildings/wall-11-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-11-base.png",
+      "mask": "assets/sprites/buildings/wall-11-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 11",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-12": {
+    "key": "buildings/wall-12",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-12-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-12-0.png",
+      "assets/sprites/buildings/wall-12-1.png",
+      "assets/sprites/buildings/wall-12-2.png",
+      "assets/sprites/buildings/wall-12-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-12-base.png",
+      "mask": "assets/sprites/buildings/wall-12-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 12",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-13": {
+    "key": "buildings/wall-13",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-13-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-13-0.png",
+      "assets/sprites/buildings/wall-13-1.png",
+      "assets/sprites/buildings/wall-13-2.png",
+      "assets/sprites/buildings/wall-13-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-13-base.png",
+      "mask": "assets/sprites/buildings/wall-13-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 13",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-14": {
+    "key": "buildings/wall-14",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-14-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-14-0.png",
+      "assets/sprites/buildings/wall-14-1.png",
+      "assets/sprites/buildings/wall-14-2.png",
+      "assets/sprites/buildings/wall-14-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-14-base.png",
+      "mask": "assets/sprites/buildings/wall-14-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 14",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/wall-15": {
+    "key": "buildings/wall-15",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/wall-15-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/wall-15-0.png",
+      "assets/sprites/buildings/wall-15-1.png",
+      "assets/sprites/buildings/wall-15-2.png",
+      "assets/sprites/buildings/wall-15-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/wall-15-base.png",
+      "mask": "assets/sprites/buildings/wall-15-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 15",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 16,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall": {
+    "key": "buildings/stonewall",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-0.png",
+      "assets/sprites/buildings/stonewall-1.png",
+      "assets/sprites/buildings/stonewall-2.png",
+      "assets/sprites/buildings/stonewall-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-base.png",
+      "mask": "assets/sprites/buildings/stonewall-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 0",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-1": {
+    "key": "buildings/stonewall-1",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-1-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-1-0.png",
+      "assets/sprites/buildings/stonewall-1-1.png",
+      "assets/sprites/buildings/stonewall-1-2.png",
+      "assets/sprites/buildings/stonewall-1-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-1-base.png",
+      "mask": "assets/sprites/buildings/stonewall-1-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 1",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-2": {
+    "key": "buildings/stonewall-2",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-2-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-2-0.png",
+      "assets/sprites/buildings/stonewall-2-1.png",
+      "assets/sprites/buildings/stonewall-2-2.png",
+      "assets/sprites/buildings/stonewall-2-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-2-base.png",
+      "mask": "assets/sprites/buildings/stonewall-2-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 2",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-3": {
+    "key": "buildings/stonewall-3",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-3-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-3-0.png",
+      "assets/sprites/buildings/stonewall-3-1.png",
+      "assets/sprites/buildings/stonewall-3-2.png",
+      "assets/sprites/buildings/stonewall-3-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-3-base.png",
+      "mask": "assets/sprites/buildings/stonewall-3-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 3",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-4": {
+    "key": "buildings/stonewall-4",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-4-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-4-0.png",
+      "assets/sprites/buildings/stonewall-4-1.png",
+      "assets/sprites/buildings/stonewall-4-2.png",
+      "assets/sprites/buildings/stonewall-4-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-4-base.png",
+      "mask": "assets/sprites/buildings/stonewall-4-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 4",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-5": {
+    "key": "buildings/stonewall-5",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-5-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-5-0.png",
+      "assets/sprites/buildings/stonewall-5-1.png",
+      "assets/sprites/buildings/stonewall-5-2.png",
+      "assets/sprites/buildings/stonewall-5-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-5-base.png",
+      "mask": "assets/sprites/buildings/stonewall-5-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 5",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-6": {
+    "key": "buildings/stonewall-6",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-6-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-6-0.png",
+      "assets/sprites/buildings/stonewall-6-1.png",
+      "assets/sprites/buildings/stonewall-6-2.png",
+      "assets/sprites/buildings/stonewall-6-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-6-base.png",
+      "mask": "assets/sprites/buildings/stonewall-6-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 6",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-7": {
+    "key": "buildings/stonewall-7",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-7-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-7-0.png",
+      "assets/sprites/buildings/stonewall-7-1.png",
+      "assets/sprites/buildings/stonewall-7-2.png",
+      "assets/sprites/buildings/stonewall-7-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-7-base.png",
+      "mask": "assets/sprites/buildings/stonewall-7-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 7",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-8": {
+    "key": "buildings/stonewall-8",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-8-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-8-0.png",
+      "assets/sprites/buildings/stonewall-8-1.png",
+      "assets/sprites/buildings/stonewall-8-2.png",
+      "assets/sprites/buildings/stonewall-8-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-8-base.png",
+      "mask": "assets/sprites/buildings/stonewall-8-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 8",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-9": {
+    "key": "buildings/stonewall-9",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-9-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-9-0.png",
+      "assets/sprites/buildings/stonewall-9-1.png",
+      "assets/sprites/buildings/stonewall-9-2.png",
+      "assets/sprites/buildings/stonewall-9-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-9-base.png",
+      "mask": "assets/sprites/buildings/stonewall-9-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 9",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-10": {
+    "key": "buildings/stonewall-10",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-10-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-10-0.png",
+      "assets/sprites/buildings/stonewall-10-1.png",
+      "assets/sprites/buildings/stonewall-10-2.png",
+      "assets/sprites/buildings/stonewall-10-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-10-base.png",
+      "mask": "assets/sprites/buildings/stonewall-10-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 10",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-11": {
+    "key": "buildings/stonewall-11",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-11-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-11-0.png",
+      "assets/sprites/buildings/stonewall-11-1.png",
+      "assets/sprites/buildings/stonewall-11-2.png",
+      "assets/sprites/buildings/stonewall-11-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-11-base.png",
+      "mask": "assets/sprites/buildings/stonewall-11-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 11",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-12": {
+    "key": "buildings/stonewall-12",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-12-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-12-0.png",
+      "assets/sprites/buildings/stonewall-12-1.png",
+      "assets/sprites/buildings/stonewall-12-2.png",
+      "assets/sprites/buildings/stonewall-12-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-12-base.png",
+      "mask": "assets/sprites/buildings/stonewall-12-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 12",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-13": {
+    "key": "buildings/stonewall-13",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-13-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-13-0.png",
+      "assets/sprites/buildings/stonewall-13-1.png",
+      "assets/sprites/buildings/stonewall-13-2.png",
+      "assets/sprites/buildings/stonewall-13-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-13-base.png",
+      "mask": "assets/sprites/buildings/stonewall-13-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 13",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-14": {
+    "key": "buildings/stonewall-14",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-14-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-14-0.png",
+      "assets/sprites/buildings/stonewall-14-1.png",
+      "assets/sprites/buildings/stonewall-14-2.png",
+      "assets/sprites/buildings/stonewall-14-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-14-base.png",
+      "mask": "assets/sprites/buildings/stonewall-14-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 14",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/stonewall-15": {
+    "key": "buildings/stonewall-15",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/stonewall-15-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/stonewall-15-0.png",
+      "assets/sprites/buildings/stonewall-15-1.png",
+      "assets/sprites/buildings/stonewall-15-2.png",
+      "assets/sprites/buildings/stonewall-15-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/stonewall-15-base.png",
+      "mask": "assets/sprites/buildings/stonewall-15-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 15",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      }
+    ]
+  },
+  "buildings/reinforcedWall": {
+    "key": "buildings/reinforcedWall",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-0.png",
+      "assets/sprites/buildings/reinforcedWall-1.png",
+      "assets/sprites/buildings/reinforcedWall-2.png",
+      "assets/sprites/buildings/reinforcedWall-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 0",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-1": {
+    "key": "buildings/reinforcedWall-1",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-1-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-1-0.png",
+      "assets/sprites/buildings/reinforcedWall-1-1.png",
+      "assets/sprites/buildings/reinforcedWall-1-2.png",
+      "assets/sprites/buildings/reinforcedWall-1-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-1-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-1-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 1",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-2": {
+    "key": "buildings/reinforcedWall-2",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-2-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-2-0.png",
+      "assets/sprites/buildings/reinforcedWall-2-1.png",
+      "assets/sprites/buildings/reinforcedWall-2-2.png",
+      "assets/sprites/buildings/reinforcedWall-2-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-2-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-2-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 2",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-3": {
+    "key": "buildings/reinforcedWall-3",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-3-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-3-0.png",
+      "assets/sprites/buildings/reinforcedWall-3-1.png",
+      "assets/sprites/buildings/reinforcedWall-3-2.png",
+      "assets/sprites/buildings/reinforcedWall-3-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-3-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-3-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 3",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-4": {
+    "key": "buildings/reinforcedWall-4",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-4-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-4-0.png",
+      "assets/sprites/buildings/reinforcedWall-4-1.png",
+      "assets/sprites/buildings/reinforcedWall-4-2.png",
+      "assets/sprites/buildings/reinforcedWall-4-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-4-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-4-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 4",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-5": {
+    "key": "buildings/reinforcedWall-5",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-5-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-5-0.png",
+      "assets/sprites/buildings/reinforcedWall-5-1.png",
+      "assets/sprites/buildings/reinforcedWall-5-2.png",
+      "assets/sprites/buildings/reinforcedWall-5-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-5-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-5-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 5",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-6": {
+    "key": "buildings/reinforcedWall-6",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-6-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-6-0.png",
+      "assets/sprites/buildings/reinforcedWall-6-1.png",
+      "assets/sprites/buildings/reinforcedWall-6-2.png",
+      "assets/sprites/buildings/reinforcedWall-6-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-6-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-6-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 6",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-7": {
+    "key": "buildings/reinforcedWall-7",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-7-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-7-0.png",
+      "assets/sprites/buildings/reinforcedWall-7-1.png",
+      "assets/sprites/buildings/reinforcedWall-7-2.png",
+      "assets/sprites/buildings/reinforcedWall-7-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-7-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-7-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 7",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-8": {
+    "key": "buildings/reinforcedWall-8",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-8-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-8-0.png",
+      "assets/sprites/buildings/reinforcedWall-8-1.png",
+      "assets/sprites/buildings/reinforcedWall-8-2.png",
+      "assets/sprites/buildings/reinforcedWall-8-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-8-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-8-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 8",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-9": {
+    "key": "buildings/reinforcedWall-9",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-9-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-9-0.png",
+      "assets/sprites/buildings/reinforcedWall-9-1.png",
+      "assets/sprites/buildings/reinforcedWall-9-2.png",
+      "assets/sprites/buildings/reinforcedWall-9-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-9-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-9-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 9",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-10": {
+    "key": "buildings/reinforcedWall-10",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-10-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-10-0.png",
+      "assets/sprites/buildings/reinforcedWall-10-1.png",
+      "assets/sprites/buildings/reinforcedWall-10-2.png",
+      "assets/sprites/buildings/reinforcedWall-10-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-10-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-10-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 10",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-11": {
+    "key": "buildings/reinforcedWall-11",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-11-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-11-0.png",
+      "assets/sprites/buildings/reinforcedWall-11-1.png",
+      "assets/sprites/buildings/reinforcedWall-11-2.png",
+      "assets/sprites/buildings/reinforcedWall-11-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-11-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-11-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 11",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-12": {
+    "key": "buildings/reinforcedWall-12",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-12-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-12-0.png",
+      "assets/sprites/buildings/reinforcedWall-12-1.png",
+      "assets/sprites/buildings/reinforcedWall-12-2.png",
+      "assets/sprites/buildings/reinforcedWall-12-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-12-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-12-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 12",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-13": {
+    "key": "buildings/reinforcedWall-13",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-13-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-13-0.png",
+      "assets/sprites/buildings/reinforcedWall-13-1.png",
+      "assets/sprites/buildings/reinforcedWall-13-2.png",
+      "assets/sprites/buildings/reinforcedWall-13-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-13-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-13-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 13",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-14": {
+    "key": "buildings/reinforcedWall-14",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-14-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-14-0.png",
+      "assets/sprites/buildings/reinforcedWall-14-1.png",
+      "assets/sprites/buildings/reinforcedWall-14-2.png",
+      "assets/sprites/buildings/reinforcedWall-14-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-14-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-14-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 14",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "buildings/reinforcedWall-15": {
+    "key": "buildings/reinforcedWall-15",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/reinforcedWall-15-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/reinforcedWall-15-0.png",
+      "assets/sprites/buildings/reinforcedWall-15-1.png",
+      "assets/sprites/buildings/reinforcedWall-15-2.png",
+      "assets/sprites/buildings/reinforcedWall-15-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/reinforcedWall-15-base.png",
+      "mask": "assets/sprites/buildings/reinforcedWall-15-mask.png",
+      "region": "corner flag",
+      "mode": "source-atop",
+      "registration": "Registered centered base and coverage; 256px canvas",
+      "coverageSource": "Resized registered source coverage"
+    },
+    "recipe": "normalized-building-v5",
+    "note": "Existing N1/E2/S4/W8 connection mask 15",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.48,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.39,
+          0.48,
+          0.22,
+          0.52
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0,
+          0.42,
+          0.52,
+          0.23
+        ],
+        "dye": "base",
+        "stretch": true
+      },
+      {
+        "sheet": "buildings",
+        "index": 17,
+        "box": [
+          0.05,
+          0.2,
+          0.9,
+          0.65
+        ],
+        "dye": "base"
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.33,
+          0.47,
+          0.4,
+          0.34
+        ]
+      },
+      {
+        "sheet": "resources",
+        "index": 4,
+        "box": [
+          0.35000000000000003,
+          0.6,
+          0.36000000000000004,
+          0.31000000000000005
+        ]
+      }
+    ]
+  },
+  "units/sentinel": {
+    "key": "units/sentinel",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/units/sentinel-neutral.png",
+    "owners": [
+      "assets/sprites/units/sentinel-0.png",
+      "assets/sprites/units/sentinel-1.png",
+      "assets/sprites/units/sentinel-2.png",
+      "assets/sprites/units/sentinel-3.png"
+    ],
+    "recipe": "direct",
+    "note": "",
+    "layers": [
+      {
+        "sheet": "units",
+        "index": 11,
+        "box": [
+          0.06,
+          0.02,
+          0.88,
+          0.86
+        ],
+        "dye": "blue"
+      }
+    ]
+  },
+  "units/transport": {
+    "key": "units/transport",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/units/transport-neutral.png",
+    "owners": [
+      "assets/sprites/units/transport-0.png",
+      "assets/sprites/units/transport-1.png",
+      "assets/sprites/units/transport-2.png",
+      "assets/sprites/units/transport-3.png"
+    ],
+    "recipe": "supplied-open-wooden-cart",
+    "note": "Cargo wagon uses supplied crate store over cannon wheel/frame crop; no combat barrel.",
+    "layers": [
+      {
+        "sheet": "units",
+        "index": 3,
+        "box": [
+          0.04,
+          0.55,
+          0.92,
+          0.35
+        ],
+        "part": [
+          0,
+          0.54,
+          1,
+          0.46
+        ]
+      },
+      {
+        "sheet": "buildings",
+        "index": 8,
+        "box": [
+          0.12,
+          0.06,
+          0.76,
+          0.61
+        ],
+        "dye": "cloth"
+      },
+      {
+        "sheet": "actions",
+        "index": 14,
+        "box": [
+          0.64,
+          0.04,
+          0.16,
+          0.28
+        ],
+        "dye": "cloth"
+      }
+    ],
+    "sourcePNG": "art/building-sizing/ground-transport.png",
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    }
+  },
+  "units/sentinel-east": {
+    "key": "units/sentinel-east",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/units/sentinel-east-neutral.png",
+    "owners": [
+      "assets/sprites/units/sentinel-east-0.png",
+      "assets/sprites/units/sentinel-east-1.png",
+      "assets/sprites/units/sentinel-east-2.png",
+      "assets/sprites/units/sentinel-east-3.png"
+    ],
+    "recipe": "directional-composite",
+    "note": "Only extracted weapon rotates; operator and tripod remain upright.",
+    "layers": [
+      {
+        "sheet": "units",
+        "index": 11,
+        "box": [
+          0.06,
+          0.29,
+          0.88,
+          0.6
+        ],
+        "dye": "blue",
+        "part": [
+          0,
+          0.32,
+          1,
+          0.68
+        ]
+      },
+      {
+        "sheet": "units",
+        "index": 11,
+        "box": [
+          0.06,
+          0.06,
+          0.45,
+          0.56
+        ],
+        "dye": "blue",
+        "part": [
+          0,
+          0,
+          0.51,
+          0.64
+        ]
+      },
+      {
+        "sheet": "units",
+        "index": 3,
+        "box": [
+          0.38,
+          0.05,
+          0.56,
+          0.45
+        ],
+        "part": [
+          0.11,
+          0,
+          0.88,
+          0.43
+        ],
+        "turn": 0
+      }
+    ]
+  },
+  "units/sentinel-south": {
+    "key": "units/sentinel-south",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/units/sentinel-south-neutral.png",
+    "owners": [
+      "assets/sprites/units/sentinel-south-0.png",
+      "assets/sprites/units/sentinel-south-1.png",
+      "assets/sprites/units/sentinel-south-2.png",
+      "assets/sprites/units/sentinel-south-3.png"
+    ],
+    "recipe": "directional-composite",
+    "note": "Only extracted weapon rotates; operator and tripod remain upright.",
+    "layers": [
+      {
+        "sheet": "units",
+        "index": 11,
+        "box": [
+          0.06,
+          0.29,
+          0.88,
+          0.6
+        ],
+        "dye": "blue",
+        "part": [
+          0,
+          0.32,
+          1,
+          0.68
+        ]
+      },
+      {
+        "sheet": "units",
+        "index": 11,
+        "box": [
+          0.06,
+          0.06,
+          0.45,
+          0.56
+        ],
+        "dye": "blue",
+        "part": [
+          0,
+          0,
+          0.51,
+          0.64
+        ]
+      },
+      {
+        "sheet": "units",
+        "index": 3,
+        "box": [
+          0.38,
+          0.05,
+          0.56,
+          0.45
+        ],
+        "part": [
+          0.11,
+          0,
+          0.88,
+          0.43
+        ],
+        "turn": 1
+      }
+    ]
+  },
+  "units/sentinel-west": {
+    "key": "units/sentinel-west",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/units/sentinel-west-neutral.png",
+    "owners": [
+      "assets/sprites/units/sentinel-west-0.png",
+      "assets/sprites/units/sentinel-west-1.png",
+      "assets/sprites/units/sentinel-west-2.png",
+      "assets/sprites/units/sentinel-west-3.png"
+    ],
+    "recipe": "directional-composite",
+    "note": "Only extracted weapon rotates; operator and tripod remain upright.",
+    "layers": [
+      {
+        "sheet": "units",
+        "index": 11,
+        "box": [
+          0.06,
+          0.29,
+          0.88,
+          0.6
+        ],
+        "dye": "blue",
+        "part": [
+          0,
+          0.32,
+          1,
+          0.68
+        ]
+      },
+      {
+        "sheet": "units",
+        "index": 11,
+        "box": [
+          0.06,
+          0.06,
+          0.45,
+          0.56
+        ],
+        "dye": "blue",
+        "part": [
+          0,
+          0,
+          0.51,
+          0.64
+        ]
+      },
+      {
+        "sheet": "units",
+        "index": 3,
+        "box": [
+          0.38,
+          0.05,
+          0.56,
+          0.45
+        ],
+        "part": [
+          0.11,
+          0,
+          0.88,
+          0.43
+        ],
+        "turn": 2
+      }
+    ]
+  },
+  "units/sentinel-north": {
+    "key": "units/sentinel-north",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/units/sentinel-north-neutral.png",
+    "owners": [
+      "assets/sprites/units/sentinel-north-0.png",
+      "assets/sprites/units/sentinel-north-1.png",
+      "assets/sprites/units/sentinel-north-2.png",
+      "assets/sprites/units/sentinel-north-3.png"
+    ],
+    "recipe": "directional-composite",
+    "note": "Only extracted weapon rotates; operator and tripod remain upright.",
+    "layers": [
+      {
+        "sheet": "units",
+        "index": 11,
+        "box": [
+          0.06,
+          0.29,
+          0.88,
+          0.6
+        ],
+        "dye": "blue",
+        "part": [
+          0,
+          0.32,
+          1,
+          0.68
+        ]
+      },
+      {
+        "sheet": "units",
+        "index": 11,
+        "box": [
+          0.06,
+          0.06,
+          0.45,
+          0.56
+        ],
+        "dye": "blue",
+        "part": [
+          0,
+          0,
+          0.51,
+          0.64
+        ]
+      },
+      {
+        "sheet": "units",
+        "index": 3,
+        "box": [
+          0.38,
+          0.05,
+          0.56,
+          0.45
+        ],
+        "part": [
+          0.11,
+          0,
+          0.88,
+          0.43
+        ],
+        "turn": 3
+      }
+    ]
+  },
+  "buildings/builders": {
+    "key": "buildings/builders",
+    "faction": true,
+    "surface": "transparent",
+    "neutral": "assets/sprites/buildings/builders-neutral.png",
+    "owners": [
+      "assets/sprites/buildings/builders-0.png",
+      "assets/sprites/buildings/builders-1.png",
+      "assets/sprites/buildings/builders-2.png",
+      "assets/sprites/buildings/builders-3.png"
+    ],
+    "paint": {
+      "base": "assets/sprites/buildings/builders-base.png",
+      "mask": "assets/sprites/buildings/builders-mask.png",
+      "mode": "source-atop",
+      "region": "inset roof panel only; no flag",
+      "registration": "256px base and explicit roof coverage"
+    },
+    "render": {
+      "scale": 1,
+      "baseline": 0.5,
+      "sourceBaseline": 0.5
+    },
+    "recipe": "native-builders-guild",
+    "note": "Distinct hammer-and-planks timber guild; no luxury cloth or chest.",
+    "sourcePNG": "assets/art/buildings/builders.svg",
+    "layers": [
+      {
+        "sheet": "buildings",
+        "index": 35,
+        "box": [
+          0.15625,
+          0.1875,
+          0.6875,
+          0.703125
+        ],
+        "provenance": "Timber workshop style reference only; editable builders.svg is canonical."
+      }
+    ]
+  }
+}

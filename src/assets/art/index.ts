@@ -1,7 +1,7 @@
 import {catalog} from './catalog.js';
 import {resolvePalette} from './palette.js';
 function spriteURL(entry:{sprite?:{neutral:string;owners:string[]}},owner?:number){return entry.sprite?(owner===undefined?entry.sprite.neutral:entry.sprite.owners[owner]||entry.sprite.neutral):undefined}
-const artAliases:Record<string,string>={'resources/explosives':'resources/munitions','buildings/builders':'buildings/luxury'};
+const artAliases:Record<string,string>={'resources/explosives':'resources/munitions'};
 const resolveKey=(key:string)=>artAliases[key]||key;
 const resolved=new Map<string,string>(),images=new Map<string,HTMLImageElement>();
 const listeners=new Set<()=>void>();let scheduled=false;

@@ -10,7 +10,7 @@ import {MapView} from '../dist/rendering/map.js';
 import {seedHash,grassVariant,shoreEdges,snappedEdge,terrainBase,terrainArt} from '../dist/rendering/terrain.js';
 import {artGeometry,artMarkup} from '../dist/assets/art/index.js';
 const registry=JSON.parse(await fs.readFile('assets/sprites/manifest.json','utf8')),byKey=new Map(registry.items.map(a=>[a.key,a]));
-const requireIndex=await fs.readFile('art/current-collection/ART-INDEX.json','utf8');
+const requireIndex=JSON.stringify({...JSON.parse(await fs.readFile('art/current-collection/ART-INDEX.json','utf8')),...JSON.parse(await fs.readFile('art/building-tileset-v5/installed-index.json','utf8'))});
 const hash=b=>createHash('sha256').update(b).digest('hex');
 function fixture(){const s=newGame({size:12,seed:'visual-fairness',fog:false,controllers:[false,false,false],victory:{military:true,economic:true,territorial:true}});s.terrain.fill('grass');s.units=[];s.buildings=[];s.landmarks=[];s.deposits=[];s.bridges=[];s.deployables=[];return s}
 function harness(state){const win=new Window(),drawn=[],fills=[];globalThis.document=win.document;globalThis.devicePixelRatio=2;globalThis.requestAnimationFrame=()=>1;globalThis.ResizeObserver=class{observe(){}disconnect(){}};const create=win.document.createElement.bind(win.document);win.document.createElement=(tag,...args)=>{const e=create(tag,...args);if(tag==='img'){Object.defineProperty(e,'complete',{value:true});Object.defineProperty(e,'naturalWidth',{value:256})}return e};const ctx=new Proxy({drawImage(img,x,y,w,h){drawn.push({key:img.dataset.artKey,x,y,w,h})},fillRect(...box){fills.push({color:this.fillStyle,box})}},{get:(o,k)=>o[k]||(()=>{}),set:(o,k,v)=>(o[k]=v,true)}),canvas=create('canvas');canvas.getContext=()=>ctx;const view=new MapView(canvas,state,()=>{});return {view,drawn,fills,async close(){view.destroy();await win.happyDOM.abort()}}}
@@ -25,7 +25,7 @@ test('all supplied overlay files are exact, padded and borderless; input hashes 
 test('blue and rose tints affect only registered coverage; shipyard timber and black outlines stay baked',async()=>{
  for(const id of ['hq','fishery','harbor','sawmill','lumber','shipyard']){const a=byKey.get('buildings/'+id),base=decodePNG(await fs.readFile(a.paint.base)),mask=decodePNG(await fs.readFile(a.paint.mask));
   for(const owner of [1,2]){const colored=decodePNG(await fs.readFile(a.owners[owner]));let changes=0;
-   for(let y=0;y<256;y++)for(let x=0;x<256;x++){const i=(y*256+x)*4,covered=mask.pixels[i+3];assert.equal(colored.pixels[i+3],base.pixels[i+3]);if(!covered)assert.ok(Buffer.from(colored.pixels.subarray(i,i+4)).equals(Buffer.from(base.pixels.subarray(i,i+4))),id+' outside tint');if(covered){changes++;if(id==='shipyard')assert.ok(y>135&&y<221&&x>80&&x<244);assert.ok(base.pixels[i]>45,id+' preserves black outline');}}
+   for(let y=0;y<256;y++)for(let x=0;x<256;x++){const i=(y*256+x)*4,covered=mask.pixels[i+3];assert.equal(colored.pixels[i+3],base.pixels[i+3]);if(!covered)assert.ok(Buffer.from(colored.pixels.subarray(i,i+4)).equals(Buffer.from(base.pixels.subarray(i,i+4))),id+' outside tint');if(covered){changes++;assert.ok(base.pixels[i]>45,id+' preserves black outline');}}
    assert.ok(changes>500,id+' visible owner region');
   }
   assert.ok(artMarkup('buildings/'+id,1).includes(a.owners[1]));

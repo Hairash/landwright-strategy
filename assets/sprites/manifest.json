@@ -327,7 +327,7 @@
         "assets/sprites/units/transport-2.png",
         "assets/sprites/units/transport-3.png"
       ],
-      "recipe": "composite",
+      "recipe": "supplied-open-wooden-cart",
       "note": "Cargo wagon uses supplied crate store over cannon wheel/frame crop; no combat barrel.",
       "layers": [
         {
@@ -368,7 +368,13 @@
           ],
           "dye": "cloth"
         }
-      ]
+      ],
+      "sourcePNG": "art/building-sizing/ground-transport.png",
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "units/sentinel-east",
@@ -1135,11 +1141,11 @@
         "base": "assets/sprites/buildings/hq-base.png",
         "mask": "assets/sprites/buildings/hq-mask.png",
         "region": "supplied flag coverage only",
-        "coverageSource": "art/visual-fixes/masks/headquarters.png",
-        "registration": "full 256 x 256 source, no trimming",
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage",
         "mode": "source-atop"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "supplied flag coverage only",
       "layers": [
         {
@@ -1156,9 +1162,9 @@
       ],
       "sourcePNG": "art/visual-fixes/sprites/buildings/headquarters.png",
       "render": {
-        "scale": 0.94,
-        "baseline": 0.88,
-        "sourceBaseline": 0.96875
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1176,11 +1182,11 @@
         "base": "assets/sprites/buildings/lumber-base.png",
         "mask": "assets/sprites/buildings/lumber-mask.png",
         "region": "gray roof only",
-        "coverageSource": "spatial neutral-material region in integrate-visual-fixes.py",
-        "registration": "full 256 x 256 source, no trimming",
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour",
+        "registration": "Centered 256px canvas; shared base and mask registration",
         "mode": "source-atop"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v3",
       "note": "gray roof only",
       "layers": [
         {
@@ -1197,9 +1203,9 @@
       ],
       "sourcePNG": "art/visual-fixes/sprites/buildings/sawmill.png",
       "render": {
-        "scale": 0.68,
-        "baseline": 0.88,
-        "sourceBaseline": 0.96484375
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1216,12 +1222,12 @@
       "paint": {
         "base": "assets/sprites/buildings/farm-base.png",
         "mask": "assets/sprites/buildings/farm-mask.png",
-        "region": "gray shed roof only; plow metal stays neutral",
+        "region": "gray roof only",
         "mode": "source-atop",
-        "coverageSource": "explicit roof region in scripts/integrate-farm-images.py",
-        "registration": "source crop [235,565,1072,1102], proportional fit, shared base/mask registration"
+        "coverageSource": "Explicit tinted roof",
+        "registration": "Registered centered base and coverage; 256px canvas"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v5",
       "note": "Supplied shed and plow; gray roof is the owner region",
       "layers": [
         {
@@ -1246,12 +1252,16 @@
           ]
         }
       ],
-      "sourcePNG": "art/farm-update/farm.png",
+      "sourcePNG": "art/building-sizing/simple-buildings.png",
       "render": {
-        "scale": 0.82,
-        "baseline": 0.88,
-        "sourceBaseline": 0.96484375
-      }
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      },
+      "sourceCell": [
+        1,
+        1
+      ]
     },
     {
       "key": "buildings/mine",
@@ -1267,9 +1277,12 @@
       "paint": {
         "base": "assets/sprites/buildings/mine-base.png",
         "mask": "assets/sprites/buildings/mine-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "256px base and registered coverage",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v4",
       "note": "",
       "layers": [
         {
@@ -1283,7 +1296,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/fishery",
@@ -1300,11 +1318,11 @@
         "base": "assets/sprites/buildings/fishery-base.png",
         "mask": "assets/sprites/buildings/fishery-mask.png",
         "region": "roof fill",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration",
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage",
         "mode": "source-atop"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1331,9 +1349,9 @@
       ],
       "sourcePNG": "art/current-collection/industry.png",
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       },
       "sourceCell": [
         3,
@@ -1356,10 +1374,10 @@
         "mask": "assets/sprites/buildings/weaver-mask.png",
         "region": "roof fill",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1380,9 +1398,9 @@
         2
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1400,11 +1418,11 @@
         "base": "assets/sprites/buildings/sawmill-base.png",
         "mask": "assets/sprites/buildings/sawmill-mask.png",
         "region": "roof fill",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration",
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage",
         "mode": "source-atop"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1431,9 +1449,9 @@
       ],
       "sourcePNG": "art/current-collection/workshops.png",
       "render": {
-        "scale": 0.68,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       },
       "sourceCell": [
         1,
@@ -1454,9 +1472,12 @@
       "paint": {
         "base": "assets/sprites/buildings/watermill-base.png",
         "mask": "assets/sprites/buildings/watermill-mask.png",
-        "region": "roof/awning/tent"
+        "region": "roof/awning/tent",
+        "mode": "source-atop",
+        "registration": "Centered 256px canvas; shared base and mask registration",
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v3",
       "note": "",
       "layers": [
         {
@@ -1470,7 +1491,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/masonry",
@@ -1488,10 +1514,10 @@
         "mask": "assets/sprites/buildings/masonry-mask.png",
         "region": "roof fill",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1512,9 +1538,9 @@
         3
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1531,9 +1557,12 @@
       "paint": {
         "base": "assets/sprites/buildings/smelter-base.png",
         "mask": "assets/sprites/buildings/smelter-mask.png",
-        "region": "roof/awning/tent"
+        "region": "roof/awning/tent",
+        "mode": "source-atop",
+        "registration": "Centered 256px canvas; shared base and mask registration",
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v3",
       "note": "",
       "layers": [
         {
@@ -1547,7 +1576,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/toolmaker",
@@ -1565,10 +1599,10 @@
         "mask": "assets/sprites/buildings/toolmaker-mask.png",
         "region": "roof fill",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1589,9 +1623,9 @@
         1
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1610,10 +1644,10 @@
         "mask": "assets/sprites/buildings/armory-mask.png",
         "region": "roof fill",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1634,9 +1668,9 @@
         2
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1653,12 +1687,12 @@
       "paint": {
         "base": "assets/sprites/buildings/agriculture-base.png",
         "mask": "assets/sprites/buildings/agriculture-mask.png",
-        "region": "granary roof",
+        "region": "gray roof only",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Explicit tinted roof",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1673,15 +1707,15 @@
           "dye": "base"
         }
       ],
-      "sourcePNG": "art/current-collection/agriculture.png",
+      "sourcePNG": "art/building-sizing/simple-buildings.png",
       "sourceCell": [
         1,
-        1
+        2
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1700,10 +1734,10 @@
         "mask": "assets/sprites/buildings/engineering-mask.png",
         "region": "roof fill",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1724,9 +1758,9 @@
         3
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1743,12 +1777,12 @@
       "paint": {
         "base": "assets/sprites/buildings/training-base.png",
         "mask": "assets/sprites/buildings/training-mask.png",
-        "region": "practice shelter roof",
+        "region": "gray roof only",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Explicit tinted roof",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1763,15 +1797,15 @@
           "dye": "roof"
         }
       ],
-      "sourcePNG": "art/current-collection/workshops.png",
+      "sourcePNG": "art/building-sizing/simple-buildings.png",
       "sourceCell": [
-        3,
-        1
+        1,
+        3
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1790,10 +1824,10 @@
         "mask": "assets/sprites/buildings/explorers-mask.png",
         "region": "front gable fascia",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1814,9 +1848,9 @@
         2
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1835,10 +1869,10 @@
         "mask": "assets/sprites/buildings/merchants-mask.png",
         "region": "front gable fascia",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1859,9 +1893,9 @@
         1
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1878,9 +1912,12 @@
       "paint": {
         "base": "assets/sprites/buildings/market-base.png",
         "mask": "assets/sprites/buildings/market-mask.png",
-        "region": "roof/awning/tent"
+        "region": "roof/awning/tent",
+        "mode": "source-atop",
+        "registration": "Centered 256px canvas; shared base and mask registration",
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v3",
       "note": "",
       "layers": [
         {
@@ -1894,7 +1931,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/barracks",
@@ -1910,12 +1952,12 @@
       "paint": {
         "base": "assets/sprites/buildings/barracks-base.png",
         "mask": "assets/sprites/buildings/barracks-mask.png",
-        "region": "roof fill",
+        "region": "gray roof only",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Explicit tinted roof",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -1930,15 +1972,15 @@
           "dye": "roof"
         }
       ],
-      "sourcePNG": "art/current-collection/industry.png",
+      "sourcePNG": "art/building-sizing/simple-buildings.png",
       "sourceCell": [
-        1,
-        3
+        2,
+        1
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -1955,9 +1997,12 @@
       "paint": {
         "base": "assets/sprites/buildings/workshop-base.png",
         "mask": "assets/sprites/buildings/workshop-mask.png",
-        "region": "roof/awning/tent"
+        "region": "roof/awning/tent",
+        "mode": "source-atop",
+        "registration": "Centered 256px canvas; shared base and mask registration",
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v3",
       "note": "",
       "layers": [
         {
@@ -1971,7 +2016,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/watchtower",
@@ -1987,9 +2037,12 @@
       "paint": {
         "base": "assets/sprites/buildings/watchtower-base.png",
         "mask": "assets/sprites/buildings/watchtower-mask.png",
-        "region": "roof/awning/tent"
+        "region": "roof/awning/tent",
+        "mode": "source-atop",
+        "registration": "Centered 256px canvas; shared base and mask registration",
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v3",
       "note": "",
       "layers": [
         {
@@ -2003,7 +2056,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/fort",
@@ -2019,9 +2077,12 @@
       "paint": {
         "base": "assets/sprites/buildings/fort-base.png",
         "mask": "assets/sprites/buildings/fort-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "256px base and registered coverage",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v4",
       "note": "",
       "layers": [
         {
@@ -2035,7 +2096,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/shipyard",
@@ -2052,11 +2118,11 @@
         "base": "assets/sprites/buildings/shipyard-base.png",
         "mask": "assets/sprites/buildings/shipyard-mask.png",
         "region": "gray boat only; crane and supports preserved",
-        "coverageSource": "spatial neutral-material region in integrate-visual-fixes.py",
-        "registration": "full 256 x 256 source, no trimming",
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour",
+        "registration": "Centered 256px canvas; shared base and mask registration",
         "mode": "source-atop"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v3",
       "note": "gray boat only; crane and supports preserved",
       "layers": [
         {
@@ -2073,9 +2139,9 @@
       ],
       "sourcePNG": "art/visual-fixes/sprites/buildings/shipyard.png",
       "render": {
-        "scale": 0.9,
-        "baseline": 0.88,
-        "sourceBaseline": 0.96484375
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -2092,9 +2158,12 @@
       "paint": {
         "base": "assets/sprites/buildings/lighthouse-base.png",
         "mask": "assets/sprites/buildings/lighthouse-mask.png",
-        "region": "roof/awning/tent"
+        "region": "roof/awning/tent",
+        "mode": "source-atop",
+        "registration": "256px base and registered coverage",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v4",
       "note": "",
       "layers": [
         {
@@ -2108,7 +2177,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/monument",
@@ -2124,9 +2198,12 @@
       "paint": {
         "base": "assets/sprites/buildings/monument-base.png",
         "mask": "assets/sprites/buildings/monument-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "256px base and registered coverage",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v4",
       "note": "",
       "layers": [
         {
@@ -2140,7 +2217,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/crystalMine",
@@ -2203,10 +2285,10 @@
         "mask": "assets/sprites/buildings/oilWell-mask.png",
         "region": "gray pump platform plate",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -2227,9 +2309,9 @@
         1
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -2336,12 +2418,12 @@
       "paint": {
         "base": "assets/sprites/buildings/herbGarden-base.png",
         "mask": "assets/sprites/buildings/herbGarden-mask.png",
-        "region": "gray planter front board",
+        "region": "gray roof only",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Explicit tinted roof",
+        "registration": "Registered centered base and coverage; 256px canvas"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v5",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -2356,15 +2438,15 @@
           "dye": "base"
         }
       ],
-      "sourcePNG": "art/current-collection/ownership-revisions.png",
+      "sourcePNG": "art/building-sizing/simple-buildings.png",
       "sourceCell": [
         2,
-        2
+        3
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -2428,10 +2510,10 @@
         "mask": "assets/sprites/buildings/precision-mask.png",
         "region": "workshop canopy",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -2452,9 +2534,9 @@
         3
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -2473,10 +2555,10 @@
         "mask": "assets/sprites/buildings/refinery-mask.png",
         "region": "furnace roof",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Resized registered source coverage",
+        "registration": "256px base and registered coverage"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v4",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -2497,9 +2579,9 @@
         2
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -2606,9 +2688,12 @@
       "paint": {
         "base": "assets/sprites/buildings/apothecaryGuild-base.png",
         "mask": "assets/sprites/buildings/apothecaryGuild-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v5",
       "note": "",
       "layers": [
         {
@@ -2622,7 +2707,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/jeweler",
@@ -2685,10 +2775,10 @@
         "mask": "assets/sprites/buildings/fortification-mask.png",
         "region": "roof fill",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour",
+        "registration": "Centered 256px canvas; shared base and mask registration"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v3",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -2709,9 +2799,9 @@
         1
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -2730,10 +2820,10 @@
         "mask": "assets/sprites/buildings/exchange-mask.png",
         "region": "gable fascia",
         "mode": "source-atop",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration"
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour",
+        "registration": "Registered centered base and coverage; 256px canvas"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v5",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -2754,9 +2844,9 @@
         1
       ],
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       }
     },
     {
@@ -2774,11 +2864,11 @@
         "base": "assets/sprites/buildings/harbor-base.png",
         "mask": "assets/sprites/buildings/harbor-mask.png",
         "region": "roof fill",
-        "coverageSource": "registered spatial coverage, Landwright current collection",
-        "registration": "256px base/mask registration",
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour",
+        "registration": "Centered 256px canvas; shared base and mask registration",
         "mode": "source-atop"
       },
-      "recipe": "registered-visual-fix-mask",
+      "recipe": "normalized-building-v3",
       "note": "Landwright current collection",
       "layers": [
         {
@@ -2795,9 +2885,9 @@
       ],
       "sourcePNG": "art/current-collection/extractors.png",
       "render": {
-        "scale": 0.78,
-        "baseline": 0.88,
-        "sourceBaseline": 0.95703125
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
       },
       "sourceCell": [
         2,
@@ -2818,9 +2908,12 @@
       "paint": {
         "base": "assets/sprites/buildings/ballista-base.png",
         "mask": "assets/sprites/buildings/ballista-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Centered 256px canvas; shared base and mask registration",
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v6",
       "note": "",
       "layers": [
         {
@@ -2834,7 +2927,12 @@
           ],
           "dye": "roof"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/hospital",
@@ -2850,9 +2948,12 @@
       "paint": {
         "base": "assets/sprites/buildings/hospital-base.png",
         "mask": "assets/sprites/buildings/hospital-mask.png",
-        "region": "roof/awning/tent"
+        "region": "roof/awning/tent",
+        "mode": "source-atop",
+        "registration": "Centered 256px canvas; shared base and mask registration",
+        "coverageSource": "Registered original coverage transformed with the artwork and clipped to the new contour"
       },
-      "recipe": "artist-masked-direct",
+      "recipe": "normalized-building-v3",
       "note": "",
       "layers": [
         {
@@ -2866,7 +2967,12 @@
           ],
           "dye": "base"
         }
-      ]
+      ],
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      }
     },
     {
       "key": "buildings/wall",
@@ -2882,9 +2988,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-base.png",
         "mask": "assets/sprites/buildings/wall-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 0",
       "layers": [
         {
@@ -2914,9 +3023,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-1-base.png",
         "mask": "assets/sprites/buildings/wall-1-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 1",
       "layers": [
         {
@@ -2958,9 +3070,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-2-base.png",
         "mask": "assets/sprites/buildings/wall-2-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 2",
       "layers": [
         {
@@ -3002,9 +3117,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-3-base.png",
         "mask": "assets/sprites/buildings/wall-3-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 3",
       "layers": [
         {
@@ -3058,9 +3176,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-4-base.png",
         "mask": "assets/sprites/buildings/wall-4-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 4",
       "layers": [
         {
@@ -3102,9 +3223,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-5-base.png",
         "mask": "assets/sprites/buildings/wall-5-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 5",
       "layers": [
         {
@@ -3158,9 +3282,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-6-base.png",
         "mask": "assets/sprites/buildings/wall-6-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 6",
       "layers": [
         {
@@ -3214,9 +3341,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-7-base.png",
         "mask": "assets/sprites/buildings/wall-7-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 7",
       "layers": [
         {
@@ -3282,9 +3412,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-8-base.png",
         "mask": "assets/sprites/buildings/wall-8-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 8",
       "layers": [
         {
@@ -3326,9 +3459,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-9-base.png",
         "mask": "assets/sprites/buildings/wall-9-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 9",
       "layers": [
         {
@@ -3382,9 +3518,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-10-base.png",
         "mask": "assets/sprites/buildings/wall-10-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 10",
       "layers": [
         {
@@ -3438,9 +3577,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-11-base.png",
         "mask": "assets/sprites/buildings/wall-11-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 11",
       "layers": [
         {
@@ -3506,9 +3648,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-12-base.png",
         "mask": "assets/sprites/buildings/wall-12-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 12",
       "layers": [
         {
@@ -3562,9 +3707,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-13-base.png",
         "mask": "assets/sprites/buildings/wall-13-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 13",
       "layers": [
         {
@@ -3630,9 +3778,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-14-base.png",
         "mask": "assets/sprites/buildings/wall-14-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 14",
       "layers": [
         {
@@ -3698,9 +3849,12 @@
       "paint": {
         "base": "assets/sprites/buildings/wall-15-base.png",
         "mask": "assets/sprites/buildings/wall-15-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 15",
       "layers": [
         {
@@ -3778,9 +3932,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-base.png",
         "mask": "assets/sprites/buildings/stonewall-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 0",
       "layers": [
         {
@@ -3810,9 +3967,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-1-base.png",
         "mask": "assets/sprites/buildings/stonewall-1-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 1",
       "layers": [
         {
@@ -3854,9 +4014,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-2-base.png",
         "mask": "assets/sprites/buildings/stonewall-2-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 2",
       "layers": [
         {
@@ -3898,9 +4061,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-3-base.png",
         "mask": "assets/sprites/buildings/stonewall-3-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 3",
       "layers": [
         {
@@ -3954,9 +4120,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-4-base.png",
         "mask": "assets/sprites/buildings/stonewall-4-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 4",
       "layers": [
         {
@@ -3998,9 +4167,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-5-base.png",
         "mask": "assets/sprites/buildings/stonewall-5-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 5",
       "layers": [
         {
@@ -4054,9 +4226,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-6-base.png",
         "mask": "assets/sprites/buildings/stonewall-6-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 6",
       "layers": [
         {
@@ -4110,9 +4285,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-7-base.png",
         "mask": "assets/sprites/buildings/stonewall-7-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 7",
       "layers": [
         {
@@ -4178,9 +4356,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-8-base.png",
         "mask": "assets/sprites/buildings/stonewall-8-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 8",
       "layers": [
         {
@@ -4222,9 +4403,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-9-base.png",
         "mask": "assets/sprites/buildings/stonewall-9-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 9",
       "layers": [
         {
@@ -4278,9 +4462,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-10-base.png",
         "mask": "assets/sprites/buildings/stonewall-10-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 10",
       "layers": [
         {
@@ -4334,9 +4521,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-11-base.png",
         "mask": "assets/sprites/buildings/stonewall-11-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 11",
       "layers": [
         {
@@ -4402,9 +4592,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-12-base.png",
         "mask": "assets/sprites/buildings/stonewall-12-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 12",
       "layers": [
         {
@@ -4458,9 +4651,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-13-base.png",
         "mask": "assets/sprites/buildings/stonewall-13-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 13",
       "layers": [
         {
@@ -4526,9 +4722,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-14-base.png",
         "mask": "assets/sprites/buildings/stonewall-14-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 14",
       "layers": [
         {
@@ -4594,9 +4793,12 @@
       "paint": {
         "base": "assets/sprites/buildings/stonewall-15-base.png",
         "mask": "assets/sprites/buildings/stonewall-15-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 15",
       "layers": [
         {
@@ -4674,9 +4876,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 0",
       "layers": [
         {
@@ -4726,9 +4931,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-1-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-1-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 1",
       "layers": [
         {
@@ -4790,9 +4998,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-2-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-2-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 2",
       "layers": [
         {
@@ -4854,9 +5065,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-3-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-3-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 3",
       "layers": [
         {
@@ -4930,9 +5144,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-4-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-4-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 4",
       "layers": [
         {
@@ -4994,9 +5211,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-5-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-5-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 5",
       "layers": [
         {
@@ -5070,9 +5290,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-6-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-6-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 6",
       "layers": [
         {
@@ -5146,9 +5369,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-7-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-7-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 7",
       "layers": [
         {
@@ -5234,9 +5460,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-8-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-8-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 8",
       "layers": [
         {
@@ -5298,9 +5527,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-9-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-9-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 9",
       "layers": [
         {
@@ -5374,9 +5606,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-10-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-10-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 10",
       "layers": [
         {
@@ -5450,9 +5685,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-11-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-11-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 11",
       "layers": [
         {
@@ -5538,9 +5776,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-12-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-12-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 12",
       "layers": [
         {
@@ -5614,9 +5855,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-13-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-13-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 13",
       "layers": [
         {
@@ -5702,9 +5946,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-14-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-14-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 14",
       "layers": [
         {
@@ -5790,9 +6037,12 @@
       "paint": {
         "base": "assets/sprites/buildings/reinforcedWall-15-base.png",
         "mask": "assets/sprites/buildings/reinforcedWall-15-mask.png",
-        "region": "corner flag"
+        "region": "corner flag",
+        "mode": "source-atop",
+        "registration": "Registered centered base and coverage; 256px canvas",
+        "coverageSource": "Resized registered source coverage"
       },
-      "recipe": "artist-masked-connection-composite",
+      "recipe": "normalized-building-v5",
       "note": "Existing N1/E2/S4/W8 connection mask 15",
       "layers": [
         {
@@ -9623,6 +9873,132 @@
           "turn": 2
         }
       ]
+    },
+    {
+      "key": "buildings/builders",
+      "faction": true,
+      "surface": "transparent",
+      "neutral": "assets/sprites/buildings/builders-neutral.png",
+      "owners": [
+        "assets/sprites/buildings/builders-0.png",
+        "assets/sprites/buildings/builders-1.png",
+        "assets/sprites/buildings/builders-2.png",
+        "assets/sprites/buildings/builders-3.png"
+      ],
+      "paint": {
+        "base": "assets/sprites/buildings/builders-base.png",
+        "mask": "assets/sprites/buildings/builders-mask.png",
+        "mode": "source-atop",
+        "region": "inset roof panel only; no flag",
+        "registration": "256px base and explicit roof coverage"
+      },
+      "render": {
+        "scale": 1,
+        "baseline": 0.5,
+        "sourceBaseline": 0.5
+      },
+      "recipe": "native-builders-guild",
+      "note": "Distinct hammer-and-planks timber guild; no luxury cloth or chest.",
+      "sourcePNG": "assets/art/buildings/builders.svg",
+      "layers": [
+        {
+          "sheet": "buildings",
+          "index": 35,
+          "box": [
+            0.15625,
+            0.1875,
+            0.6875,
+            0.703125
+          ],
+          "provenance": "Timber workshop style reference only; editable builders.svg is canonical."
+        }
+      ]
     }
-  ]
+  ],
+  "tierByKey": {
+    "buildings/hq": "max-fit",
+    "buildings/lumber": "compact",
+    "buildings/farm": "size-revision-3",
+    "buildings/mine": "max-fit",
+    "buildings/fishery": "max-fit",
+    "buildings/weaver": "max-fit",
+    "buildings/sawmill": "max-fit",
+    "buildings/watermill": "standard",
+    "buildings/masonry": "max-fit",
+    "buildings/smelter": "standard",
+    "buildings/toolmaker": "max-fit",
+    "buildings/armory": "max-fit",
+    "buildings/agriculture": "max-fit",
+    "buildings/engineering": "max-fit",
+    "buildings/training": "max-fit",
+    "buildings/explorers": "max-fit",
+    "buildings/merchants": "max-fit",
+    "buildings/market": "standard",
+    "buildings/barracks": "max-fit",
+    "buildings/workshop": "standard",
+    "buildings/watchtower": "tall",
+    "buildings/fort": "lumber-mill",
+    "buildings/shipyard": "major",
+    "buildings/lighthouse": "max-fit",
+    "buildings/monument": "max-fit",
+    "buildings/oilWell": "max-fit",
+    "buildings/herbGarden": "max-fit",
+    "buildings/precision": "max-fit",
+    "buildings/refinery": "max-fit",
+    "buildings/apothecaryGuild": "size-revision-3",
+    "buildings/fortification": "major",
+    "buildings/exchange": "max-fit",
+    "buildings/harbor": "major",
+    "buildings/ballista": "max-fit",
+    "buildings/hospital": "standard",
+    "buildings/wall": "size-revision-3",
+    "buildings/wall-1": "size-revision-3",
+    "buildings/wall-2": "size-revision-3",
+    "buildings/wall-3": "size-revision-3",
+    "buildings/wall-4": "size-revision-3",
+    "buildings/wall-5": "size-revision-3",
+    "buildings/wall-6": "size-revision-3",
+    "buildings/wall-7": "size-revision-3",
+    "buildings/wall-8": "size-revision-3",
+    "buildings/wall-9": "size-revision-3",
+    "buildings/wall-10": "size-revision-3",
+    "buildings/wall-11": "size-revision-3",
+    "buildings/wall-12": "size-revision-3",
+    "buildings/wall-13": "size-revision-3",
+    "buildings/wall-14": "size-revision-3",
+    "buildings/wall-15": "size-revision-3",
+    "buildings/stonewall": "size-revision-3",
+    "buildings/stonewall-1": "size-revision-3",
+    "buildings/stonewall-2": "size-revision-3",
+    "buildings/stonewall-3": "size-revision-3",
+    "buildings/stonewall-4": "size-revision-3",
+    "buildings/stonewall-5": "size-revision-3",
+    "buildings/stonewall-6": "size-revision-3",
+    "buildings/stonewall-7": "size-revision-3",
+    "buildings/stonewall-8": "size-revision-3",
+    "buildings/stonewall-9": "size-revision-3",
+    "buildings/stonewall-10": "size-revision-3",
+    "buildings/stonewall-11": "size-revision-3",
+    "buildings/stonewall-12": "size-revision-3",
+    "buildings/stonewall-13": "size-revision-3",
+    "buildings/stonewall-14": "size-revision-3",
+    "buildings/stonewall-15": "size-revision-3",
+    "buildings/reinforcedWall": "size-revision-3",
+    "buildings/reinforcedWall-1": "size-revision-3",
+    "buildings/reinforcedWall-2": "size-revision-3",
+    "buildings/reinforcedWall-3": "size-revision-3",
+    "buildings/reinforcedWall-4": "size-revision-3",
+    "buildings/reinforcedWall-5": "size-revision-3",
+    "buildings/reinforcedWall-6": "size-revision-3",
+    "buildings/reinforcedWall-7": "size-revision-3",
+    "buildings/reinforcedWall-8": "size-revision-3",
+    "buildings/reinforcedWall-9": "size-revision-3",
+    "buildings/reinforcedWall-10": "size-revision-3",
+    "buildings/reinforcedWall-11": "size-revision-3",
+    "buildings/reinforcedWall-12": "size-revision-3",
+    "buildings/reinforcedWall-13": "size-revision-3",
+    "buildings/reinforcedWall-14": "size-revision-3",
+    "buildings/reinforcedWall-15": "size-revision-3",
+    "buildings/builders": "compact-native-guild"
+  }
 }
