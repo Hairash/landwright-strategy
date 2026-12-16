@@ -2,7 +2,7 @@
 
 Offline Android strategy game with a seeded square map, deterministic combat, fog, human/bot configurations, hot seat, nine short tutorials, autosave, JSON import/export and an offline PWA.
 
-Install **artifacts/verdant-frontiers.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **4.0.0 (19)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
+Install **artifacts/landwright.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **4.0.1 (20)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
 
 ## Source repository
 
@@ -37,7 +37,7 @@ python scripts/verify-apk.py
 npm run simulate
 ```
 
-The web build uses TypeScript without a bundler. Node/npm, Java, aapt, D8/R8, zipalign and apksigner are available locally. Native build defaults are in `scripts/build-android.sh`; override `VF_ANDROID_JAR`, `VF_R8_JAR` and `VF_KEYSTORE` when needed. It uses the existing Android 35 jar and R8 tool rather than downloading a desktop SDK/Gradle toolchain. `npm run dev` starts the local PWA server; `artifacts/verdant-frontiers-pwa.zip` contains the production distribution. Service-worker cache identity changes with distribution contents.
+The web build uses TypeScript without a bundler. Node/npm, Java, aapt, D8/R8, zipalign and apksigner are available locally. Native build defaults are in `scripts/build-android.sh`; override `VF_ANDROID_JAR`, `VF_R8_JAR` and `VF_KEYSTORE` when needed. It uses the existing Android 35 jar and R8 tool rather than downloading a desktop SDK/Gradle toolchain. `npm run dev` starts the local PWA server; `artifacts/landwright-pwa.zip` contains the production distribution. Service-worker cache identity changes with distribution contents.
 
 The app-specific personal debug signing key remains outside shared storage at `~/.local/share/verdant-frontiers/debug.keystore`. Keep that private key to produce compatible future updates. No signing key is included in this project delivery. `scripts/deliver.py` copies this project's sources, assets, documentation, production build and artifacts to the existing shared folder while excluding dependencies, transient native build files and credentials.
 
@@ -93,3 +93,7 @@ The supplied shed-and-plow PNG replaces the Farm building, with a registered gra
 ## 3.9.1 current art collection and Unlock Map icons
 
 The revision-2 collection replaces 29 mapped sprites and adds dedicated capability, permit, ability and trade pictures. Board ownership masks and geometry use the supplied registrations; menus and graphs resolve the same artwork by explicit category. Capture/Mountain Traversal and Barricade/Disarm are separate presentation nodes with their existing prerequisites. Gameplay and saves are unchanged. See [integration, checks and captures](docs/current-art-v2.md). Normal builds consume the supplied PNGs; historical `sprites:bake` would overwrite these revisions.
+
+## App identity
+
+The game is named **Landwright** in Android, the PWA, browser tabs and save exports. Launcher icons are generated from `assets/sprites/buildings/lighthouse-neutral.png` with `python scripts/icons.py`, including Android adaptive foreground and all launcher densities. The internal Android package, IndexedDB database, service-worker cache namespace, signing-key location and existing workspace folders retain their original identifiers for update/save compatibility.

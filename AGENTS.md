@@ -1,6 +1,6 @@
 # Repository workflow
 
-This is the existing Verdant Frontiers / Landwright Strategy Android-first game. Extend the existing project; preserve offline play, portrait orientation, save migration, and per-player saved camera views unless the user requests changes.
+This is the existing Landwright Android-first game. Extend the existing project; preserve offline play, portrait orientation, save migration, and per-player saved camera views unless the user requests changes.
 
 Repository: https://github.com/Hairash/landwright-strategy
 

@@ -30,7 +30,7 @@ No updated APK installation, interactive Android WebView session or browser scre
 
 ## Local deliverables
 
-- `artifacts/verdant-frontiers.apk`, `verdant-frontiers-pwa.zip`, `SHA256SUMS`
+- `artifacts/landwright.apk`, `landwright-pwa.zip`, `SHA256SUMS`
 - `art/gallery.html`, `art/pilot-v2/gallery.html` (silhouette toggle)
 - `artifacts/silhouette-pilot.png`, `silhouette-pilot-gate.png`
 - `artifacts/silhouette-board-proof.png`, `silhouette-full-gate.png`

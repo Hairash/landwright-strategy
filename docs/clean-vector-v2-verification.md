@@ -29,7 +29,7 @@ No updated APK installation, interactive Android WebView session or browser scre
 
 ## Delivered locally
 
-- `artifacts/verdant-frontiers.apk`, `verdant-frontiers-pwa.zip`, `SHA256SUMS`
+- `artifacts/landwright.apk`, `landwright-pwa.zip`, `SHA256SUMS`
 - `art/gallery.html`, `art/pilot-v2/gallery.html`
 - `artifacts/clean-v2-pilot.png`, `clean-v2-board-proof.png`
 - `artifacts/art-contact-sheet.png`, `clean-v2-symbol-proof.png`, `clean-v2-connections-proof.png`

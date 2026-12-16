@@ -17,7 +17,7 @@ PY
 javac -source 8 -target 8 -classpath "$platform_jar" -d native/build/classes native/src/app/verdant/frontiers/MainActivity.java
 jar cf native/build/classes.jar -C native/build/classes .
 java -cp "$r8_jar" com.android.tools.r8.D8 --lib "$platform_jar" --min-api 24 --output native/build native/build/classes.jar
-aapt package -f --min-sdk-version 24 --target-sdk-version 35 --version-code 19 --version-name 4.0.0 -M native/AndroidManifest.xml -S native/res -A native/build/assets -I "$platform_jar" -F native/build/unsigned.apk
+aapt package -f --min-sdk-version 24 --target-sdk-version 35 --version-code 20 --version-name 4.0.1 -M native/AndroidManifest.xml -S native/res -A native/build/assets -I "$platform_jar" -F native/build/unsigned.apk
 python - <<'PY'
 from zipfile import ZipFile,ZIP_DEFLATED
 from pathlib import Path
@@ -26,11 +26,11 @@ with ZipFile('native/build/unsigned.apk','a',ZIP_DEFLATED) as z:
 PY
 if [ ! -f "$key_path" ]; then
  mkdir -p "$(dirname "$key_path")"
- keytool -genkeypair -keystore "$key_path" -alias verdant -storepass android -keypass android -dname 'CN=Verdant Frontiers Personal Debug' -keyalg RSA -keysize 2048 -validity 10000
+ keytool -genkeypair -keystore "$key_path" -alias verdant -storepass android -keypass android -dname 'CN=Landwright Personal Debug' -keyalg RSA -keysize 2048 -validity 10000
  chmod 600 "$key_path"
 fi
 zipalign -f 4 native/build/unsigned.apk native/build/aligned.apk
-apksigner sign --ks "$key_path" --ks-key-alias verdant --ks-pass pass:android --key-pass pass:android --out artifacts/verdant-frontiers.apk native/build/aligned.apk
-apksigner verify --verbose artifacts/verdant-frontiers.apk
-zipalign -c 4 artifacts/verdant-frontiers.apk
-aapt dump badging artifacts/verdant-frontiers.apk
+apksigner sign --ks "$key_path" --ks-key-alias verdant --ks-pass pass:android --key-pass pass:android --out artifacts/landwright.apk native/build/aligned.apk
+apksigner verify --verbose artifacts/landwright.apk
+zipalign -c 4 artifacts/landwright.apk
+aapt dump badging artifacts/landwright.apk

@@ -2,7 +2,7 @@ from pathlib import Path
 from zipfile import ZipFile
 from hashlib import sha256
 root=Path(__file__).resolve().parents[1]
-apk=root/'artifacts/verdant-frontiers.apk'
+apk=root/'artifacts/landwright.apk'
 with ZipFile(apk) as z:
  assert 'classes.dex' in z.namelist()
  for p in (root/'dist').rglob('*'):

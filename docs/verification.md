@@ -26,7 +26,7 @@
 - Local HTTP checks returned correct status/MIME types for root HTML, UI/rules modules, PNG icon, manifest and service worker at `http://localhost:4173`.
 - Android Java compilation, D8 conversion and aapt packaging succeeded using installed local tools and Android API 35 jar. Phone reported API 37.
 - APK signature verified: **v2 and v3**, one signer. `zipalign -c 4` passed. No native libraries or ABI restrictions.
-- APK metadata checked: `app.verdant.frontiers`, version `1.0.0 (1)`, min SDK 24, target SDK 35, launcher `app.verdant.frontiers.MainActivity`, label Verdant Frontiers, legacy/adaptive icon resources present. No requested permissions.
+- APK metadata checked: `app.verdant.frontiers`, version `1.0.0 (1)`, min SDK 24, target SDK 35, launcher `app.verdant.frontiers.MainActivity`, label Landwright, legacy/adaptive icon resources present. No requested permissions.
 - Every bundled APK web asset byte-matched the current `dist/` output via `scripts/verify-apk.py`. Original icon PNG was visually inspected.
 - APK and PWA archive hashes are recorded in `artifacts/SHA256SUMS`.
 

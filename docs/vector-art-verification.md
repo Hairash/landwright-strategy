@@ -1,6 +1,6 @@
 # Vector art release verification · 2026-12-11
 
-Release: Verdant Frontiers 3.1.0, Android version code 8, package `app.verdant.frontiers`.
+Release: Landwright 3.1.0, Android version code 8, package `app.verdant.frontiers`.
 
 ## Completed
 
@@ -23,8 +23,8 @@ The updated APK was not installed or interactively exercised in Android WebView.
 
 ## Local release files
 
-- `artifacts/verdant-frontiers.apk`
-- `artifacts/verdant-frontiers-pwa.zip`
+- `artifacts/landwright.apk`
+- `artifacts/landwright-pwa.zip`
 - `artifacts/SHA256SUMS`
 - `artifacts/art-contact-sheet.png`
 - `artifacts/art-actions-proof.png`
