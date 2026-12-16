@@ -45,7 +45,7 @@ function attacks(s:State):Command[]{
  for(const u of own){
   if(u.type==='fighter')for(const e of s.units.filter(e=>e.owner!==u.owner&&e.pos&&distance(e.pos,u.pos!)===1))commands.push({type:'AttackUnit',id:u.id,target:e.id});
   if(u.type==='siege'||u.type==='fighter')for(const b of s.buildings.filter(b=>b.owner!==u.owner&&!b.remembered&&(u.type==='siege'||b.type==='wall')&&distance(b.pos,u.pos!)<=(u.type==='fighter'?1:2)))commands.push({type:'AttackBuilding',id:u.id,target:b.id});
-  if(u.type==='warship')for(const e of s.units.filter(e=>e.owner!==u.owner&&e.pos&&distance(e.pos,u.pos!)<=3))commands.push({type:'AttackArea',id:u.id,pos:e.pos!});
+  if(u.type==='warship'){const centers=new Map<string,Pos>();for(const e of s.units.filter(e=>e.owner!==u.owner&&e.pos))for(const pos of [e.pos!,...adjacent(s,e.pos!)])if(distance(pos,u.pos!)<=3&&visible(s,u.owner,pos))centers.set(key(pos),pos);for(const pos of centers.values())commands.push({type:'AttackArea',id:u.id,pos});}
   if(u.type==='sentinel'&&u.facing&&ray(s,u).target)commands.push({type:'FireSentinel',id:u.id});
  }
  // A crowded battle must not exhaust the preview budget before a clear HQ win.

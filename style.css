@@ -44,3 +44,5 @@ img.game-icon{object-fit:contain;pointer-events:none}.fulfilled{position:absolut
 .game .resources{grid-template-columns:repeat(7,minmax(0,1fr))}.game .resources>.resource:last-child{grid-column:auto}.capability small{display:block;font-size:10px}.flow-card:has(small){overflow-wrap:anywhere}
 
 .flow-card.developing{border:2px solid #a87c28;background:#f1dfaa}.flow-card.unaffordable{border-style:dashed;background:#d9d4c2}.flow-card.learned{border-color:#477b52}.flow-card.available{border-color:#82996a}
+/* Construction prerequisites and affordability have different, inspectable badges. */
+.cost-blocked{position:absolute;right:2px;top:2px;width:23px;height:23px;border-radius:4px;background:#eee0b9;border:1px solid #9a6b55;display:grid;place-items:center}.cost-blocked>.game-icon{width:20px!important;height:20px!important;margin:0!important}.cost-blocked>span{position:absolute;color:#9e332e;font:bold 29px sans-serif;line-height:23px;text-shadow:0 0 1px #fff}.actions .unaffordable{border-style:dashed}

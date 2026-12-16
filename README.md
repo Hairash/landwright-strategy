@@ -2,7 +2,7 @@
 
 Offline Android strategy game with a seeded square map, deterministic combat, fog, human/bot configurations, hot seat, nine short tutorials, autosave, JSON import/export and an offline PWA.
 
-Install **artifacts/landwright.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **4.0.2 (21)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
+Install **artifacts/landwright.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **4.0.3 (22)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
 
 ## Source repository
 
@@ -101,3 +101,5 @@ The game is named **Landwright** in Android, the PWA, browser tabs and save expo
 ## Current artwork
 
 The v5 bitmap building pack is integrated with the v4 roster, including a distinct Builders’ Guild, all wall connections, the cart and five Sentinel states. See [mapping, preservation checks and previews](docs/v5-art-integration.md). Regenerate review sheets and actual board captures with `node scripts/review-building-v5.mjs` after `npm run build`.
+
+Version 4.0.3 uses action-first cell targeting, immediate unloading/boarding and empty-cell bombardment, corrected combat undo, landmark bonuses and construction lock/cost explanations. Every owned unit can be disbanded. See [behavior and verification notes](docs/action-targeting.md).

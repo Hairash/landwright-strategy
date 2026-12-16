@@ -69,18 +69,18 @@ export const LESSONS:Lesson[]=[
  {
   title:'Fight a unit',summary:'Fighters attack units and Basic Walls.',reward:'You defeated the practice target.',
   setup:()=>{const s=board();addUnit(s,0,'fighter',p(4,4));addUnit(s,1,'worker',p(5,4));return s},
-  steps:[{title:'Preview, then attack',instruction:'Tap your fighter → red target attack.',goal:'Defeat the enemy worker with 2 damage.',select:p(4,4),target:p(5,4),button:'attack',command:s=>({type:'AttackUnit',id:unit(s,'fighter').id,target:s.units.find(u=>u.owner===1)!.id}),done:s=>!s.units.some(u=>u.owner===1)}]
+  steps:[{title:'Choose an attack',instruction:'Tap your fighter → Attack → red enemy cell.',goal:'Defeat the enemy worker with 2 damage.',select:p(4,4),target:p(5,4),button:'attack',command:s=>({type:'AttackUnit',id:unit(s,'fighter').id,target:s.units.find(u=>u.owner===1)!.id}),done:s=>!s.units.some(u=>u.owner===1)}]
  },
  {
   title:'Break a wall',summary:'Siege engines damage buildings at range 2.',reward:'One siege strike destroys a Basic Wall.',
   setup:()=>{const s=board();addUnit(s,0,'siege',p(3,4));addBuilding(s,1,'wall',p(5,4),true);return s},
-  steps:[{title:'Fire at range',instruction:'Tap the siege engine → red wall attack.',goal:'Destroy the 4-HP Basic Wall with one siege strike.',select:p(3,4),target:p(5,4),button:'attack',command:s=>({type:'AttackBuilding',id:unit(s,'siege').id,target:s.buildings.find(b=>b.owner===1&&b.type==='wall')!.id}),done:s=>!s.buildings.some(b=>b.type==='wall')}]
+  steps:[{title:'Fire at range',instruction:'Tap the siege engine → Attack → red wall cell.',goal:'Destroy the 4-HP Basic Wall with one siege strike.',select:p(3,4),target:p(5,4),button:'attack',command:s=>({type:'AttackBuilding',id:unit(s,'siege').id,target:s.buildings.find(b=>b.owner===1&&b.type==='wall')!.id}),done:s=>!s.buildings.some(b=>b.type==='wall')}]
  },
  {
   title:'Carry a passenger',summary:'Board, drive, unload.',reward:'You delivered a worker safely. It can act next turn.',
   setup:()=>{const s=board();addUnit(s,0,'worker',p(3,4));addUnit(s,0,'transport',p(4,4));return s},
   steps:[
-   {title:'All aboard',instruction:'Tap the worker → Board transport.',goal:'Load 1 passenger.',select:p(3,4),target:p(4,4),button:'board',command:s=>({type:'LoadTransport',id:unit(s,'worker').id,transport:unit(s,'transport').id}),done:s=>unit(s,'transport').passengers.length===1},
+   {title:'All aboard',instruction:'Tap the worker → Board transport → transport cell.',goal:'Load 1 passenger.',select:p(3,4),target:p(4,4),button:'board',command:s=>({type:'LoadTransport',id:unit(s,'worker').id,transport:unit(s,'transport').id}),done:s=>unit(s,'transport').passengers.length===1},
    {title:'Drive to the marker',instruction:'Tap the transport, then tap the gold ring.',goal:'Move the loaded transport two tiles.',select:p(4,4),target:p(6,4),command:s=>({type:'MoveUnit',id:unit(s,'transport').id,pos:p(6,4)}),done:s=>same(unit(s,'transport').pos!,p(6,4))},
    {title:'Deliver your worker',instruction:'Tap transport → Unload Worker → gold ring.',goal:'Unload the worker onto the marked tile.',select:p(6,4),target:p(6,5),button:'unload',command:s=>({type:'UnloadTransport',id:unit(s,'transport').id,passenger:unit(s,'worker').id,pos:p(6,5)}),done:s=>!!unit(s,'worker').pos&&same(unit(s,'worker').pos!,p(6,5))}
   ]
