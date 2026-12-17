@@ -138,16 +138,28 @@ export function victoryProgress(s: State, owner: number) {
     return { routes, progress: s.winner === owner ? 1 : !p.alive ? 0 : Math.min(.96, Math.max(0, ...routes.map(r => r.progress))), complete: s.winner === owner };
 }
 
-/** Actual recurring forecast only: no trades, research or one-off build costs. */
+/** Group every rules-defined recurring kind, including inactive zero forecasts. */
 export function recurringResource(s:State,owner:number,r:Resource){
- const plan=productionPlan(s,owner),rows:{id:string;art:string;name:string;income:number;expense:number}[]=[];
- for(const b of s.buildings.filter(b=>b.owner===owner&&b.ready)){
-  const income=plan.outputs[b.id]?.[r]||0,expense=plan.inputs[b.id]?.[r]||0;
-  if(income||expense)rows.push({id:'building:'+b.id,art:'buildings/'+b.type,name:B[b.type].name,income,expense});
+ const plan=productionPlan(s,owner),rows:{id:string;art:string;name:string;income:number;expense:number;count:number;source:boolean;sink:boolean;help:string}[]=[];
+ for(const [type,def]of Object.entries(B) as [BuildingType,typeof B[BuildingType]][]){
+  const source=!!(passiveOutput(s,type,1)[r]||def.recipe?.output[r]);
+  const sink=!!def.recipe?.input[r]||(r==='oil'&&!!def.recipe);
+  if(!source&&!sink)continue;
+  const buildings=s.buildings.filter(b=>b.owner===owner&&b.type===type),ready=buildings.filter(b=>b.ready);
+  rows.push({id:'building:'+type,art:'buildings/'+type,name:def.name,count:ready.length,source,sink,income:ready.reduce((n,b)=>n+(plan.outputs[b.id]?.[r]||0),0),expense:ready.reduce((n,b)=>n+(plan.inputs[b.id]?.[r]||0),0),help:def.recipe?'Requires an operational building, enabled production and all recipe inputs. Accelerated production uses extra inputs and Oil only when the extra batch succeeds.':def.terrain?'Requires an operational building and exclusively assigned adjacent '+def.terrain+' tiles.':'Requires an operational owned building.'});
  }
- for(const [type,benefit]of Object.entries(BENEFITS)){
-  const count=s.landmarks.filter(l=>l.owner===owner&&l.type===type).length,income=count*(benefit[r]||0);
-  if(income)rows.push({id:'landmark:'+type,art:'landmarks/'+type,name:type+' landmark'+(count>1?' ×'+count:''),income,expense:0});
+ for(const [type,benefit]of Object.entries(BENEFITS))if(benefit[r]){
+  const count=s.landmarks.filter(l=>l.owner===owner&&l.type===type).length;
+  rows.push({id:'landmark:'+type,art:'landmarks/'+type,name:type+' landmark',count,source:true,sink:false,income:count*benefit[r]!,expense:0,help:'Capture and hold this landmark with a Scout with Cartography.'});
  }
  return {income:rows.reduce((n,row)=>n+row.income,0),expense:rows.reduce((n,row)=>n+row.expense,0),net:plan.net[r],rows};
+}
+/** Unsigned one-time costs come directly from the same authoritative rule data. */
+export function resourceSpenders(s:State,owner:number,r:Resource){
+ const graph=unlockGraph(s,owner),entries:{id:string;name:string;cost:number;help:string;locked:boolean}[]=[];
+ const add=(id:string,name:string,cost:number|undefined)=>{if(!cost)return;const node=graph.nodes.find(n=>n.id===id);entries.push({id,name,cost,help:name+': '+cost+' '+resourceNames[r]+'. '+(node?.help||'')+' '+(node?.status||''),locked:!!node?.locked})};
+ for(const [type,d]of Object.entries(B) as [BuildingType,typeof B[BuildingType]][])add('b:'+type,d.name,buildingCost(s,type)[r]);
+ for(const [type,d]of Object.entries(U) as [UnitType,typeof U[UnitType]][])add('u:'+type,d.name,unitCost(s,type)[r]);
+ for(const [id,d]of Object.entries(SKILLS))add('c:'+id,d.name,d.cost[r as keyof typeof d.cost]);
+ return entries;
 }

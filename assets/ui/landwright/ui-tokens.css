@@ -1,0 +1,52 @@
+/* Import after the base Landwright UI styles. Scope recipe classes to the new UI. */
+:root {
+  --lw-pine: #15362d;
+  --lw-pine-light: #244b3e;
+  --lw-ink: #20362a;
+  --lw-paper: #f1e2bb;
+  --lw-paper-light: #faedce;
+  --lw-paper-edge: #a38e5e;
+  --lw-rule: #c4ae7c;
+  --lw-gold: #efbf63;
+  --lw-active: #dce5b8;
+  --lw-muted: #e3dcc7;
+  --lw-positive: #365a32;
+  --lw-negative: #973f30;
+  --lw-radius-panel: 16px;
+  --lw-radius-control: 9px;
+  --lw-gap: 6px;
+  --lw-hit: 44px;
+}
+.lw-panel {
+  background: linear-gradient(160deg, var(--lw-paper-light), var(--lw-paper));
+  color: var(--lw-ink);
+  border: 1px solid var(--lw-paper-edge);
+  border-radius: var(--lw-radius-panel);
+  box-shadow: inset 0 0 0 2px #fff3d280, 0 4px 14px #0e201f36;
+}
+.lw-chip {
+  background: #fff3d440;
+  border: 1px solid var(--lw-rule);
+  border-radius: var(--lw-radius-control);
+  color: var(--lw-ink);
+  box-shadow: inset 0 1px 0 #fff6dbb0;
+}
+.lw-chip[aria-pressed="true"], .lw-chip.is-learned { background: var(--lw-active); }
+.lw-chip.is-dormant { background: var(--lw-muted); }
+.lw-chrome-button {
+  background: linear-gradient(var(--lw-pine-light), var(--lw-pine));
+  border: 1px solid #6f8065;
+  border-radius: var(--lw-radius-control);
+  box-shadow: inset 0 1px 0 #e9e9a629, 0 2px 3px #06191550;
+  inline-size: var(--lw-hit);
+  block-size: var(--lw-hit);
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+}
+.lw-icon { display: block; inline-size: 26px; block-size: 26px; object-fit: contain; }
+.lw-icon.lw-badge { inline-size: 13px; block-size: 13px; }
+.lw-divider { border: 0; border-top: 1px solid var(--lw-rule); margin-block: 6px; }
+.lw-positive { color: var(--lw-positive); }
+.lw-negative { color: var(--lw-negative); }
+.lw-chrome-button:focus-visible, .lw-chip:focus-visible { outline: 2px solid #98671b; outline-offset: 2px; }

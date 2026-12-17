@@ -52,3 +52,64 @@ img.game-icon{object-fit:contain;pointer-events:none}.fulfilled{position:absolut
 .context .ability{min-height:35px;height:35px;flex-basis:37px}.context .ability>.game-icon{width:24px;height:24px}.build-context .group-filter button{min-height:35px}
 .atlas-heading{position:absolute;left:11px;top:7px;color:#3a573a}.atlas-heading .game-icon{width:24px;height:24px}.compact-slot .cost-token{font-size:10px}.compact-slot .cost-token .game-icon{width:14px;height:14px}
 .action-corner{position:absolute;bottom:1px;right:1px;line-height:0}.action-corner>.game-icon{width:13px!important;height:13px!important}.context .actions .compact-slot:has([data-ui-icon="disband"]){color:#8e4835;border-color:#a88b65}
+
+/* Supplied icon-first UI pack, isolated from board artwork. */
+/* Import after the base Landwright UI styles. Scope recipe classes to the new UI. */
+:root {
+  --lw-pine: #15362d;
+  --lw-pine-light: #244b3e;
+  --lw-ink: #20362a;
+  --lw-paper: #f1e2bb;
+  --lw-paper-light: #faedce;
+  --lw-paper-edge: #a38e5e;
+  --lw-rule: #c4ae7c;
+  --lw-gold: #efbf63;
+  --lw-active: #dce5b8;
+  --lw-muted: #e3dcc7;
+  --lw-positive: #365a32;
+  --lw-negative: #973f30;
+  --lw-radius-panel: 16px;
+  --lw-radius-control: 9px;
+  --lw-gap: 6px;
+  --lw-hit: 44px;
+}
+.lw-panel {
+  background: linear-gradient(160deg, var(--lw-paper-light), var(--lw-paper));
+  color: var(--lw-ink);
+  border: 1px solid var(--lw-paper-edge);
+  border-radius: var(--lw-radius-panel);
+  box-shadow: inset 0 0 0 2px #fff3d280, 0 4px 14px #0e201f36;
+}
+.lw-chip {
+  background: #fff3d440;
+  border: 1px solid var(--lw-rule);
+  border-radius: var(--lw-radius-control);
+  color: var(--lw-ink);
+  box-shadow: inset 0 1px 0 #fff6dbb0;
+}
+.lw-chip[aria-pressed="true"], .lw-chip.is-learned { background: var(--lw-active); }
+.lw-chip.is-dormant { background: var(--lw-muted); }
+.lw-chrome-button {
+  background: linear-gradient(var(--lw-pine-light), var(--lw-pine));
+  border: 1px solid #6f8065;
+  border-radius: var(--lw-radius-control);
+  box-shadow: inset 0 1px 0 #e9e9a629, 0 2px 3px #06191550;
+  inline-size: var(--lw-hit);
+  block-size: var(--lw-hit);
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+}
+.lw-icon { display: block; inline-size: 26px; block-size: 26px; object-fit: contain; }
+.lw-icon.lw-badge { inline-size: 13px; block-size: 13px; }
+.lw-divider { border: 0; border-top: 1px solid var(--lw-rule); margin-block: 6px; }
+.lw-positive { color: var(--lw-positive); }
+.lw-negative { color: var(--lw-negative); }
+.lw-chrome-button:focus-visible, .lw-chip:focus-visible { outline: 2px solid #98671b; outline-offset: 2px; }
+.game .context,.overlay .dialog:has(.panel-close){background:linear-gradient(160deg,var(--lw-paper-light),var(--lw-paper));border-color:var(--lw-paper-edge);color:var(--lw-ink);box-shadow:inset 0 0 0 2px #fff3d280,0 4px 14px #0e201f36}
+.game .hud-tools button,.game .floating button{background:linear-gradient(var(--lw-pine-light),var(--lw-pine));border-color:#6f8065;min-width:40px;min-height:40px}.ui-icon{object-fit:contain;display:inline-block;vertical-align:middle}.padlock,.fulfilled,.atlas-state{position:absolute;top:1px;right:1px;display:inline-flex;align-items:center;width:auto;height:16px;background:none!important;border:0!important;line-height:1}.padlock:before{display:none!important}.padlock .game-icon,.fulfilled .game-icon,.atlas-state .game-icon{width:15px!important;height:15px!important;opacity:1!important;filter:none!important}.locked>.game-icon,.locked .graph-icon{filter:none;opacity:1}.is-dormant{opacity:.5}.panel-close{min-width:40px!important;min-height:40px!important;width:40px!important;height:40px!important}.panel-close .game-icon{width:25px;height:25px}.overlay>.dialog{padding-top:46px}.game .context-head{padding-right:0}.context-head>button{flex:0 0 40px;min-width:40px;min-height:40px;align-self:flex-start}.unit-context .context-head{align-items:center}.unit-context .context-heading{display:flex;align-items:center;overflow-x:auto;min-width:0;gap:4px}.unit-context .context-heading h3{display:none}.unit-context .context-heading>.unit-stats{display:flex;flex:0 0 auto;align-items:center}.unit-context .context-heading>div:has(.ability-row){flex:0 0 auto}.unit-context .ability-row{display:flex;overflow:visible;padding:0;gap:3px}.context .ability{min-height:40px;height:40px;flex-basis:40px}.context .unit-stats button{min-height:40px;white-space:nowrap}.context .actions .compact-slot{min-width:44px;min-height:48px}.action-duration{display:flex;align-items:center;font-size:10px;gap:1px}.action-duration .game-icon{width:13px;height:13px}.building-context .context-head{min-height:40px}.building-context .context-heading{display:flex;align-items:center;gap:5px}.building-context .context-heading h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.production-center>.game-icon{width:44px;height:44px}.production-flow .quantity{min-height:40px}.resource-overlay .detail-heading{padding-right:44px;min-height:42px}.resource-overlay .resource-stock{font-size:20px}.resource-overlay .compact-utility{min-width:40px;min-height:40px}.resource-ledger .ledger-row{position:relative;min-height:44px}.ledger-row>small{font-size:10px;color:#6e705b}.resource-spenders{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.resource-spenders button{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:52px;padding:3px;margin:0;gap:2px}.resource-spenders .game-icon{width:28px;height:28px}.resource-spenders strong{font-size:11px}.cost-grid-heading{font-size:12px;margin:4px 0}.atlas-overlay .dialog .atlas-tile{min-height:44px}.atlas-tile>.ui-icon:not([data-ui-icon="arrow"]){width:29px;height:29px}.atlas-tile>.ui-icon[data-ui-icon="arrow"]{width:13px}.unlock-atlas{gap:5px}.atlas-overlay .dialog{padding-top:44px}.inspection-tooltip button{min-width:40px;min-height:40px}.inspection-tooltip button .game-icon{width:24px;height:24px}.game .context{scroll-padding-top:44px}.game .context-head{background:var(--lw-paper-light)}.build-context .group-filter{top:44px;background:var(--lw-paper-light)}.build-context .group-filter button{min-height:40px}.graph-screen nav button{min-height:40px}
+@media(max-width:359px){.resource-spenders{grid-template-columns:repeat(5,minmax(0,1fr))}.unit-context .context-heading{gap:2px}.context .unit-stats button{padding:2px}.context .ability{flex-basis:40px}.resource-ledger{gap:4px}.resource-ledger h3{font-size:9px}}
+.resource-heading-icon{margin:0;padding:2px;min-width:40px;min-height:40px;background:transparent!important;border:0!important}.atlas-state{color:var(--lw-ink)}.unavailable:not(.locked)>.game-icon{opacity:.55}.context .active-mode{background:var(--lw-active)!important;border-color:var(--lw-positive)!important}
+.game .context{max-height:20dvh}.top .identity{min-height:40px}.atlas-tile>.game-icon{flex-shrink:0}.context-head button:focus-visible,.ability:focus-visible,.resource-spenders button:focus-visible{outline:2px solid #98671b;outline-offset:-2px}@media(max-height:650px){.game .context{max-height:26dvh}}
+.ui-icon{position:relative;overflow:hidden;flex-shrink:0}.ui-icon>img{display:block;object-fit:fill;pointer-events:none}.ui-icon[data-ui-icon="lock"],.ui-icon[data-ui-icon="learned"]{overflow:hidden}
+.game .context .production-flow .production-center>.game-icon{width:44px;height:44px}
