@@ -137,3 +137,17 @@ export function victoryProgress(s: State, owner: number) {
     routes.push({ name: s.config.victory.military ? 'Headquarters' : 'Survival', progress: eliminated / opponents.length, text: `${eliminated}/${opponents.length} opponents eliminated` });
     return { routes, progress: s.winner === owner ? 1 : !p.alive ? 0 : Math.min(.96, Math.max(0, ...routes.map(r => r.progress))), complete: s.winner === owner };
 }
+
+/** Actual recurring forecast only: no trades, research or one-off build costs. */
+export function recurringResource(s:State,owner:number,r:Resource){
+ const plan=productionPlan(s,owner),rows:{id:string;art:string;name:string;income:number;expense:number}[]=[];
+ for(const b of s.buildings.filter(b=>b.owner===owner&&b.ready)){
+  const income=plan.outputs[b.id]?.[r]||0,expense=plan.inputs[b.id]?.[r]||0;
+  if(income||expense)rows.push({id:'building:'+b.id,art:'buildings/'+b.type,name:B[b.type].name,income,expense});
+ }
+ for(const [type,benefit]of Object.entries(BENEFITS)){
+  const count=s.landmarks.filter(l=>l.owner===owner&&l.type===type).length,income=count*(benefit[r]||0);
+  if(income)rows.push({id:'landmark:'+type,art:'landmarks/'+type,name:type+' landmark'+(count>1?' ×'+count:''),income,expense:0});
+ }
+ return {income:rows.reduce((n,row)=>n+row.income,0),expense:rows.reduce((n,row)=>n+row.expense,0),net:plan.net[r],rows};
+}
