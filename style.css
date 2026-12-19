@@ -113,3 +113,30 @@ img.game-icon{object-fit:contain;pointer-events:none}.fulfilled{position:absolut
 .game .context{max-height:20dvh}.top .identity{min-height:40px}.atlas-tile>.game-icon{flex-shrink:0}.context-head button:focus-visible,.ability:focus-visible,.resource-spenders button:focus-visible{outline:2px solid #98671b;outline-offset:-2px}@media(max-height:650px){.game .context{max-height:26dvh}}
 .ui-icon{position:relative;overflow:hidden;flex-shrink:0}.ui-icon>img{display:block;object-fit:fill;pointer-events:none}.ui-icon[data-ui-icon="lock"],.ui-icon[data-ui-icon="learned"]{overflow:hidden}
 .game .context .production-flow .production-center>.game-icon{width:44px;height:44px}
+
+/* Panels reserve their close hit area; only their contents scroll. */
+.game .context{display:flex;flex-direction:column;min-height:60px;overflow:hidden}
+.game .context .context-head{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:start;gap:6px;flex:0 0 auto;min-height:44px;padding:0 0 4px;position:relative;top:auto;background:var(--lw-paper-light);isolation:isolate;z-index:5}
+.game .unit-context .context-head,.game .building-context .context-head:has(>.unit-portrait){grid-template-columns:38px minmax(0,1fr) 44px}
+.game .context-head>button{position:static!important;grid-column:-2;grid-row:1;align-self:start;justify-self:end;width:44px!important;height:44px!important;min-width:44px;min-height:44px;padding:6px;margin:0;z-index:6}
+.game .context-head>.unit-portrait{grid-column:1;grid-row:1;margin-top:3px}
+.game .context-head>.context-heading{min-width:0;max-width:100%;margin:0}
+.game .unit-context .context-heading{display:flex;flex-wrap:wrap;align-items:center;gap:4px;overflow:visible}
+.game .unit-context .context-heading>.unit-stats{display:flex;flex-wrap:wrap;flex:0 1 auto;max-width:100%;gap:3px}
+.game .unit-context .context-heading>div:has(.ability-row){flex:0 1 auto;max-width:100%;min-width:0}
+.game .unit-context .ability-row{display:flex;flex-wrap:wrap;max-width:100%;overflow:visible;gap:3px;padding:0}
+.game .unit-context .ability{flex:0 0 38px;min-width:38px;width:38px;height:40px;min-height:40px}
+.game .context .actions{flex:1 1 auto;min-height:0;overflow:auto}
+.game .unit-context,.game .building-context{max-height:min(40dvh,320px)}
+.game .build-context:has(.group-filter){flex:0 0 210px;height:210px;min-height:210px;max-height:210px}
+.game .build-context .context-head>.group-filter{position:static;grid-column:1;grid-row:1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;min-width:0;max-width:100%;margin:0;padding:0;background:var(--lw-paper-light);overflow:hidden}
+.game .build-context .context-head .group-filter button{min-width:0;width:100%;min-height:44px;height:44px;padding:3px;display:grid;place-items:center;margin:0}
+.game .build-context .context-head .group-filter .game-icon{width:24px;height:24px;max-width:100%}
+.game .build-context .actions{grid-auto-rows:68px;align-content:start;margin-top:2px;padding:0;overflow-y:auto;overflow-x:hidden}
+.game .build-context .actions .compact-slot{height:68px;min-height:68px;max-height:68px;overflow:hidden;padding:3px;gap:1px}
+.game .build-context .actions .compact-slot>.game-icon{width:28px;height:28px}
+.game .build-context .actions .cost-token{font-size:9px;gap:0}
+.game .build-context .actions .cost-token .game-icon{width:12px;height:12px}
+.game .build-context .actions .compact-slot[aria-disabled="true"],.game .build-context .actions button:disabled{background:#c9c7b2!important;border:1px solid #969784!important;opacity:1!important;box-shadow:inset 0 1px 0 #fff6}
+.game .build-context .actions .compact-slot[aria-disabled="true"]>.game-icon{opacity:.65}
+.game .build-context .actions .compact-slot[aria-disabled="true"]{cursor:help}

@@ -163,6 +163,6 @@ export function economicChoices(s:State,goal:Goal,expired=()=>false):Choice[]{
    if(p.stock[r]>=reserve+rate.sell&&(p.stock.gold<80||goal.kind==='monument'))add({type:'TradeResource',id:b.id,resource:r},60*profile.trade+sellGold(r),'Sell surplus '+r);
   }
  }
- for(const [skill,score]of learning){const b=own.find(b=>b.ready&&b.type===SKILLS[skill].facility);if(b&&!researchError(s,b.id,skill))add({type:'StartResearch',facilityId:b.id,skillId:skill},score+8,'Learn '+skill)}
+ for(const [skill,score]of learning){const b=own.find(b=>b.ready&&b.type===SKILLS[skill].facility&&!researchError(s,b.id,skill));if(b)add({type:'StartResearch',facilityId:b.id,skillId:skill},score+8,'Learn '+skill)}
  return result;
 }

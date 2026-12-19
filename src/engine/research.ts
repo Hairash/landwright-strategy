@@ -1,4 +1,4 @@
-import {SKILLS,Capability,PURE_GUILDS} from '../config/balance.js';
+import {SKILLS,Capability} from '../config/balance.js';
 import {State,Building} from './state.js';
 import {canAfford} from './economy.js';
 export function researchError(s:State,facility:number,skill:Capability):string|null {

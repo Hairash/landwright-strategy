@@ -1,0 +1,23 @@
+# Panel, construction and input fixes — 4.0.6
+
+Every cell, unit and building header reserves a 44px column for its close button, with a minimum 44px header height. Unit stats and abilities wrap within the remaining width, including the Worker's second row. Portrait and close remain separate grid columns. Panel contents scroll independently of the header.
+
+The build header contains six category tabs and the close button, with no terrain title or coordinates. Its background is opaque. The build tray is 210px high with a separate scrolling grid of 68px rows, leaving space for two complete building rows beneath the header. Unavailable construction tiles use the same gray surface and outline, regardless of lock, stock, terrain or placement reason. They use `aria-disabled` and inspection-only handlers rather than native disabled buttons, so tap and long press can always explain the building and its restriction without starting construction.
+
+Scouts retain normal yellow movement highlights and hazard detection, without the green visibility-area overlay. Watchtower range inspection is unchanged. Boarding appears only beside a friendly transport; a transport's Onboard entry appears only beside an appropriate friendly passenger. Existing capacity and action restrictions still apply.
+
+Multiple guilds of the same type can be built, including pending duplicates. Each has an independent research slot. Player-wide duplicate learning and already-learned skill checks remain. Bots can choose a second free guild when the first is busy, while retaining their existing checks against unnecessary duplicate construction.
+
+A guild with pending research has a Cancel learning control. Cancellation removes only that pending research, frees the facility, and does not refund its paid cost. Cancellation persists through saves and can be undone through normal Undo eligibility. Completed skills cannot be cancelled. Another guild's research cannot be cancelled.
+
+Construction highlighting checks both the observer's known rules and actual legality. Hidden enemy buildings' exclusion zones, occupied cells and other blocked sites are not advertised as valid building cells. Only the generic “Construction unavailable here” explanation is used for a restriction absent from the known view; no hidden entity, type or position is added to the board. The highlight is the intentional buildability indication requested for hidden construction restrictions. AI decisions continue to use their existing observer-only projection. A precomputed projection can be passed to `buildError` to avoid reconstructing fog memory for every highlighted tile.
+
+Input handling now binds a pointer gesture to its original control. A release that opens or replaces a panel cannot activate a newly exposed building, attack or confirmation button. This also covers duplicate clicks after an action replaces its panel. A new pointer-down immediately starts a new gesture; keyboard activation and intentional internal `.click()` calls remain available. Map releases without a matching active pointer are ignored. Tray actions also check the panel revision and selected cell before running; detached controls cannot execute stale callbacks.
+
+## Verification
+
+Focused tests cover real application handlers for header structure, Scout highlights, cancellation and Undo, unavailable-building long presses, and pointer events through cell → build → confirmation and unit → attack → target flows. Engine and input tests cover parallel guilds, save round trips, cancellation ownership and payment, hidden build restrictions, nearby transports, duplicate/cancelled releases, and bot use of a second research facility. CSS contracts cover reserved close geometry, wrapping and the two-row scrolling grid.
+
+`npm test`: **295 passed**, zero failures. Focused rules/UI run: **25 passed**. Logs are delivered under `artifacts/panel-fixes/` (`release-tests.log` and `focused2.log`). `npm run android`, `python scripts/verify-apk.py`, `apksigner verify --print-certs`, and `zipalign -c 4` passed. The APK contains the exact final distribution, DEX and launcher resources. Version 4.0.6 (25), with the existing signing certificate SHA-256 `282d739862527e453f6259839e7a03594d15acb12d2b6c05cf428eb5bbd83da7`. Existing artwork hash tests remain in the full suite. Package `app.verdant.frontiers` and its signing identity are preserved; no save schema change is required.
+
+This Termux environment has no browser layout engine or attached Android automation. DOM, event, CSS-contract and packaged-file checks do not constitute a physical WebView layout or device touch test.
