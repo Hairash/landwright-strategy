@@ -1,10 +1,10 @@
 # Landwright — V4
 
-Latest panel and marketplace fixes: [4.0.8 notes](docs/panel-and-input-fixes.md).
+Latest marketplace, transport and victory fixes: [4.0.9 notes](docs/panel-and-input-fixes.md).
 
 Offline Android strategy game with a seeded square map, deterministic combat, fog, human/bot configurations, hot seat, nine short tutorials, autosave, JSON import/export and an offline PWA.
 
-Install **artifacts/landwright.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **4.0.8 (27)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
+Install **artifacts/landwright.apk** over the previous app without uninstalling. Package **app.verdant.frontiers**, version **4.0.9 (28)**, minimum Android 7/API 24, target API 35. The dedicated signing identity and local WebView origin are preserved. No Android permissions, accounts, remote assets, backend or runtime dependencies are required.
 
 ## Source repository
 
@@ -115,3 +115,5 @@ Version 4.0.6 reserves panel close areas, wraps unit headers, keeps two building
 Version 4.0.7 refunds research cancelled in the same owner turn and immediately restores the guild’s eligible learning options.
 
 Version 4.0.8 gives Market and Commercial Exchange three visible rows of goods/actions with vertical scrolling.
+
+Version 4.0.9 shows remaining marketplace trades and keeps goods at the same scroll position, uses passenger portraits for unloading and one disband chooser for transports, and reveals the board after victory.

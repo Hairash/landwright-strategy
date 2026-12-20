@@ -39,3 +39,18 @@ The 4.0.7 (26) signed APK passed `verify-apk.py`, signing verification and ZIP a
 The owned Market and Commercial Exchange use a three-column grid with three visible 56px action rows and vertical scrolling for the remaining goods and permits. Their close/health header stays outside the scroller. The Exchange's production forecast remains above it. Other building and unit trays retain their layouts. Trade limits, prices, license requirements and saves are unchanged.
 
 4.0.8 verification: 21 existing UI/economy DOM checks passed against the final build (`artifacts/marketplace-layout/final-tests.log`). The Android build, packaged-file comparison, signature and ZIP alignment checks passed. Physical WebView layout was not exercised.
+
+
+## 4.0.9 — marketplace budgets, passenger controls and victory reveal
+
+The active marketplace header shows remaining trades this turn: Market 3, Commercial Exchange 5, derived from `marketLimit` and the building's used-trade count. Buying and selling each reduce it; permit purchases do not. Under-construction markets show zero available trades. The goods scroller preserves its position across updates to the same owned building, including buy/sell and permit purchase. Selecting a different building or reopening the panel starts at the top. The existing three-row vertical layout remains.
+
+Each loaded passenger's owner-colored portrait is its unload control. Selecting it highlights legal destination cells; choosing a cell unloads immediately through the existing command. Blocked unloading still exposes its reason through help. Both land and naval transports have one Disband icon. It opens a portrait chooser containing the carrier and all passengers. The selected unit then uses the existing confirmation: cancelling returns to the chooser, disbanding a passenger removes only that passenger, and disbanding a loaded carrier retains the explicit warning and removes its passengers. Ordinary units retain their direct confirmation and normal Undo behavior.
+
+After any completed result the board view includes all live terrain, units, buildings, landmarks and hazards. This is a view-only override; the save's fog setting, knowledge and winning-action Undo snapshot are unchanged. Reloading a finished save reveals the board again, and undoing a winning attack restores the original fog. Finished boards can also be inspected after a bot victory. During active play all normal player fog and AI projections remain unchanged.
+
+Regression coverage exercises actual Market/Exchange buy/sell/permit handlers, quota reset and scroll position; fully loaded land and naval transports, unloading, chooser cancellation, passenger-only disband, whole-carrier disband and Undo; victory reload, human and bot postgame inspection, and restoration of fog on Undo. Pure view checks verify full-board contents without mutation and preserve ordinary fog and bot-only spectator behavior. Physical WebView geometry/touch verification remains unavailable in this environment.
+
+4.0.9 verification: the focused rules/UI run passed 33 checks; full `npm test` passed **303 tests**, zero failures, including final bot-victory inspection. Logs are delivered in `artifacts/transport-market-victory/` (`focused.log` and `release-tests.log`).
+
+The 4.0.9 (28) APK passed `npm run android`, `verify-apk.py`, signing verification and ZIP alignment checks. Package `app.verdant.frontiers` and its existing signing identity are preserved. No gameplay-rule, artwork or save-schema changes were required.
