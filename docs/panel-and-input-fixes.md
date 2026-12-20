@@ -32,3 +32,10 @@ The existing `start` field is used, so saved 4.0.6 research is supported without
 4.0.7 verification: `npm test` passed **298 tests**, with zero failures. Logs are delivered in `artifacts/research-refund/tests.log`.
 
 The 4.0.7 (26) signed APK passed `verify-apk.py`, signing verification and ZIP alignment checks. Its package, signing identity, artwork and save schema remain unchanged.
+
+
+## 4.0.8 — marketplace scrolling
+
+The owned Market and Commercial Exchange use a three-column grid with three visible 56px action rows and vertical scrolling for the remaining goods and permits. Their close/health header stays outside the scroller. The Exchange's production forecast remains above it. Other building and unit trays retain their layouts. Trade limits, prices, license requirements and saves are unchanged.
+
+4.0.8 verification: 21 existing UI/economy DOM checks passed against the final build (`artifacts/marketplace-layout/final-tests.log`). The Android build, packaged-file comparison, signature and ZIP alignment checks passed. Physical WebView layout was not exercised.
