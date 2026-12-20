@@ -8,7 +8,7 @@ Scouts retain normal yellow movement highlights and hazard detection, without th
 
 Multiple guilds of the same type can be built, including pending duplicates. Each has an independent research slot. Player-wide duplicate learning and already-learned skill checks remain. Bots can choose a second free guild when the first is busy, while retaining their existing checks against unnecessary duplicate construction.
 
-A guild with pending research has a Cancel learning control. Cancellation removes only that pending research, frees the facility, and does not refund its paid cost. Cancellation persists through saves and can be undone through normal Undo eligibility. Completed skills cannot be cancelled. Another guild's research cannot be cancelled.
+A guild with pending research has a Cancel learning control. Cancellation removes only that pending research and frees the facility. Starting with 4.0.7, cancellation during the same owner turn refunds its full research cost; later cancellation is non-refundable. Cancellation persists through saves and can be undone through normal Undo eligibility. Completed skills cannot be cancelled. Another guild's research cannot be cancelled.
 
 Construction highlighting checks both the observer's known rules and actual legality. Hidden enemy buildings' exclusion zones, occupied cells and other blocked sites are not advertised as valid building cells. Only the generic “Construction unavailable here” explanation is used for a restriction absent from the known view; no hidden entity, type or position is added to the board. The highlight is the intentional buildability indication requested for hidden construction restrictions. AI decisions continue to use their existing observer-only projection. A precomputed projection can be passed to `buildError` to avoid reconstructing fog memory for every highlighted tile.
 
@@ -21,3 +21,14 @@ Focused tests cover real application handlers for header structure, Scout highli
 `npm test`: **295 passed**, zero failures. Focused rules/UI run: **25 passed**. Logs are delivered under `artifacts/panel-fixes/` (`release-tests.log` and `focused2.log`). `npm run android`, `python scripts/verify-apk.py`, `apksigner verify --print-certs`, and `zipalign -c 4` passed. The APK contains the exact final distribution, DEX and launcher resources. Version 4.0.6 (25), with the existing signing certificate SHA-256 `282d739862527e453f6259839e7a03594d15acb12d2b6c05cf428eb5bbd83da7`. Existing artwork hash tests remain in the full suite. Package `app.verdant.frontiers` and its signing identity are preserved; no save schema change is required.
 
 This Termux environment has no browser layout engine or attached Android automation. DOM, event, CSS-contract and packaged-file checks do not constitute a physical WebView layout or device touch test.
+
+
+## 4.0.7 — same-turn research refunds
+
+Cancel learning now reverses the fixed cost paid by StartResearch when the pending record's `start` matches the owning player's current turn index. The guild is immediately free to restart that skill or select any other eligible skill. Other actions performed after starting research remain intact; this is a targeted cancellation, not a rollback of the whole turn. Undoing cancellation restores the paid, pending research and removes its refund. Cancelled or completed research cannot be refunded again.
+
+The existing `start` field is used, so saved 4.0.6 research is supported without new save fields. The cancellation tooltip shows the refund amount. Automated regressions cover all 29 skill costs, save/reload, repeated start/cancel, eligibility for the same and another skill, unrelated construction, ownership, cancellation Undo and completed research.
+
+4.0.7 verification: `npm test` passed **298 tests**, with zero failures. Logs are delivered in `artifacts/research-refund/tests.log`.
+
+The 4.0.7 (26) signed APK passed `verify-apk.py`, signing verification and ZIP alignment checks. Its package, signing identity, artwork and save schema remain unchanged.

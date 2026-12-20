@@ -1,4 +1,4 @@
-import {completeResearch,researchError} from './research.js';
+import {completeResearch,researchError,researchRefund} from './research.js';
 import {startProject,advanceProject,reserved,ProjectKind} from './projects.js';
 import {TacticalCommand,applyTactic,disabled,immobilized,turnIndex,removeUnit,removeBuilding,direct,directPreview,cover,entryReactions,resolveBombs,expireStatuses} from './tactics.js';
 import {visible,refreshVision,project} from './vision.js';
@@ -36,7 +36,7 @@ export function beginTurn(s:State){s.turns??=s.players.map(()=>0);s.turns[s.curr
 function apply(s:State,c:Command){need(s.winner===null,'The match is finished');const stock=s.players[s.current].stock;
  switch(c.type){
  case 'StartResearch':{const error=researchError(s,c.facilityId,c.skillId);need(!error,error||'');const d=SKILLS[c.skillId];pay(stock,d.cost);s.research??=[];s.research.push({id:s.nextId++,owner:s.current,facility:c.facilityId,skill:c.skillId,start:turnIndex(s,s.current),due:turnIndex(s,s.current)+d.duration});break}
- case 'CancelResearch':{const b=ownBuilding(s,c.facilityId),pending=s.research?.find(r=>r.owner===s.current&&r.facility===b.id);need(pending,'No skill learning in this guild');s.research=s.research!.filter(r=>r.id!==pending!.id);break}
+ case 'CancelResearch':{const b=ownBuilding(s,c.facilityId),pending=s.research?.find(r=>r.owner===s.current&&r.facility===b.id);need(pending,'No skill learning in this guild');for(const [resource,amount]of Object.entries(researchRefund(s,pending!)))stock[resource as Resource]+=amount!;s.research=s.research!.filter(r=>r.id!==pending!.id);break}
  case 'SetProductionMode':{const b=ownBuilding(s,c.buildingId);need(b.ready&&B[b.type].recipe&&['paused','normal','accelerated'].includes(c.mode),'Select an operational processing building and valid mode');b.mode=c.mode;b.enabled=c.mode!=='paused';break}
  case 'StartTerrainProject':{const u=ownUnit(s,c.id);startProject(s,u,c.project,c.pos);break}
  case 'BuildBuilding':{const err=buildError(s,c.kind,c.pos);need(!err,err||'');pay(stock,buildingCost(s,c.kind));addBuilding(s,s.current,c.kind,c.pos);if(c.kind==='monument')notify(s,`${s.players[s.current].name} is constructing a Great Monument!`);break}

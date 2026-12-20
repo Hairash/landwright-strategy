@@ -1,4 +1,5 @@
-import {SKILLS,Capability} from '../config/balance.js';
+import {turnIndex} from './tactics.js';
+import {SKILLS,Capability,Stock} from '../config/balance.js';
 import {State,Building} from './state.js';
 import {canAfford} from './economy.js';
 export function researchError(s:State,facility:number,skill:Capability):string|null {
@@ -20,4 +21,9 @@ export function completeResearch(s:State){
  s.research=s.research!.filter(x=>x.id!==r.id);
  }
  }
+}
+
+/** Same-owner-turn cancellation reverses the fixed cost paid by StartResearch. */
+export function researchRefund(s:State,pending:NonNullable<State['research']>[number]):Partial<Stock>{
+ return pending.start===turnIndex(s,pending.owner)?{...SKILLS[pending.skill].cost}:{};
 }
